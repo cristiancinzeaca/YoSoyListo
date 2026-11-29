@@ -68,6 +68,18 @@ create table if not exists feedback (
 );
 create index if not exists feedback_created_idx on feedback (created_at desc);
 
+-- Anuncios con recompensa (app de Android). La app pide un vale (nonce); AdMob confirma con su llamada firmada.
+create table if not exists ad_rewards (
+  nonce uuid primary key default gen_random_uuid(),
+  player_id uuid not null references players(id) on delete cascade,
+  status text not null default 'pending' check (status in ('pending', 'granted', 'over_cap')),
+  coins int not null,
+  transaction_id text unique,
+  created_at timestamptz not null default now(),
+  granted_at timestamptz
+);
+create index if not exists ad_rewards_player_idx on ad_rewards (player_id, granted_at);
+
 -- ---------------------------------------------------------------------
 -- Jugadores (perfil de invitado: sin email ni contraseña)
 -- ---------------------------------------------------------------------

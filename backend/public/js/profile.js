@@ -155,3 +155,6 @@
     }
   });
 })();
+
+// En la app: botón para cambiar el consentimiento de los anuncios.
+if (window.Ads) Ads.privacyButton(document.getElementById('ads-privacy'));

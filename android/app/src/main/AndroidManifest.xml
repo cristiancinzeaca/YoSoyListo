@@ -12,6 +12,11 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.YSL">
 
+        <!-- AdMob: id de la app -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-4939350623141875~2925281198" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
