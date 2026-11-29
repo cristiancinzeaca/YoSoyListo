@@ -20,6 +20,7 @@ const dailyRoutes = require('../modules/daily/routes');
 const weeklyRoutes = require('../modules/weekly/routes');
 const adminRoutes = require('../modules/admin/routes');
 const feedbackRoutes = require('../modules/feedback/routes');
+const adsRoutes = require('../modules/ads/routes');
 const live = require('./live');
 const weekly = require('../modules/weekly/service');
 const chat = require('../modules/chat/service');
@@ -117,6 +118,7 @@ function createApp() {
   app.use('/api/weekly', weeklyRoutes);
   app.use('/api/admin', adminRoutes);
   app.use('/api/feedback', feedbackRoutes);
+  app.use('/api/ads', adsRoutes);
   app.use('/api', (req, res) => res.status(404).json({ error: 'Ruta no encontrada' }));
 
   app.use('/auth', authRoutes.pages);
@@ -133,6 +135,11 @@ function createApp() {
         target: { namespace: 'android_app', package_name: 'es.yosoylisto.app', sha256_cert_fingerprints: [...new Set(prints)] },
       },
     ]);
+  });
+
+  // Vendedores autorizados de anuncios (AdMob comprueba este archivo en el dominio de la app).
+  app.get('/app-ads.txt', (req, res) => {
+    res.type('text/plain').send('google.com, pub-4939350623141875, DIRECT, f08c47fec0942fa0\n');
   });
 
   app.get('/robots.txt', (req, res) => {

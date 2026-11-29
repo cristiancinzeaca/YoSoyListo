@@ -8,6 +8,7 @@ function createFakeDb() {
     player_sessions: [], player_items: [], coin_ledger: [], country_owners: [], country_attacks: [],
     chat_messages: [], chat_reports: [], chat_blocks: [], chat_reads: [], campaign_runs: [], auth_tokens: [], daily_runs: [],
     weekly_points: [], weekly_payouts: [], weekly_prizes: [], visits: [], feedback: [],
+    ad_rewards: [],
   };
 
   class Query {
@@ -99,6 +100,7 @@ function createFakeDb() {
 
   function defaults(table) {
     if (table === 'chat_messages') return { recipient_id: null, hidden: false };
+    if (table === 'ad_rewards') return { nonce: crypto.randomUUID(), transaction_id: null, granted_at: null };
     if (table === 'campaign_runs') return { current: 0, status: 'active' };
     if (table === 'daily_runs') return { current: 0, correct: 0, score: 0, answers: { list: [] }, status: 'active', finished_at: null };
     if (table === 'chat_reports') return { resolved: false };

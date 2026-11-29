@@ -128,6 +128,7 @@
       $('s-earn').textContent = earnText(catalog.coins);
       renderCoins(true);
       render();
+      if (window.Ads) Ads.rewardButton(document.querySelector('.shop-hero'), { onCoins: (r) => { Wallet.data.coins = r.balance; renderCoins(true); render(); } });
     } catch (err) {
       $('s-error').textContent = err.message;
       $('s-error').hidden = false;

@@ -4,6 +4,7 @@
 
   const category = new URLSearchParams(location.search).get('cat') || '';
   $('again-btn').href = category ? `/blitz?cat=${encodeURIComponent(category)}` : '/blitz';
+  if (window.Ads) Ads.gate($('again-btn'));
 
   const state = {
     sessionId: null,
@@ -231,6 +232,7 @@
     if (c.bonus) notes.push(`☀️ +${c.bonus} por tu primera partida del día`);
     $('coins-note').textContent = notes.join(' · ');
     if (c.balance !== null && c.balance !== undefined) Wallet.setCoins(c.balance);
+    if (window.Ads) Ads.rewardButton(box);
     const old = document.getElementById('result-xp');
     if (old) old.remove();
     if (result.xp && window.Hero) {

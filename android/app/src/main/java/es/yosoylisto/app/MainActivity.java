@@ -38,6 +38,7 @@ public class MainActivity extends ComponentActivity {
     private static final int BG = 0xFF1B1035;
 
     private WebView web;
+    private AdsBridge ads;
     private boolean ready = false;
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -73,6 +74,11 @@ public class MainActivity extends ComponentActivity {
         s.setSupportMultipleWindows(false);
         s.setUserAgentString(s.getUserAgentString() + " YoSoyListoApp/1");
         CookieManager.getInstance().setAcceptCookie(true);
+
+        // Anuncios (AdMob) para la web: window.YSLAds. Solo se cargan páginas de yosoylisto.es (ver shouldOverrideUrlLoading).
+        ads = new AdsBridge(this, web);
+        web.addJavascriptInterface(ads, "YSLAds");
+        ads.start();
 
         web.setWebChromeClient(new WebChromeClient());
         web.setWebViewClient(new WebViewClient() {

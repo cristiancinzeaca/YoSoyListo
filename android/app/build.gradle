@@ -44,6 +44,7 @@ android {
 
     buildFeatures {
         resValues true
+        buildConfig true
     }
 }
 
@@ -51,4 +52,7 @@ dependencies {
     implementation 'androidx.core:core:1.16.0'
     implementation 'androidx.activity:activity:1.10.1'
     implementation 'androidx.core:core-splashscreen:1.0.1'
+    // Anuncios: AdMob + formulario de consentimiento (UMP).
+    implementation 'com.google.android.gms:play-services-ads:25.5.0'
+    implementation 'com.google.android.ump:user-messaging-platform:3.2.0'
 }
