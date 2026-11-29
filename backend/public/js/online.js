@@ -142,6 +142,7 @@
       case 'reveal':
         return onReveal(msg);
       case 'end':
+        if (window.Ads) Ads.gameFinished();
         return onEnd(msg);
       case 'left':
         location.href = '/';

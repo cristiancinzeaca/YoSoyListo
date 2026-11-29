@@ -55,4 +55,6 @@ dependencies {
     // Anuncios: AdMob + formulario de consentimiento (UMP).
     implementation 'com.google.android.gms:play-services-ads:25.5.0'
     implementation 'com.google.android.ump:user-messaging-platform:3.2.0'
+    // Valoración dentro de la app (Play In-App Review).
+    implementation 'com.google.android.play:review:2.0.2'
 }

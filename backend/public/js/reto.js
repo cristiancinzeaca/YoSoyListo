@@ -68,6 +68,7 @@
   }
 
   function showResult(result, extra = {}) {
+    if (window.Ads && !extra.replay) Ads.gameFinished();
     $('r-intro').hidden = true;
     $('r-play').hidden = true;
     $('r-result').hidden = false;
@@ -223,7 +224,7 @@
     $('r-date').textContent = prettyDay(state.day);
     paintStreak(state.streak);
     paintBoard(state.leaderboard);
-    if (state.played) return showResult(state.result);
+    if (state.played) return showResult(state.result, { replay: true });
     $('r-intro').hidden = false;
     $('r-start').textContent = state.inProgress ? 'Seguir con el reto' : '¡Empezar el reto!';
   }

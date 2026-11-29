@@ -929,6 +929,7 @@
   }
 
   function renderEnd(s) {
+    if (state.phase !== 'end' && window.Ads) Ads.gameFinished();
     if (state.phase !== 'end' && PORTAL) {
       YSL.notify('gameplayStop');
       if (state.lobby) YSL.notify('leftRoom');

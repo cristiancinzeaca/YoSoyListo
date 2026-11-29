@@ -141,5 +141,20 @@ window.Ads = (function () {
     parent.appendChild(btn);
   }
 
-  return { available, watchForCoins, rewardButton, gate, privacyButton };
+  // Valoración en Google Play (ventana oficial de Google, dentro de la app) tras la 1.ª y la 5.ª partida terminada.
+  // Google decide si la enseña o no (tiene su propio límite); no se ofrece nada a cambio.
+  function gameFinished() {
+    const n = native();
+    if (!n || typeof n.requestReview !== 'function') return;
+    let count = 0;
+    try {
+      count = Number(localStorage.getItem('ysl_games_done') || 0) + 1;
+      localStorage.setItem('ysl_games_done', String(count));
+    } catch {
+      return;
+    }
+    if (count === 1 || count === 5) setTimeout(() => n.requestReview(), 2500);
+  }
+
+  return { available, watchForCoins, rewardButton, gate, privacyButton, gameFinished };
 })();
