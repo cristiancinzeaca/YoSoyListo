@@ -23,6 +23,9 @@ import com.google.android.ump.ConsentDebugSettings;
 import com.google.android.ump.ConsentInformation;
 import com.google.android.ump.ConsentRequestParameters;
 import com.google.android.ump.UserMessagingPlatform;
+import com.google.android.play.core.review.ReviewInfo;
+import com.google.android.play.core.review.ReviewManager;
+import com.google.android.play.core.review.ReviewManagerFactory;
 
 import org.json.JSONObject;
 
@@ -186,6 +189,19 @@ final class AdsBridge {
                 }
             });
             ad.show(activity);
+        });
+    }
+
+    /** Ventana oficial de valoración de Google Play (Google decide si se muestra; sin respuesta a la web). */
+    @JavascriptInterface
+    public void requestReview() {
+        main.post(() -> {
+            ReviewManager manager = ReviewManagerFactory.create(activity);
+            manager.requestReviewFlow().addOnCompleteListener(task -> {
+                if (!task.isSuccessful() || activity.isFinishing()) return;
+                ReviewInfo info = task.getResult();
+                manager.launchReviewFlow(activity, info);
+            });
         });
     }
 

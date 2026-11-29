@@ -217,6 +217,7 @@
       return;
     }
     renderResult(result);
+    if (window.Ads) Ads.gameFinished();
   }
 
   // Monedas ganadas en la partida.
