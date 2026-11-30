@@ -1,0 +1,35 @@
+{
+  "slug": "copa-davis-2026-italia-gana-a-espana-bolonia",
+  "date": "2026-11-30",
+  "category": "deportes",
+  "title": "Copa Davis 2026: test sobre la final España-Italia y su historia",
+  "h1": "Italia gana a España la final de la Copa Davis en Bolonia: ¿cuánto sabes de la «Ensaladera»?",
+  "description": "Italia vence 2-1 a España en la final de la Copa Davis 2026 en Bolonia. Pon a prueba lo que sabes del torneo por países más antiguo del tenis con 15 preguntas.",
+  "news": "El domingo 29 de noviembre de 2026, Italia ganó 2-1 a España la final de la Copa Davis disputada en Bolonia y sumó su cuarto título consecutivo. Carlos Alcaraz igualó la eliminatoria al derrotar a Flavio Cobolli, pero el dobles decisivo cayó del lado italiano.",
+  "intro": [
+    "España llegaba a Bolonia con Alcaraz recién coronado en las ATP Finals y con la ilusión de levantar su primera Ensaladera desde 2019, pero se encontró con un equipo italiano que no pierde una eliminatoria desde 2023. Fue la segunda final seguida entre ambos países y, de nuevo, la celebración fue italiana, esta vez ante su propio público.",
+    "La Copa Davis es mucho más antigua que el circuito profesional: nació a principios del siglo XX como un reto entre dos países y hoy reúne a decenas de selecciones. Repasa su historia, los títulos españoles y algunos datos de Bolonia, la ciudad que ha acogido la fase final. Responde y despliega cada respuesta para comprobarla."
+  ],
+  "sources": [
+    { "title": "Infobae: Italia derrota a España en el dobles y consigue el tetracampeonato", "url": "https://www.infobae.com/espana/deportes/2026/11/29/copa-davis-2026-italia-derrota-a-espana-en-el-dobles-posterga-el-sueno-de-alcaraz-y-consigue-el-tetracampeonato/" },
+    { "title": "ESPN: final de la Copa Davis 2026 entre España e Italia", "url": "https://espndeportes.espn.com/tenis/nota/_/id/17577693/copa-davis-2026-final-espana-italia-alcaraz-musetti-jodar-cobolli-resultado" },
+    { "title": "Wikipedia: 2026 Davis Cup Finals", "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals" }
+  ],
+  "questions": [
+    ["¿En qué ciudad italiana se disputó la final de la Copa Davis 2026?", "Bolonia", ["Turín", "Milán", "Roma"], 1, null],
+    ["¿Por qué resultado ganó Italia a España la final de la Copa Davis 2026?", "2-1", ["3-0", "3-2", "2-0"], 2, "Alcaraz ganó su individual, pero Italia se llevó el otro individual y el dobles."],
+    ["¿Cuántas Copas Davis seguidas ha ganado Italia con el título de 2026?", "Cuatro", ["Dos", "Tres", "Cinco"], 2, "Italia ganó en 2023, 2024, 2025 y 2026."],
+    ["¿A qué tenista italiano venció Carlos Alcaraz en el segundo punto de la final?", "Flavio Cobolli", ["Lorenzo Musetti", "Matteo Berrettini", "Jannik Sinner"], 2, null],
+    ["¿En qué año ganó Italia su primera Copa Davis?", "1976", ["1934", "1998", "2023"], 3, "Fue en Santiago de Chile, con Adriano Panatta como gran figura."],
+    ["¿En qué año se disputó la primera edición de la Copa Davis?", "1900", ["1877", "1913", "1927"], 2, "Enfrentó a Estados Unidos y las Islas Británicas en Boston."],
+    ["¿De qué país era Dwight F. Davis, el jugador que da nombre al torneo?", "Estados Unidos", ["Reino Unido", "Australia", "Canadá"], 2, null],
+    ["¿Qué país tiene más títulos de Copa Davis en su historia?", "Estados Unidos", ["Australia", "Francia", "España"], 2, "Estados Unidos supera la treintena de títulos; Australia es segunda."],
+    ["¿En qué año ganó España su primera Copa Davis?", "2000", ["1965", "1992", "2004"], 3, "Venció a Australia en el Palau Sant Jordi de Barcelona."],
+    ["¿Cuántas Copas Davis ha ganado España?", "Seis", ["Cuatro", "Cinco", "Ocho"], 3, "2000, 2004, 2008, 2009, 2011 y 2019."],
+    ["¿Contra qué país ganó España la Copa Davis de 2019 en Madrid?", "Canadá", ["Argentina", "Francia", "Australia"], 2, "La final se jugó en la Caja Mágica."],
+    ["¿Cómo se llama la competición femenina de tenis por países equivalente a la Copa Davis?", "Billie Jean King Cup", ["Copa Hopman", "Laver Cup", "Copa Wightman"], 2, "Hasta 2020 se llamaba Fed Cup."],
+    ["¿En qué ciudad se despidió Rafa Nadal del tenis profesional, durante la Copa Davis de 2024?", "Málaga", ["Madrid", "Valencia", "Sevilla"], 1, null],
+    ["¿Qué universidad, fundada en 1088, se considera la más antigua del mundo occidental en funcionamiento?", "La Universidad de Bolonia", ["La Universidad de Salamanca", "La Universidad de Oxford", "La Sorbona de París"], 2, null],
+    ["¿De qué región italiana es capital Bolonia?", "Emilia-Romaña", ["Toscana", "Lombardía", "Véneto"], 2, null]
+  ]
+}
