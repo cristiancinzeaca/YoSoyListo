@@ -59,6 +59,17 @@ jobs:
           find app/build/outputs/apk -name '*.apk' -exec cp {} ../out/yosoylisto.apk \; || true
           ls -la ../out
 
+      - name: Quitar el mapa de R8 del .aab y volver a firmar
+        # El mapa (para leer los fallos) ocupa más que la app; va aparte en mapping.txt y se sube a Play si hace falta.
+        if: env.KEYSTORE_PATH != ''
+        working-directory: out
+        run: |
+          cp ../android/app/build/outputs/mapping/release/mapping.txt ./mapping.txt || true
+          zip -q -d yosoylisto.aab 'BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map' 'META-INF/*'
+          jarsigner -sigalg SHA256withRSA -digestalg SHA-256 -keystore "$KEYSTORE_PATH" -storepass "$KEYSTORE_PASSWORD" -keypass "$KEYSTORE_PASSWORD" yosoylisto.aab upload
+          jarsigner -verify yosoylisto.aab | tail -1
+          ls -la
+
       - name: Huella SHA-256 de la firma (para assetlinks.json)
         if: env.KEYSTORE_PATH != ''
         run: keytool -list -v -keystore "$KEYSTORE_PATH" -alias upload -storepass "$KEYSTORE_PASSWORD" | grep 'SHA256:' | tee out/sha256.txt
