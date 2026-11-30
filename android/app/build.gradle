@@ -32,7 +32,10 @@ android {
 
     buildTypes {
         release {
-            minifyEnabled false
+            // R8: quita el código que no se usa (sobre todo de las librerías de anuncios); el .aab pasa de ~6 MB a ~2 MB.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             if (keystore) signingConfig signingConfigs.release
         }
     }
