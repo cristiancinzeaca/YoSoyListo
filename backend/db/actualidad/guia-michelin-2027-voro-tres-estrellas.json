@@ -1,0 +1,35 @@
+{
+  "slug": "guia-michelin-2027-voro-tres-estrellas",
+  "date": "2026-12-02",
+  "category": "general",
+  "title": "Guía Michelin 2027: test de gastronomía tras la gala de Huesca",
+  "h1": "Voro logra la tercera estrella en la gala Michelin de Huesca: ¿cuánto sabes de gastronomía?",
+  "description": "Voro, en Mallorca, gana la tercera estrella en la gala Michelin 2027 de Huesca. ¿Cuánto sabes de cocina y de la famosa guía? 15 preguntas.",
+  "news": "El martes 1 de diciembre de 2026, la Guía Michelin presentó su edición España y Andorra 2027 en el Palacio de Congresos de Huesca, la primera gala de la guía celebrada en Aragón. Voro, el restaurante de Álvaro Salazar en Canyamel (Mallorca), consiguió la tercera estrella, con lo que España pasa a tener 17 triestrellados. EMi (Madrid), Vandelvira (Baeza) y Villa Retiro (Xerta) suben a dos estrellas y 28 restaurantes estrenan su primera.",
+  "intro": [
+    "Cada otoño, la presentación de la Guía Michelin se convierte en la noche más esperada de la cocina española. Esta vez la cita viajó a Huesca y dejó una novedad histórica: por primera vez un restaurante fuera de la Península alcanza la máxima distinción. Voro, en el norte de Mallorca, se suma así al grupo de casas con tres estrellas, junto a nombres como Aponiente, El Celler de Can Roca o Martín Berasategui.",
+    "Pero la gala también es un buen pretexto para repasar geografía, historia y cine: de la ciudad renacentista de Baeza al río que baña Xerta, pasando por el cineasta oscense que da nombre al auditorio de la ceremonia. Responde a estas preguntas, mezcla de actualidad y cultura general, y despliega cada respuesta para ver si has acertado."
+  ],
+  "sources": [
+    { "title": "¡Hola!: Guía Michelin 2027, Voro alcanza las tres estrellas", "url": "https://www.hola.com/cocina/noticias/20261201938403/guia-michelin-espana-2027-restaurantes-premiados-tercera-estrella-voro-mallorca/" },
+    { "title": "Qué!: Los restaurantes que ganan estrella en la gala de Huesca", "url": "https://www.que.es/2026/12/02/michelin-huesca-estrellas-nuevas/" },
+    { "title": "Enjoy Zaragoza: Así ha sido la Gala Michelin 2027 en Huesca", "url": "https://www.enjoyzaragoza.es/gala-michelin/" }
+  ],
+  "questions": [
+    ["¿Qué restaurante mallorquín ha logrado la tercera estrella Michelin en la gala de 2027?", "Voro", ["Es Fum", "Zaranda", "Marc Fosh"], 1, "Es el primer tres estrellas de España situado fuera de la Península."],
+    ["¿Cuál es el número máximo de estrellas que concede la Guía Michelin a un restaurante?", "Tres", ["Cinco", "Cuatro", "Siete"], 1, null],
+    ["¿A qué se dedicaba la empresa francesa que creó la Guía Michelin?", "A fabricar neumáticos", ["A editar mapas de carreteras", "A producir vino", "A construir automóviles"], 1, "Los hermanos Michelin la idearon para animar a los conductores a viajar más… y gastar más ruedas."],
+    ["¿A qué comunidad autónoma pertenece Huesca, sede de la gala de este año?", "Aragón", ["Navarra", "Cataluña", "La Rioja"], 1, null],
+    ["¿Cuál es la isla más grande del archipiélago balear?", "Mallorca", ["Menorca", "Ibiza", "Formentera"], 1, null],
+    ["¿Qué cocinero catalán dirigió El Bulli, elegido varias veces mejor restaurante del mundo?", "Ferran Adrià", ["Joan Roca", "Carme Ruscalleda", "Jordi Cruz"], 1, null],
+    ["¿Qué chef está al frente de Voro?", "Álvaro Salazar", ["Dani García", "Paco Roncero", "Diego Guerrero"], 2, null],
+    ["¿En qué año se publicó la primera Guía Michelin, en Francia?", "1900", ["1889", "1926", "1945"], 2, "Las estrellas llegaron más tarde: la primera se concedió en 1926."],
+    ["¿Cómo se llama la distinción Michelin para restaurantes con buena relación calidad-precio?", "Bib Gourmand", ["Plato Michelin", "Sol Repsol", "Tenedor de Oro"], 2, "En esta edición se han sumado 40 nuevos Bib Gourmand en España."],
+    ["¿Qué cineasta nacido en Huesca, que da nombre al auditorio de la gala, dirigió «Cría cuervos»?", "Carlos Saura", ["Luis Buñuel", "José Luis Borau", "Fernando Trueba"], 2, "Saura nació en Huesca en 1932; Buñuel, en Calanda (Teruel)."],
+    ["¿Qué dos ciudades de Jaén son Patrimonio de la Humanidad por su conjunto renacentista?", "Úbeda y Baeza", ["Linares y Andújar", "Jaén y Cazorla", "Alcalá la Real y Martos"], 2, "La UNESCO las inscribió juntas en 2003."],
+    ["¿Qué chef gaditano, conocido como «el chef del mar», dirige Aponiente?", "Ángel León", ["José Andrés", "Dabiz Muñoz", "Quique Dacosta"], 2, "Aponiente está en El Puerto de Santa María y tiene tres estrellas."],
+    ["¿Cuántos restaurantes con tres estrellas Michelin tiene España tras la gala de 2027?", "17", ["12", "15", "21"], 3, "Eran 16 y Voro se convierte en el decimoséptimo."],
+    ["¿Qué arquitecto renacentista, que da nombre al nuevo dos estrellas de Baeza, trazó la catedral de Jaén?", "Andrés de Vandelvira", ["Juan de Herrera", "Diego de Siloé", "Rodrigo Gil de Hontañón"], 3, null],
+    ["¿Junto a qué río está Xerta, donde se encuentra el nuevo dos estrellas Villa Retiro?", "El Ebro", ["El Segre", "El Llobregat", "El Ter"], 3, "Xerta, en el Baix Ebre (Tarragona), es conocida por su azud sobre el río."]
+  ]
+}
