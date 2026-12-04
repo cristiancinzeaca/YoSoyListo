@@ -1,0 +1,35 @@
+{
+  "slug": "granada-capital-europea-cultura-2031",
+  "date": "2026-12-04",
+  "category": "general",
+  "title": "Granada Capital Europea de la Cultura 2031: test de cultura",
+  "h1": "Granada será Capital Europea de la Cultura en 2031: ¿cuánto sabes de la ciudad de la Alhambra?",
+  "description": "Granada gana la capitalidad cultural europea de 2031 a Cáceres, Oviedo y Las Palmas. ¿Cuánto sabes de la Alhambra, Lorca y la ciudad? 15 preguntas.",
+  "news": "El jueves 3 de diciembre de 2026, el comité de expertos presidido por Tanja Mlaker anunció en el Ministerio de Cultura, en Madrid, que Granada será Capital Europea de la Cultura en 2031. La ciudad andaluza se impuso a las otras tres finalistas, Cáceres, Oviedo y Las Palmas de Gran Canaria, y compartirá el título con una ciudad de Malta. Será la quinta capital española, después de Madrid (1992), Santiago de Compostela (2000), Salamanca (2002) y San Sebastián (2016).",
+  "intro": [
+    "Granada llevaba años preparando esta candidatura y por fin ha llegado el premio. Su propuesta, que une cultura y conocimiento, quiere llevar la capitalidad a todos los barrios de la ciudad y a los pueblos de la provincia, y aprovecha una fecha redonda: en 2031 la Universidad de Granada cumplirá cinco siglos. Detrás del proyecto están el Ayuntamiento, la Junta de Andalucía, la Diputación, la propia universidad y el CSIC, entre otros.",
+    "La elección es una excusa perfecta para viajar con la memoria por una ciudad que lo tiene casi todo: los palacios nazaríes de la Alhambra, las callejuelas del Albaicín, la poesía de Federico García Lorca y las cumbres nevadas que la vigilan desde el sur. Pon a prueba lo que sabes con estas preguntas, que mezclan la noticia con historia, arte y geografía, y despliega cada respuesta para comprobar si has acertado."
+  ],
+  "sources": [
+    { "title": "Infobae (EFE): Granada, elegida Capital Europea de la Cultura para el año 2031", "url": "https://www.infobae.com/espana/agencias/2026/12/03/granada-elegida-capital-europea-de-la-cultura-para-el-ano-2031/" },
+    { "title": "Euronews: Granada ha sido elegida Capital Europea de la Cultura 2031", "url": "https://es.euronews.com/2026/12/03/granada-ha-sido-elegida-como-la-capital-europea-de-la-cultura-2031" },
+    { "title": "Andalucía Información: Granada logra la capitalidad cultural de 2031", "url": "https://www.andaluciainformacion.es/granada/granada-elegida-capital-europea-cultura-2031/202612031332473556765.html" }
+  ],
+  "questions": [
+    ["¿Qué ciudad española ha sido elegida Capital Europea de la Cultura para 2031?", "Granada", ["Cáceres", "Oviedo", "Las Palmas de Gran Canaria"], 1, "Se impuso a las otras tres finalistas en el anuncio del 3 de diciembre de 2026."],
+    ["¿Con qué país compartirá España la Capitalidad Europea de la Cultura en 2031?", "Malta", ["Chipre", "Eslovenia", "Grecia"], 2, "Cada año el título corresponde a ciudades de dos países de la UE (a veces, también de un tercer país candidato)."],
+    ["¿Qué ciudad asturiana fue una de las finalistas para la capitalidad de 2031?", "Oviedo", ["Gijón", "Avilés", "Santander"], 2, "Santander no es asturiana: es la capital de Cantabria."],
+    ["¿Qué ciudad fue la primera Capital Europea de la Cultura española, en 1992?", "Madrid", ["Barcelona", "Sevilla", "Salamanca"], 2, "1992 fue el gran año de España: Juegos de Barcelona, Expo de Sevilla y capitalidad cultural de Madrid."],
+    ["¿Qué ciudad vasca fue Capital Europea de la Cultura en 2016?", "San Sebastián", ["Bilbao", "Vitoria", "Pamplona"], 1, "Compartió el título con Breslavia (Polonia)."],
+    ["¿Qué ciudad estrenó el título de Capital Europea de la Cultura en 1985?", "Atenas", ["Roma", "París", "Florencia"], 3, "La idea fue de la actriz y ministra griega de Cultura Melina Mercouri."],
+    ["¿Qué dinastía musulmana construyó los palacios de la Alhambra?", "La nazarí", ["La omeya", "La almohade", "La almorávide"], 2, "Los nazaríes gobernaron el reino de Granada desde el siglo XIII hasta 1492."],
+    ["¿Qué patio de la Alhambra tiene una fuente sostenida por doce leones de mármol?", "El patio de los Leones", ["El patio de los Arrayanes", "El patio de los Naranjos", "El patio de las Doncellas"], 1, null],
+    ["¿En qué año conquistaron Granada los Reyes Católicos?", "1492", ["1478", "1502", "1512"], 1, "Fue el 2 de enero de 1492, el mismo año del primer viaje de Colón."],
+    ["¿Cómo se conoce al último rey nazarí de Granada, que entregó la ciudad?", "Boabdil", ["Almanzor", "Abderramán III", "Yusuf I"], 2, null],
+    ["¿Qué poeta granadino escribió el «Romancero gitano»?", "Federico García Lorca", ["Antonio Machado", "Miguel Hernández", "Rafael Alberti"], 1, "Lorca nació en Fuente Vaqueros, muy cerca de Granada, en 1898."],
+    ["¿Cuál es el pico más alto de la península ibérica, situado en Sierra Nevada?", "El Mulhacén", ["El Veleta", "El Aneto", "El Teide"], 2, "Mide unos 3.479 metros. El Teide es más alto, pero está en Tenerife."],
+    ["¿En qué barrio granadino, frente a la Alhambra, está el famoso mirador de San Nicolás?", "El Albaicín", ["El Sacromonte", "El Realejo", "Triana"], 2, "El Albaicín es Patrimonio de la Humanidad junto con la Alhambra y el Generalife."],
+    ["¿Qué río discurre entre la colina de la Alhambra y el Albaicín?", "El Darro", ["El Genil", "El Guadalquivir", "El Segura"], 3, "El Genil también cruza Granada, pero por el sur de la ciudad."],
+    ["¿Qué emperador fundó en 1531 la Universidad de Granada, que cumplirá cinco siglos en 2031?", "Carlos V", ["Felipe II", "Fernando el Católico", "Felipe V"], 3, "Carlos V también mandó levantar un palacio renacentista dentro de la Alhambra."]
+  ]
+}
