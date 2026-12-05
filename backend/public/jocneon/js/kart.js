@@ -53,6 +53,16 @@ class Kart {
     const c = document.createElement('canvas'); c.width = 1920; c.height = 1080;
     const g = c.getContext('2d'), S = this.S, path = () => { g.beginPath(); S.forEach((s, i) => (i ? g.lineTo(s.x, s.y) : g.moveTo(s.x, s.y))); g.closePath(); };
     g.fillStyle = '#07000f'; g.fillRect(0, 0, 1920, 1080);
+    if (imgReady('city')) {
+      g.drawImage(IMG.city, 0, 0, 1920, 1080);
+      g.fillStyle = 'rgba(7,0,15,0.42)'; g.fillRect(0, 0, 1920, 1080);
+    } else this.drawCity(g);
+    this.drawTrack(g, path);
+    this.bg = c;
+  }
+
+  drawCity(g) {
+    const S = this.S;
     g.strokeStyle = '#22e4ff14'; g.lineWidth = 1;
     for (let x = 0; x < 1920; x += 60) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1080); g.stroke(); }
     for (let y = 0; y < 1080; y += 60) { g.beginPath(); g.moveTo(0, y); g.lineTo(1920, y); g.stroke(); }
@@ -65,6 +75,10 @@ class Kart {
       g.fillStyle = i % 2 ? '#ff2bd633' : '#22e4ff33';
       for (let k = 4; k < w - 4; k += 9) for (let m = 4; m < h - 4; m += 10) if ((k + m + i) % 3) g.fillRect(x + k, y + m, 4, 5);
     }
+  }
+
+  drawTrack(g, path) {
+    const S = this.S;
     path(); g.lineJoin = 'round';
     g.shadowColor = '#22e4ff'; g.shadowBlur = 30; g.strokeStyle = '#22e4ff'; g.lineWidth = this.HW * 2 + 14; g.stroke();
     g.shadowBlur = 0; g.strokeStyle = '#ff2bd6'; g.lineWidth = this.HW * 2 + 6; g.stroke();
@@ -76,7 +90,6 @@ class Kart {
       g.fillStyle = ((k / 12 + r) | 0) % 2 ? '#fff' : '#000';
       g.save(); g.translate(s.x + s.nx * k, s.y + s.ny * k); g.rotate(s.a); g.fillRect(r * 12 - 12, 0, 12, 12); g.restore();
     }
-    this.bg = c;
   }
 
   car(id) { return this.cars.find((c) => c.p.id === id && !c.cpu); }
@@ -248,6 +261,14 @@ class Kart {
     }
     ctx.restore();
     ctx.save(); ctx.translate(c.x, c.y); ctx.rotate(c.ang);
+    const spr = KART_SPRITE[c.p.color];
+    if (spr && imgReady(spr)) {
+      if (c.boost > 0) { ctx.shadowColor = c.p.color; ctx.shadowBlur = 30; }
+      ctx.drawImage(IMG[spr], -32, -20, 64, 40);
+      ctx.restore();
+      this.drawTag(ctx, c, place);
+      return;
+    }
     ctx.fillStyle = '#000'; [[-12, -13], [-12, 9], [8, -13], [8, 9]].forEach(([x, y]) => ctx.fillRect(x, y, 10, 5));
     ctx.shadowColor = c.p.color; ctx.shadowBlur = c.boost > 0 ? 35 : 18; ctx.fillStyle = c.p.color;
     roundRect(ctx, -19, -10, 38, 20, 7); ctx.fill();
@@ -255,9 +276,13 @@ class Kart {
     ctx.fillStyle = '#ffffffcc'; ctx.fillRect(14, -8, 4, 4); ctx.fillRect(14, 4, 4, 4);
     ctx.fillStyle = c.p.color; ctx.fillRect(-23, -12, 4, 24);
     ctx.restore();
-    if (c.spin > 0) glow(ctx, '💫', c.x, c.y - 22, 26, '#fff');
-    ctx.fillStyle = '#0a0014cc'; roundRect(ctx, c.x - 50, c.y - 52, 100, 26, 8); ctx.fill();
-    glow(ctx, `${place}º ${c.p.name}`, c.x, c.y - 33, 18, c.p.color);
+    this.drawTag(ctx, c, place);
+  }
+
+  drawTag(ctx, c, place) {
+    if (c.spin > 0) glow(ctx, '💫', c.x, c.y - 26, 26, '#fff');
+    ctx.fillStyle = '#0a0014cc'; roundRect(ctx, c.x - 50, c.y - 58, 100, 26, 8); ctx.fill();
+    glow(ctx, `${place}º ${c.p.name}`, c.x, c.y - 39, 18, c.p.color);
   }
 
   draw(ctx, W, H) {

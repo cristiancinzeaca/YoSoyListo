@@ -75,3 +75,12 @@ function drawSynthwave(ctx, W, H, horizon = 0.55, speed = 1) {
   }
   ctx.restore();
 }
+
+// Imágenes (si aún no han cargado, cada juego dibuja su versión vectorial)
+const IMG = {};
+function loadImg(name, file) { const im = new Image(); im.src = '/jocneon/img/' + file; IMG[name] = im; }
+const imgReady = (name) => IMG[name] && IMG[name].complete && IMG[name].naturalWidth > 0;
+loadImg('ring', 'ring.jpg');
+loadImg('city', 'city.jpg');
+const KART_SPRITE = { '#ff2bd6': 'kart0', '#22e4ff': 'kart1', '#b6ff3b': 'kart2', '#ffb020': 'kart3', '#ffffff': 'kart4', '#9d7bff': 'kart5', '#ff6b3d': 'kart6' };
+Object.values(KART_SPRITE).forEach((k) => loadImg(k, k + '.png'));

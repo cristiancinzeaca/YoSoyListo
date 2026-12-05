@@ -66,7 +66,7 @@ class Ring {
 
   land(f) {
     const o = this.other(f);
-    const hx = o.x - o.dir * 10, hy = 470;
+    const hx = o.x - o.dir * 10, hy = 520;
     if (o.state === 'dodge') { this.float(o.x, 380, '¡ESQUIVA!', '#22e4ff'); return; }
     const blocking = o.blockHeld && o.state !== 'hit';
     let dmg = 5 + 9 * f.power;
@@ -157,6 +157,12 @@ class Ring {
 
   // ---------- dibujo ----------
   drawArena(ctx, W, H) {
+    if (imgReady('ring')) {
+      ctx.drawImage(IMG.ring, 0, 0, W, H);
+      // luz que parpadea con el público cuando hay K.O.
+      if (this.state === 'ko') { ctx.fillStyle = `rgba(255,43,214,${0.15 + 0.15 * Math.sin(performance.now() / 60)})`; ctx.fillRect(0, 0, W, H); }
+      return;
+    }
     drawSynthwave(ctx, W, H, 0.42, 0.3);
     // focos
     const t = performance.now() / 1000;
@@ -195,7 +201,7 @@ class Ring {
   }
 
   drawFighter(ctx, f) {
-    const c = f.p.color, base = 830, t = performance.now() / 1000;
+    const c = f.p.color, base = 880, t = performance.now() / 1000;
     if (f.state === 'ko') {
       ctx.save(); ctx.translate(f.x - f.dir * 60, base - 40); ctx.rotate(-f.dir * Math.PI / 2 * 0.95);
       this.body(ctx, f, 0, 40, c, 0, 'ko'); ctx.restore();
@@ -247,7 +253,7 @@ class Ring {
       ctx.fillStyle = flash ? '#ffffff' : c; ctx.beginPath(); ctx.arc(g.x, g.y, r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
     };
     glove(gB, 26); glove(gF, 28 * (state === 'punch' ? big : 1));
-    if (state === 'punch' && f.superPunch) this.fx.burst(gF.x + f.x, gF.y + 830, { n: 2, color: '#ffb020', speed: 80, size: 5, life: 0.3 });
+    if (state === 'punch' && f.superPunch) this.fx.burst(gF.x + f.x, gF.y + 880, { n: 2, color: '#ffb020', speed: 80, size: 5, life: 0.3 });
   }
 
   drawHUD(ctx, W) {
@@ -278,7 +284,7 @@ class Ring {
     this.F.forEach((f) => this.drawFighter(ctx, f));
     this.fx.draw(ctx);
     this.floats.forEach((x) => { ctx.save(); ctx.globalAlpha = Math.min(1, x.t * 2); glow(ctx, x.text, x.x, x.y, x.size, x.color); ctx.restore(); });
-    this.drawCrowd(ctx, W, H);
+    if (!imgReady('ring')) this.drawCrowd(ctx, W, H);
     ctx.restore();
     this.drawHUD(ctx, W);
     if (this.state === 'intro') {
