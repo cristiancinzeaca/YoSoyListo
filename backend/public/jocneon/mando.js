@@ -41,7 +41,7 @@ net.on('joined', (r) => {
     $('who').textContent = r.name;
     $('who').style.background = r.color;
     $('who').style.color = '#0a0014';
-    $('hold').style.color = r.color;
+    myColor = r.color;
     startSensors();
     keepAwake();
   }
@@ -49,18 +49,28 @@ net.on('joined', (r) => {
 
 // ---- Sensores ----
 const s = { a: 0, x: 0, y: 0, z: 0, b: 0, g: 0, r: 0 };
-let grav = null, peak = 0;
+let grav = null, peak = 0, myColor = '#fff';
 function startSensors() {
   window.addEventListener('devicemotion', (e) => {
     let x, y, z;
     if (e.acceleration && e.acceleration.x != null) {
       ({ x, y, z } = e.acceleration);
-    } else if (e.accelerationIncludingGravity) {
-      const g = e.accelerationIncludingGravity;
+    }
+    const gi = e.accelerationIncludingGravity;
+    if (gi && gi.x != null) {
+      // inclinación tipo volante: en horizontal usa el eje largo, en vertical el corto
+      const ang = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
+      const land = Math.abs(ang) === 90 || ang === 270;
+      s.tx = (land ? gi.y : gi.x) * (ang === 180 || ang === 270 || ang === -90 ? -1 : 1);
+    }
+    if (x == null) {
+      // sin "acceleration" pura: se quita la gravedad con un filtro
+      if (!gi || gi.x == null) return;
+      const g = gi;
       if (!grav) grav = { x: g.x, y: g.y, z: g.z };
       grav.x = grav.x * 0.9 + g.x * 0.1; grav.y = grav.y * 0.9 + g.y * 0.1; grav.z = grav.z * 0.9 + g.z * 0.1;
       x = g.x - grav.x; y = g.y - grav.y; z = g.z - grav.z;
-    } else return;
+    }
     s.x = x; s.y = y; s.z = z;
     const a = Math.hypot(x, y, z);
     s.a = a; if (a > peak) peak = a;
@@ -70,34 +80,42 @@ function startSensors() {
   // envía ~30 veces/s el pico del intervalo, para no perder golpes rápidos
   setInterval(() => {
     const r1 = (v) => Math.round(v * 10) / 10;
-    net.volatile({ t: 'm', d: { a: r1(peak), x: r1(s.x), y: r1(s.y), z: r1(s.z), b: r1(s.b), g: r1(s.g), r: Math.round(s.r) } });
+    net.volatile({ t: 'm', d: { a: r1(peak), x: r1(s.x), y: r1(s.y), z: r1(s.z), b: r1(s.b), g: r1(s.g), tx: r1(s.tx || 0), r: Math.round(s.r) } });
     $('meter').firstElementChild.style.width = Math.min(100, peak * 3) + '%';
     peak = 0;
   }, 33);
 }
 
 // ---- Botón de mantener ----
-const hold = $('hold');
-const press = (down) => (ev) => { ev.preventDefault(); hold.classList.toggle('on', down); net.send({ t: 'btn', d: { down } }); };
-hold.addEventListener('touchstart', press(true), { passive: false });
-hold.addEventListener('touchend', press(false), { passive: false });
-hold.addEventListener('touchcancel', press(false), { passive: false });
-hold.addEventListener('mousedown', press(true));
-hold.addEventListener('mouseup', press(false));
+const btns = $('btns');
+function renderButtons(list) {
+  btns.innerHTML = '';
+  list.forEach((b) => {
+    const el = document.createElement('button');
+    el.className = 'pbtn'; el.textContent = b.label; el.style.color = myColor;
+    const press = (down) => (ev) => { ev.preventDefault(); el.classList.toggle('on', down); net.send({ t: 'btn', d: { down, b: b.id } }); };
+    el.addEventListener('touchstart', press(true), { passive: false });
+    el.addEventListener('touchend', press(false), { passive: false });
+    el.addEventListener('touchcancel', press(false), { passive: false });
+    el.addEventListener('mousedown', press(true));
+    el.addEventListener('mouseup', press(false));
+    btns.appendChild(el);
+  });
+}
 
 // ---- Mensajes de la pantalla ----
 net.on('host', ({ msg }) => {
   if (msg.type === 'text') {
     $('title').textContent = msg.title || '';
     $('sub').textContent = msg.sub || '';
-    hold.style.display = msg.button ? 'block' : 'none';
-    if (msg.button) hold.textContent = msg.button;
+    if (msg.buttons) renderButtons(msg.buttons);
+    else renderButtons(msg.button ? [{ id: 'main', label: msg.button }] : []);
   } else if (msg.type === 'vibrate') {
     navigator.vibrate?.(msg.ms || 100);
   } else if (msg.type === 'closed') {
     $('title').textContent = 'La partida terminó';
     $('sub').textContent = 'Recarga para unirte a otra sala';
-    hold.style.display = 'none';
+    renderButtons([]);
   }
 });
 net.on('close', () => { if (joined) { $('title').textContent = 'Conexión perdida'; $('sub').textContent = 'Recarga la página'; } });

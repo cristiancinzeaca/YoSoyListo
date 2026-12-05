@@ -6,6 +6,7 @@ const ctx = cv.getContext('2d');
 const W = 1920, H = 1080; // resolución lógica
 
 const players = new Map(); // id -> {id,name,color,slot,party,m,bot}
+const GAMES = [Ring, Kart, Bolos, Cohete];
 const demo = new URLSearchParams(location.search).has('demo');
 
 const api = {
