@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { background: #0a0014; color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { background: radial-gradient(ellipse at top, #2a0050 0%, #0a0014 60%); min-height: 100vh; }
+.logo { font-size: 64px; font-weight: 900; letter-spacing: 4px; text-align: center; color: #22e4ff; text-shadow: 0 0 12px #22e4ff, 0 0 32px #22e4ff; }
+.logo span { color: #ff2bd6; text-shadow: 0 0 12px #ff2bd6, 0 0 32px #ff2bd6; }
+.logo.small { font-size: 28px; letter-spacing: 2px; }
+.btn { font: inherit; font-size: 22px; font-weight: 900; letter-spacing: 1px; padding: 16px 28px; border-radius: 14px; border: 0; cursor: pointer;
+  background: linear-gradient(90deg, #ff2bd6, #8a2bff); color: #fff; box-shadow: 0 0 20px rgba(255, 43, 214, .5); }
+.btn:active { transform: scale(.97); }
+.btn.ghost { background: transparent; border: 2px solid #3a1d5c; box-shadow: none; }
+.hint { font-size: 14px; opacity: .6; text-align: center; }
+
+/* ---- Pantalla (tele) ---- */
+
+  body.host { overflow: hidden; }
+  #lobby { position: fixed; inset: 0; display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; padding: 40px 60px; align-items: center; }
+  #lobby .left { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  #qr { width: 300px; height: 300px; border-radius: 18px; box-shadow: 0 0 30px #22e4ff88; background: #fff; }
+  #code { font-size: 80px; font-weight: 900; letter-spacing: 14px; color: #b6ff3b; text-shadow: 0 0 18px #b6ff3b; }
+  #url { font-size: 16px; opacity: .7; word-break: break-all; text-align: center; }
+  #players { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 28px; }
+  .pcard { height: 110px; border-radius: 16px; border: 3px dashed #3a1d5c; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; }
+  .pcard small { font-size: 15px; font-weight: 600; opacity: .8; margin-top: 4px; }
+  .pcard .bar { width: 70%; height: 8px; border-radius: 4px; background: #1d0838; margin-top: 8px; overflow: hidden; }
+  .pcard .bar div { height: 100%; width: 0; background: currentColor; }
+  #games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .game { padding: 22px 16px; border-radius: 18px; background: #1a0636; border: 2px solid #3a1d5c; cursor: pointer; text-align: center; transition: .15s; }
+  .game:hover { border-color: #ff2bd6; box-shadow: 0 0 24px #ff2bd666; transform: translateY(-3px); }
+  .game .ico { font-size: 54px; }
+  .game h3 { font-size: 24px; margin: 6px 0; }
+  .game p { font-size: 14px; opacity: .75; }
+  #party { width: 100%; margin-top: 18px; }
+  h2 { font-size: 22px; opacity: .8; letter-spacing: 2px; }
+  #cv { position: fixed; inset: 0; width: 100vw; height: 100vh; display: none; }
+  #fs { position: fixed; right: 14px; bottom: 14px; font-size: 14px; padding: 8px 12px; }
+  #warn { color: #ffb020; font-size: 15px; text-align: center; max-width: 360px; }
+
+/* ---- Mando (móvil) ---- */
+
+  body.mando { display:flex; flex-direction:column; min-height:100dvh; padding:20px; gap:16px; user-select:none; -webkit-user-select:none; touch-action:manipulation; }
+  #join { display:flex; flex-direction:column; gap:14px; margin:auto 0; }
+  input { font:inherit; font-size:22px; padding:14px; border-radius:12px; border:2px solid #3a1d5c; background:#12002a; color:#fff; text-transform:uppercase; text-align:center; }
+  #pad { display:none; flex:1; flex-direction:column; gap:16px; }
+  #who { font-size:20px; font-weight:800; text-align:center; padding:10px; border-radius:12px; }
+  #title { font-size:30px; font-weight:900; text-align:center; margin-top:10px; }
+  #sub { font-size:18px; text-align:center; opacity:.85; }
+  #hold { flex:1; min-height:200px; border-radius:24px; border:4px solid currentColor; background:transparent; color:#fff; font:inherit; font-size:28px; font-weight:900; display:none; }
+  #hold.on { background:rgba(255,255,255,.15); }
+  #meter { height:14px; border-radius:7px; background:#1d0838; overflow:hidden; }
+  #meter div { height:100%; width:0; background:linear-gradient(90deg,#22e4ff,#ff2bd6); transition:width .05s; }
+  #err { color:#ff6b6b; text-align:center; min-height:1em; }
+
+#name { text-transform: none; }

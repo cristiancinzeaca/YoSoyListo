@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiesta Neón</title>
+<link rel="stylesheet" href="/jocneon/neon.css">
+</head>
+<body class="host">
+  <div id="lobby">
+    <div class="left">
+      <h1 class="logo">FIESTA <span>NEÓN</span></h1>
+      <img id="qr" alt="QR">
+      <div id="code">····</div>
+      <div id="url">Conectando…</div>
+      <div id="warn"></div>
+    </div>
+    <div class="right">
+      <h2>JUGADORES (escanea el QR con el móvil)</h2>
+      <div id="players"></div>
+      <h2>ELIGE JUEGO</h2>
+      <div id="games"></div>
+      <button class="btn" id="party">🎉 FIESTA COMPLETA — los 3 juegos seguidos</button>
+    </div>
+  </div>
+  <canvas id="cv"></canvas>
+  <button class="btn ghost" id="fs">Pantalla completa</button>
+
+<script src="/jocneon/net.js"></script>
+<script src="/jocneon/games.js"></script>
+<script src="/jocneon/host.js"></script>
+</body>
+</html>

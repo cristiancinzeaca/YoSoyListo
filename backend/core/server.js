@@ -27,6 +27,7 @@ const chat = require('../modules/chat/service');
 const seoPages = require('../modules/seo/pages');
 const actualidad = require('../modules/seo/actualidad');
 const { attachMultiplayer } = require('../modules/multiplayer/hub');
+const { attachFiestaNeon } = require('../modules/fiesta-neon/hub');
 
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 const isProduction = process.env.NODE_ENV === 'production' || !!process.env.RAILWAY_ENVIRONMENT;
@@ -200,6 +201,11 @@ function createApp() {
     res.set('Cache-Control', 'no-cache').sendFile(path.join(PUBLIC_DIR, 'online.html'));
   });
 
+  // Fiesta Neón: la tele abre /jocneon/ y los móviles /jocneon/m (mando).
+  app.get('/jocneon/m', (req, res) => {
+    res.set('Cache-Control', 'no-cache').sendFile(path.join(PUBLIC_DIR, 'jocneon', 'mando.html'));
+  });
+
   // Web pública del juego (carpeta public/).
   app.use(
     express.static(PUBLIC_DIR, {
@@ -226,6 +232,18 @@ function createServer(deps) {
   const app = createApp();
   const server = http.createServer(app);
   server.visits = app.visits;
+  // Fiesta Neón tiene su propio WebSocket (/jocneon/ws). Se atiende antes que el de /ws,
+  // que rechazaría cualquier otra ruta.
+  const fiestaNeon = attachFiestaNeon();
+  server.fiestaNeon = fiestaNeon;
+  const emit = server.emit;
+  server.emit = function (event, req, socket, head) {
+    if (event === 'upgrade' && fiestaNeon.handles(req)) {
+      fiestaNeon.handleUpgrade(req, socket, head);
+      return true;
+    }
+    return emit.apply(this, arguments);
+  };
   const multiplayer = attachMultiplayer(server, deps);
   server.multiplayer = multiplayer;
   live.setStats(multiplayer.stats);
@@ -266,6 +284,7 @@ if (require.main === module) {
   const shutdown = (signal) => {
     console.log(`${signal} recibido, cerrando...`);
     server.multiplayer.close();
+    server.fiestaNeon.close();
     server.visits.flush().catch(() => {});
     server.close(() => process.exit(0));
     setTimeout(() => process.exit(0), 10_000).unref();
