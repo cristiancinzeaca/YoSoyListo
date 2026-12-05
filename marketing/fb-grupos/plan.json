@@ -1,0 +1,467 @@
+[
+ {
+  "day": 1,
+  "date": "2026-12-06",
+  "time": "16:01",
+  "posts": [
+   {
+    "post": "G01",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "G01",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "E01",
+    "group": {
+     "id": "253030792733508",
+     "name": "Yo estuve en EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "date": "2026-12-07",
+  "time": "16:06",
+  "posts": [
+   {
+    "post": "G02",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "G02",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "X01",
+    "group": {
+     "id": "1441075612844015",
+     "name": "Españoles en Francia..",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "date": "2026-12-08",
+  "time": "16:11",
+  "posts": [
+   {
+    "post": "G03",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "G03",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "E02",
+    "group": {
+     "id": "amigosdelaegb",
+     "name": "Amigos de la EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "date": "2026-12-09",
+  "time": "16:16",
+  "posts": [
+   {
+    "post": "G04",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "G04",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "X02",
+    "group": {
+     "id": "2103278223420353",
+     "name": "Españoles y españolas en Suiza",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "date": "2026-12-10",
+  "time": "16:21",
+  "posts": [
+   {
+    "post": "G05",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "G05",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "E03",
+    "group": {
+     "id": "253030792733508",
+     "name": "Yo estuve en EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "date": "2026-12-11",
+  "time": "16:26",
+  "posts": [
+   {
+    "post": "G06",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "G06",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "X03",
+    "group": {
+     "id": "1174758089983481",
+     "name": "Españoles en alemania",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "date": "2026-12-12",
+  "time": "16:31",
+  "posts": [
+   {
+    "post": "G07",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "G07",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "E04",
+    "group": {
+     "id": "amigosdelaegb",
+     "name": "Amigos de la EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "date": "2026-12-13",
+  "time": "16:36",
+  "posts": [
+   {
+    "post": "G08",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "G08",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "X04",
+    "group": {
+     "id": "1441075612844015",
+     "name": "Españoles en Francia..",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "date": "2026-12-14",
+  "time": "16:41",
+  "posts": [
+   {
+    "post": "G09",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "G09",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "E05",
+    "group": {
+     "id": "253030792733508",
+     "name": "Yo estuve en EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "date": "2026-12-15",
+  "time": "16:46",
+  "posts": [
+   {
+    "post": "G10",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "G10",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "X05",
+    "group": {
+     "id": "2103278223420353",
+     "name": "Españoles y españolas en Suiza",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "date": "2026-12-16",
+  "time": "16:51",
+  "posts": [
+   {
+    "post": "G11",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "G11",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "E06",
+    "group": {
+     "id": "amigosdelaegb",
+     "name": "Amigos de la EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 12,
+  "date": "2026-12-17",
+  "time": "16:56",
+  "posts": [
+   {
+    "post": "G12",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "G12",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "X06",
+    "group": {
+     "id": "1174758089983481",
+     "name": "Españoles en alemania",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 13,
+  "date": "2026-12-18",
+  "time": "17:01",
+  "posts": [
+   {
+    "post": "G13",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "G13",
+    "group": {
+     "id": "935610956129331",
+     "name": "Reto Mental: Trivia y Cultura General",
+     "promo": true
+    }
+   },
+   {
+    "post": "E07",
+    "group": {
+     "id": "253030792733508",
+     "name": "Yo estuve en EGB",
+     "promo": false
+    }
+   }
+  ]
+ },
+ {
+  "day": 14,
+  "date": "2026-12-19",
+  "time": "17:06",
+  "posts": [
+   {
+    "post": "G14",
+    "group": {
+     "id": "2407807889539942",
+     "name": "Cultura General y de todo un poco",
+     "promo": false
+    }
+   },
+   {
+    "post": "G14",
+    "group": {
+     "id": "995477740553933",
+     "name": "Fanaticos del Saber y Ganar",
+     "promo": true
+    }
+   },
+   {
+    "post": "X07",
+    "group": {
+     "id": "1441075612844015",
+     "name": "Españoles en Francia..",
+     "promo": true
+    }
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "date": "2026-12-20",
+  "time": "17:11",
+  "posts": [
+   {
+    "post": "G15",
+    "group": {
+     "id": "1291901662971506",
+     "name": "SABER Y GANAR ESPAÑA",
+     "promo": true
+    }
+   },
+   {
+    "post": "G15",
+    "group": {
+     "id": "1406225373532857",
+     "name": "Datos y preguntas de cultura general",
+     "promo": true
+    }
+   },
+   {
+    "post": "E08",
+    "group": {
+     "id": "amigosdelaegb",
+     "name": "Amigos de la EGB",
+     "promo": false
+    }
+   }
+  ]
+ }
+]
