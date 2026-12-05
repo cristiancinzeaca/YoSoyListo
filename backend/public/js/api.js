@@ -105,3 +105,17 @@ async function reportQuestion(questionId) {
     window.alert(err.message);
   }
 }
+
+// En la app de Android (WebView) no existe navigator.share: usamos el «Compartir» nativo de Android
+// (WhatsApp, Telegram…) a través del puente window.YSLAds. Así funcionan todos los botones de compartir.
+(function () {
+  try {
+    if (!navigator.share && window.YSLAds && typeof window.YSLAds.share === 'function') {
+      navigator.share = async ({ title, text, url } = {}) => {
+        window.YSLAds.share([text, url].filter(Boolean).join('\n'), title || 'Yo Soy Listo');
+      };
+    }
+  } catch {
+    /* sin puente */
+  }
+})();

@@ -1,6 +1,7 @@
 package es.yosoylisto.app;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
@@ -189,6 +190,21 @@ final class AdsBridge {
                 }
             });
             ad.show(activity);
+        });
+    }
+
+    /** «Compartir» nativo de Android (WhatsApp, Telegram…): la WebView no tiene navigator.share. */
+    @JavascriptInterface
+    public void share(String text, String title) {
+        main.post(() -> {
+            Intent send = new Intent(Intent.ACTION_SEND);
+            send.setType("text/plain");
+            send.putExtra(Intent.EXTRA_TEXT, text == null ? "" : text);
+            try {
+                activity.startActivity(Intent.createChooser(send, title == null ? "Compartir" : title));
+            } catch (Exception ignored) {
+                // sin apps para compartir
+            }
         });
     }
 

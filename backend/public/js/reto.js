@@ -94,7 +94,7 @@
     const r = state.result;
     const grid = r.answers.map((ok) => (ok ? '🟩' : '🟥')).join('');
     const text = `Reto diario Yo Soy Listo · ${shortDay(state.day)}${state.streak.streak ? ` · 🔥${state.streak.streak}` : ''}\n${grid}\n${r.correct}/10 · ${r.score.toLocaleString('es-ES')} puntos · puesto #${r.rank}\n¿Me superas?`;
-    const url = `${location.origin}/reto`;
+    const url = `${location.origin}/reto?utm_source=compartir`;
     try {
       if (navigator.share) await navigator.share({ title: 'Reto diario', text, url });
       else {
