@@ -214,7 +214,7 @@
     const wa = $('lb-wa');
     if (wa) {
       wa.hidden = PORTAL || msg.host !== state.me.id;
-      wa.href = `https://wa.me/?text=${encodeURIComponent(`⚔️ ¡Te reto a conquistar España! Únete a mi partida en Yo Soy Listo: ${location.origin}/conquista?c=${msg.code}`)}`;
+      wa.href = `https://wa.me/?text=${encodeURIComponent(`⚔️ ¡Te reto a conquistar España! Únete a mi partida en Yo Soy Listo: ${location.origin}/conquista?c=${msg.code}&utm_source=invitacion`)}`;
     }
     const list = $('lb-members');
     list.replaceChildren();
@@ -247,7 +247,7 @@
   $('lb-share').addEventListener('click', async () => {
     const code = state.lobby && state.lobby.code;
     if (!code) return;
-    let url = `${location.origin}/conquista?c=${code}`;
+    let url = `${location.origin}/conquista?c=${code}&utm_source=invitacion`;
     // En CrazyGames, el enlace de invitación lo da su SDK (abre el juego allí, en esta sala).
     if (PORTAL) url = (await YSL.inviteLink(code)) || `${location.origin}/portal/conquista?lang=${YSL.lang}&c=${code}`;
     const text = YSL && YSL.en ? '⚔️ I challenge you to conquer Spain! Join my game:' : '⚔️ ¡Te reto a conquistar España! Únete a mi partida en Yo Soy Listo:';

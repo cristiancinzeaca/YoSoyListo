@@ -261,6 +261,7 @@
     $('result-answered').textContent = result.answeredCount;
     $('result-streak').textContent = result.bestStreak;
 
+    state.lastResult = result;
     renderCoins(result);
     Player.nudgeSave(document.getElementById('end-save'));
     if (result.rank) {
@@ -301,4 +302,22 @@
   }
 
   begin();
+
+  // Retar a un amigo con el resultado (WhatsApp, etc.).
+  $('share-btn').addEventListener('click', async () => {
+    const r = state.lastResult;
+    if (!r) return;
+    const text = `⚡ He acertado ${r.correctCount} preguntas en 60 segundos en el Blitz de Yo Soy Listo (racha de ${r.bestStreak}). ¿Me superas?`;
+    const url = `${location.origin}/blitz?utm_source=compartir`;
+    try {
+      if (navigator.share) await navigator.share({ title: 'Blitz', text, url });
+      else {
+        await navigator.clipboard.writeText(`${text}\n${url}`);
+        $('share-btn').textContent = '✅ Copiado: pégalo en WhatsApp';
+      }
+    } catch {
+      // cancelado
+    }
+  });
 })();
+
