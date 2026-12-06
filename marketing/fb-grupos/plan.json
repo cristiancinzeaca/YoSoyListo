@@ -58,6 +58,14 @@
      "name": "Españoles en Francia..",
      "promo": true
     }
+   },
+   {
+    "post": "X01",
+    "group": {
+     "id": "2103278223420353",
+     "name": "Españoles y españolas en Suiza",
+     "promo": true
+    }
    }
   ]
  },
@@ -116,9 +124,17 @@
    {
     "post": "X02",
     "group": {
-     "id": "2103278223420353",
-     "name": "Españoles y españolas en Suiza",
+     "id": "1174758089983481",
+     "name": "Españoles en alemania",
      "promo": true
+    }
+   },
+   {
+    "post": "X02",
+    "group": {
+     "id": "450586295313092",
+     "name": "Españoles en Londres",
+     "promo": false
     }
    }
   ]
@@ -178,8 +194,16 @@
    {
     "post": "X03",
     "group": {
-     "id": "1174758089983481",
-     "name": "Españoles en alemania",
+     "id": "2141091846123594",
+     "name": "Españoles por holanda",
+     "promo": true
+    }
+   },
+   {
+    "post": "X03",
+    "group": {
+     "id": "159579064641",
+     "name": "Españoles que vivieron y los que aún viven en Bélgica",
      "promo": true
     }
    }
@@ -235,6 +259,14 @@
      "id": "935610956129331",
      "name": "Reto Mental: Trivia y Cultura General",
      "promo": true
+    }
+   },
+   {
+    "post": "X04",
+    "group": {
+     "id": "234160649982370",
+     "name": "Españoles en Amsterdam",
+     "promo": false
     }
    },
    {
@@ -306,6 +338,14 @@
      "name": "Españoles y españolas en Suiza",
      "promo": true
     }
+   },
+   {
+    "post": "X05",
+    "group": {
+     "id": "1174758089983481",
+     "name": "Españoles en alemania",
+     "promo": true
+    }
    }
   ]
  },
@@ -364,8 +404,16 @@
    {
     "post": "X06",
     "group": {
-     "id": "1174758089983481",
-     "name": "Españoles en alemania",
+     "id": "450586295313092",
+     "name": "Españoles en Londres",
+     "promo": false
+    }
+   },
+   {
+    "post": "X06",
+    "group": {
+     "id": "2141091846123594",
+     "name": "Españoles por holanda",
      "promo": true
     }
    }
@@ -426,9 +474,17 @@
    {
     "post": "X07",
     "group": {
-     "id": "1441075612844015",
-     "name": "Españoles en Francia..",
+     "id": "159579064641",
+     "name": "Españoles que vivieron y los que aún viven en Bélgica",
      "promo": true
+    }
+   },
+   {
+    "post": "X07",
+    "group": {
+     "id": "234160649982370",
+     "name": "Españoles en Amsterdam",
+     "promo": false
     }
    }
   ]
