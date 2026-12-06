@@ -106,19 +106,17 @@ async function register({ email, password, name, guestToken } = {}, base) {
   const needsVerify = mail.configured();
   const { id, linked } = await players.createLocal({ email: e, wantedName, passwordHash: await hashPassword(password), verified: !needsVerify, guestToken });
   if (!linked) await shop.grantWelcome(id);
+  const token = await players.createSession(id);
+  const out = { player: await players.findById(id), token, created: !linked };
+  // El correo de confirmación se envía, pero no bloquea: se puede jugar desde ya.
   if (needsVerify) {
     const row = (await byEmail(e)).find((r) => r.id === id);
-    canMail(e, 'verify');
-    try {
-      await sendVerify(row, base);
-    } catch (err) {
-      console.error('[correo] verificación', err.message);
-      throw httpError(502, 'Tu cuenta está creada, pero no hemos podido enviarte el correo. Prueba «Reenviar correo» en un rato.');
+    if (canMail(e, 'verify')) {
+      await sendVerify(row, base).catch((err) => console.error('[correo] verificación', err.message));
     }
-    return { needsVerification: true, email: e };
+    out.verifyPending = true;
   }
-  const token = await players.createSession(id);
-  return { player: await players.findById(id), token, created: !linked };
+  return out;
 }
 
 // Entrar.
@@ -133,11 +131,6 @@ async function login({ email, password } = {}) {
     throw httpError(401, google ? 'Esa cuenta se creó con Google: usa «Entrar con Google».' : 'Correo o contraseña incorrectos');
   }
   fails.delete(e);
-  if (!row.email_verified && mail.configured()) {
-    const err = httpError(403, 'Confirma tu correo: te enviamos un enlace al crear la cuenta.');
-    err.code = 'unverified';
-    throw err;
-  }
   const token = await players.createSession(row.id);
   return { player: await players.findById(row.id), token, created: false };
 }
