@@ -119,6 +119,10 @@ EXPAT_GROUPS = [
     {"id": "1441075612844015", "name": "Españoles en Francia..", "promo": True},
     {"id": "2103278223420353", "name": "Españoles y españolas en Suiza", "promo": True},
     {"id": "1174758089983481", "name": "Españoles en alemania", "promo": True},
+    {"id": "450586295313092", "name": "Españoles en Londres", "promo": False},
+    {"id": "2141091846123594", "name": "Españoles por holanda", "promo": True},
+    {"id": "159579064641", "name": "Españoles que vivieron y los que aún viven en Bélgica", "promo": True},
+    {"id": "234160649982370", "name": "Españoles en Amsterdam", "promo": False},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -261,7 +265,9 @@ def main():
         if n % 2:
             day["posts"].append({"post": f'E{e + 1:02d}', "group": EGB_GROUPS[e % 2]}); e += 1
         else:
-            day["posts"].append({"post": f'X{x + 1:02d}', "group": EXPAT_GROUPS[x % 3]}); x += 1
+            for g in (EXPAT_GROUPS[(2 * x) % len(EXPAT_GROUPS)], EXPAT_GROUPS[(2 * x + 1) % len(EXPAT_GROUPS)]):
+                day["posts"].append({"post": f'X{x + 1:02d}', "group": g})
+            x += 1
         plan.append(day)
 
     json.dump(posts, open(os.path.join(HERE, 'posts.json'), 'w'), ensure_ascii=False, indent=1)
