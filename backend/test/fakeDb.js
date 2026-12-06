@@ -365,7 +365,9 @@ function createFakeDb() {
         return { data: [{ paid: top.length }], error: null };
       }
       if (name === 'count_visits') {
-        for (const r of args.p_rows) {
+        // Como Postgres: el parámetro jsonb llega como texto JSON, no como array.
+        if (typeof args.p_rows !== 'string') return { data: null, error: { message: 'invalid input syntax for type json' } };
+        for (const r of JSON.parse(args.p_rows)) {
           const row = tables.visits.find((v) => v.day === r.day && v.source === r.source && v.page === r.page);
           if (row) {
             row.views += r.views;
