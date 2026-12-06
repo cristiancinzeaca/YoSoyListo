@@ -93,7 +93,7 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
     if (!buffer.size) return;
     const rows = [...buffer.values()];
     buffer = new Map();
-    const { error } = await getDb().rpc('count_visits', { p_rows: rows });
+    const { error } = await getDb().rpc('count_visits', { p_rows: JSON.stringify(rows) });
     if (error) console.error('[visitas] guardar', error.message);
   }
 
