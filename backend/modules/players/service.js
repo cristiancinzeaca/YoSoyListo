@@ -161,13 +161,20 @@ async function loginWithGoogle(identity, guestToken, { onCreated } = {}) {
     if (identity.email) {
       const { data: byMail } = await db
         .from('players')
-        .select('id')
+        .select('id, email_verified')
         .eq('email', String(identity.email).trim().toLowerCase())
         .is('google_sub', null)
         .not('password_hash', 'is', null)
         .limit(1);
       if (byMail && byMail.length) {
-        await db.from('players').update({ google_sub: identity.sub, email_verified: true }).eq('id', byMail[0].id).select('id');
+        const patch = { google_sub: identity.sub, email_verified: true };
+        // Cuenta con ese correo pero sin confirmar: pudo crearla cualquiera. Google prueba que el correo es
+        // de esta persona, así que la contraseña ajena deja de valer y se cierran sus sesiones.
+        if (!byMail[0].email_verified) {
+          patch.password_hash = null;
+          await db.from('player_sessions').delete().eq('player_id', byMail[0].id);
+        }
+        await db.from('players').update(patch).eq('id', byMail[0].id).select('id');
         const token = await createSession(byMail[0].id);
         return { player: await findById(byMail[0].id), token, created: false };
       }

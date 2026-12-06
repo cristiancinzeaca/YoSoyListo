@@ -75,17 +75,17 @@ test('bloqueo tras 5 intentos fallidos', async () => {
   assert.equal(locked.status, 429);
 });
 
-test('con correo: hay que confirmar, y se puede recuperar la contraseña', async () => {
+test('con correo: se juega desde ya, se confirma después y se puede recuperar la contraseña', async () => {
   mail.configured = () => true;
   sent.length = 0;
   const r = await call('POST', '/api/auth/register', { email: 'eva@correo.es', password: 'manzanas-verdes' });
   assert.equal(r.status, 201);
-  assert.equal(r.body.needsVerification, true);
-  assert.equal(r.body.token, undefined);
+  assert.equal(r.body.verifyPending, true);
+  assert.ok(r.body.token, 'entra sin esperar al correo');
+  assert.equal(sent.length, 1, 'el correo de confirmación sale igualmente');
 
   const early = await call('POST', '/api/auth/login', { email: 'eva@correo.es', password: 'manzanas-verdes' });
-  assert.equal(early.status, 403);
-  assert.equal(early.body.code, 'unverified');
+  assert.equal(early.status, 200, 'sin confirmar también puede entrar');
 
   const v = await call('POST', '/api/auth/verify', { token: tokenFrom(sent[0].url) });
   assert.equal(v.status, 200);
@@ -102,6 +102,16 @@ test('con correo: hay que confirmar, y se puede recuperar la contraseña', async
   assert.equal(rr.status, 200);
   assert.equal((await call('GET', '/api/players/me', undefined, v.body.token)).status, 401, 'cierra las demás sesiones');
   assert.equal((await call('POST', '/api/auth/login', { email: 'eva@correo.es', password: 'peras-maduras' })).status, 200);
+});
+
+test('si el correo de Google coincide con una cuenta sin confirmar, la contraseña ajena deja de valer', async () => {
+  mail.configured = () => true;
+  const intruso = await call('POST', '/api/auth/register', { email: 'lola@example.com', password: 'no-es-mio-123', name: 'Intruso' });
+  assert.ok(intruso.body.token);
+  const g = await login(base, 'Lola', { email: 'lola@example.com' });
+  assert.equal(g.player.id, intruso.body.player.id);
+  assert.equal((await call('GET', '/api/players/me', undefined, intruso.body.token)).status, 401, 'cierra su sesión');
+  assert.equal((await call('POST', '/api/auth/login', { email: 'lola@example.com', password: 'no-es-mio-123' })).status, 401);
 });
 
 test('Google con el mismo correo entra en la misma cuenta', async () => {
