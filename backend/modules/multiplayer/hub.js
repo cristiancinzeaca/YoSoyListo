@@ -172,8 +172,11 @@ function attachMultiplayer(server, deps = {}) {
     if (participants.length === 0) return;
     const taken = participants.map((p) => p.name);
     const avgScore = participants.reduce((sum, p) => sum + mm.matchRating(p), 0) / participants.length;
+    const rookieSkill = mm.rookieBotSkill(participants);
+    const botSkill = rookieSkill !== null ? Math.min(rookieSkill, mm.botSkillFor(avgScore)) : mm.botSkillFor(avgScore);
     while (participants.length < cfg.players) {
-      const bot = createBot(taken, { skill: mm.botSkillFor(avgScore) });
+      const bot = createBot(taken, { skill: botSkill });
+      if (rookieSkill !== null) bot.rookie = true;
       taken.push(bot.name);
       participants.push(bot);
     }

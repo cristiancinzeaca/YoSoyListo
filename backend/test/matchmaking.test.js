@@ -40,3 +40,18 @@ test('bots a la medida', () => {
   assert.ok(mm.botSkillFor(5000) <= 0.85);
   assert.ok(mm.botSkillFor(0) >= 0.35);
 });
+
+test('Conquista: bots flojos para novatos que aún no han ganado, endureciéndose partida a partida', () => {
+  const { rookieBotSkill, ROOKIE_GAMES } = require('../modules/multiplayer/matchmaking');
+  assert.equal(rookieBotSkill([{ conquistaPlayed: 0, conquistaWon: 0 }]), 0.3);
+  assert.ok(rookieBotSkill([{ conquistaPlayed: 3, conquistaWon: 0 }]) > 0.3);
+  assert.ok(rookieBotSkill([{ conquistaPlayed: 3, conquistaWon: 0 }]) < 0.45);
+  // Sin datos (jugador recién creado) también cuenta como novato.
+  assert.equal(rookieBotSkill([{}]), 0.3);
+  // Ya ganó una, o ya lleva sus partidas: bots normales.
+  assert.equal(rookieBotSkill([{ conquistaPlayed: 1, conquistaWon: 1 }]), null);
+  assert.equal(rookieBotSkill([{ conquistaPlayed: ROOKIE_GAMES, conquistaWon: 0 }]), null);
+  // Si en la sala hay alguien con experiencia, nada de facilidades.
+  assert.equal(rookieBotSkill([{ conquistaPlayed: 0 }, { conquistaPlayed: 9, conquistaWon: 4 }]), null);
+  assert.equal(rookieBotSkill([]), null);
+});

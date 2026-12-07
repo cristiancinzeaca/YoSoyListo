@@ -75,4 +75,15 @@ function botSkillFor(score) {
   return Math.max(0.35, Math.min(0.85, s));
 }
 
-module.exports = { MM, TIERS, matchRating, tierOf, windowFor, compatible, findPair, findGroup, botSkillFor };
+// Conquista para novatos: mientras ninguno de los humanos haya ganado aún una Conquista y lleven pocas
+// partidas, los bots son flojos (y se van endureciendo partida a partida). Así la primera victoria llega pronto.
+const ROOKIE_GAMES = 5;
+function rookieBotSkill(humans) {
+  if (!humans.length) return null;
+  const rookies = humans.every((p) => (p.conquistaWon ?? 0) === 0 && (p.conquistaPlayed ?? 0) < ROOKIE_GAMES);
+  if (!rookies) return null;
+  const played = Math.max(...humans.map((p) => p.conquistaPlayed ?? 0));
+  return 0.3 + played * 0.04;
+}
+
+module.exports = { MM, TIERS, matchRating, tierOf, windowFor, compatible, findPair, findGroup, botSkillFor, rookieBotSkill, ROOKIE_GAMES };
