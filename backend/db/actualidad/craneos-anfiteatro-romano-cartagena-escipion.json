@@ -1,0 +1,35 @@
+{
+  "slug": "craneos-anfiteatro-romano-cartagena-escipion",
+  "date": "2026-12-07",
+  "category": "historia",
+  "title": "Cráneos del anfiteatro de Cartagena: test de Roma y Cartago",
+  "h1": "390 cráneos bajo el anfiteatro de Cartagena: ¿cuánto sabes de Escipión, Aníbal y Qart Hadasht?",
+  "description": "Hallan unos 390 cráneos bajo el anfiteatro romano de Cartagena, quizá de la conquista de Escipión. ¿Cuánto sabes de Roma y Cartago? 15 preguntas.",
+  "news": "El miércoles 2 de diciembre de 2026, el equipo dirigido por el arqueólogo José Miguel Noguera presentó en Cartagena un depósito con unos 390 cráneos humanos, casi 300 huesos más y 22 cráneos de caballo, hallado bajo las gradas del anfiteatro romano, en el cerro de la Concepción. Los restos, sobre todo de varones de entre 20 y 35 años, son unos dos siglos anteriores al anfiteatro, y la hipótesis de trabajo los relaciona con la toma de la Qart Hadasht cartaginesa por Escipión en el 209 a. C. Se enviarán muestras al Instituto Max Planck de Leipzig para analizar su ADN.",
+  "intro": [
+    "Las excavaciones empezaron a finales de junio buscando más piezas del anfiteatro y acabaron destapando algo que nadie esperaba: un hueco lleno de calaveras apiladas en varias capas, con una moneda hispano-cartaginesa dentro de una de ellas. Los investigadores de la Universidad de Murcia insisten en la prudencia, porque todavía faltan dataciones por radiocarbono, análisis de isótopos y ADN, pero la alcaldesa ya lo ha comparado con un ejército enterrado. Si se confirma la hipótesis, sería la huella física de uno de los episodios más violentos de la guerra entre Roma y Cartago en la península.",
+    "La noticia es la excusa ideal para repasar una época que cambió la historia de Hispania: la ciudad que fundó Asdrúbal, la cruzada de Aníbal hacia Italia con sus elefantes y la respuesta de un joven general romano que acabaría ganándose el apodo de «el Africano». Mezclamos el hallazgo con historia antigua y geografía; despliega cada respuesta para comprobar si has acertado."
+  ],
+  "sources": [
+    { "title": "Euronews: El enigma de los 390 cráneos bajo el anfiteatro romano de Cartagena", "url": "https://es.euronews.com/2026/12/03/enigma-390-craneos-conquista-romana-ejercito-enterrado-anfiteatro-cartagena" },
+    { "title": "Infobae (EFE): Hallan 400 cráneos bajo el anfiteatro de Cartagena que podrían ser de la época de Escipión", "url": "https://www.infobae.com/espana/agencias/2026/12/02/hallan-400-craneos-bajo-el-anfiteatro-de-cartagena-que-podrian-ser-de-la-epoca-de-escipion/" },
+    { "title": "Ara: Encuentran 390 cráneos bajo el anfiteatro de Cartagena", "url": "https://es.ara.cat/cultura/historia/encuentran-390-craneos-anfiteatro-cartagena-epoca-escipion_1_5931305.html" }
+  ],
+  "questions": [
+    ["¿Bajo qué monumento romano de Cartagena se han hallado unos 390 cráneos humanos?", "El anfiteatro", ["El teatro", "El foro", "Las termas"], 1, "Aparecieron en un hueco del cerro de la Concepción, bajo las gradas del anfiteatro."],
+    ["¿Cuántos cráneos humanos se han identificado aproximadamente en el depósito de Cartagena?", "Unos 390", ["Unos 40", "Unos 1.200", "Unos 3.900"], 1, "Además hay casi 300 huesos humanos más y 22 cráneos de caballo."],
+    ["¿De qué animal se han encontrado 22 cráneos junto a los restos humanos de Cartagena?", "Caballo", ["Elefante", "Toro", "Jabalí"], 2, null],
+    ["¿Qué general romano conquistó la Cartagena púnica en el 209 a. C.?", "Publio Cornelio Escipión", ["Julio César", "Pompeyo", "Marco Antonio"], 1, "Por su victoria final sobre Cartago se le conoce como Escipión el Africano."],
+    ["¿Cómo llamaban los cartagineses a la ciudad que hoy es Cartagena?", "Qart Hadasht", ["Gadir", "Malaka", "Emporion"], 2, "Gadir era Cádiz, Malaka era Málaga y Emporion, la colonia griega de Ampurias."],
+    ["¿Qué significa «Qart Hadasht», el nombre púnico de Cartagena (y también de Cartago)?", "Ciudad nueva", ["Ciudad del mar", "Puerto sagrado", "Ciudad de plata"], 3, "Las dos ciudades comparten nombre: Cartago, en África, y la «nueva Cartago» en Hispania."],
+    ["¿Con qué nombre latino se conoció Cartagena tras la conquista romana?", "Carthago Nova", ["Tarraco", "Hispalis", "Caesaraugusta"], 1, "Tarraco es Tarragona, Hispalis es Sevilla y Caesaraugusta, Zaragoza."],
+    ["¿Qué general cartaginés fundó Qart Hadasht hacia el año 227 a. C.?", "Asdrúbal el Bello", ["Aníbal", "Amílcar Barca", "Magón"], 3, "Asdrúbal era yerno de Amílcar Barca y cuñado de Aníbal."],
+    ["¿En qué guerra entre Roma y Cartago cayó Qart Hadasht en manos romanas?", "La Segunda Guerra Púnica", ["La Primera Guerra Púnica", "La Tercera Guerra Púnica", "Las Guerras Médicas"], 2, "Se libró entre el 218 y el 201 a. C."],
+    ["¿Qué ciudad hispana, aliada de Roma, fue sitiada por Aníbal en el 219 a. C., lo que desencadenó la Segunda Guerra Púnica?", "Sagunto", ["Numancia", "Ampurias", "Tarraco"], 2, null],
+    ["¿Qué general cartaginés cruzó los Alpes con elefantes para invadir Italia?", "Aníbal", ["Asdrúbal", "Amílcar Barca", "Escipión"], 1, null],
+    ["¿En qué batalla del 202 a. C. derrotó Escipión a Aníbal, poniendo fin a la Segunda Guerra Púnica?", "Zama", ["Cannas", "Trasimeno", "Actium"], 2, "Cannas y Trasimeno fueron, al contrario, grandes victorias de Aníbal en Italia."],
+    ["¿En qué país actual estaban las ruinas de la ciudad de Cartago?", "Túnez", ["Libia", "Argelia", "Marruecos"], 2, "Cartago está junto a la actual ciudad de Túnez."],
+    ["¿Qué pueblo fundó la ciudad de Cartago?", "Los fenicios", ["Los griegos", "Los egipcios", "Los etruscos"], 2, "Según la tradición, colonos de la ciudad fenicia de Tiro."],
+    ["¿En qué comunidad autónoma se encuentra Cartagena?", "Región de Murcia", ["Comunidad Valenciana", "Andalucía", "Castilla-La Mancha"], 1, null]
+  ]
+}
