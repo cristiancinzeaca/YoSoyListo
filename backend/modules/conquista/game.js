@@ -67,6 +67,7 @@ class ConquistaGame {
       countries: p.countries || [],
       isBot: !!p.isBot,
       skill: p.skill ?? 0.6,
+      rookie: !!p.rookie,
       color: COLORS[i],
       connected: true,
       left: false,
@@ -310,7 +311,9 @@ class ConquistaGame {
   botGuess(q) {
     return (p) => {
       const isYear = /año/i.test(q.unit || '') && q.answer > 500 && q.answer < 2100;
-      const spread = isYear ? 25 * (1.4 - p.skill) : Math.abs(q.answer) * 0.25 * (1.3 - p.skill);
+      let spread = isYear ? 25 * (1.4 - p.skill) : Math.abs(q.answer) * 0.25 * (1.3 - p.skill);
+      // Bots de partidas de novatos: fallan más en las aproximaciones.
+      if (p.rookie) spread *= 1.8;
       let value = q.answer + gaussian() * spread;
       value = Math.abs(q.answer) >= 10 ? Math.round(value) : Math.round(value * 10) / 10;
       if (q.answer >= 0) value = Math.max(0, value);
