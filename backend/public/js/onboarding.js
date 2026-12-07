@@ -1,4 +1,5 @@
-// Tutorial de bienvenida: 4 pasos la primera vez que se abre el juego. Se puede saltar y volver a ver.
+// Bienvenida la primera vez: el botón grande lleva directo a una partida (Blitz, sin esperas);
+// el tutorial de 4 pasos queda para quien quiera verlo. Se puede saltar y volver a ver.
 (function () {
   const KEY = 'ysl_onboarded_v1';
   const STEPS = [
@@ -16,7 +17,7 @@
     wrap.className = 'onb';
     wrap.setAttribute('role', 'dialog');
     wrap.setAttribute('aria-modal', 'true');
-    wrap.innerHTML = '<div class="onb-card card"><button type="button" class="onb-skip">Saltar</button><img class="onb-img" alt=""><h2 class="onb-title"></h2><p class="onb-text"></p><div class="onb-dots"></div><button type="button" class="btn onb-next"></button></div>';
+    wrap.innerHTML = '<div class="onb-card card"><button type="button" class="onb-skip">Saltar</button><img class="onb-img" alt=""><h2 class="onb-title"></h2><p class="onb-text"></p><div class="onb-dots"></div><button type="button" class="btn onb-play">▶️ Jugar ya · 60 segundos</button><button type="button" class="btn btn-secondary onb-next"></button></div>';
     document.body.appendChild(wrap);
     const $ = (s) => wrap.querySelector(s);
     const close = () => { markSeen(); wrap.remove(); };
@@ -26,14 +27,15 @@
       $('.onb-title').textContent = s.title;
       $('.onb-text').textContent = s.text;
       $('.onb-dots').innerHTML = STEPS.map((_, k) => `<span class="${k === i ? 'on' : ''}"></span>`).join('');
-      $('.onb-next').textContent = i < STEPS.length - 1 ? 'Siguiente →' : '¡A jugar!';
+      $('.onb-next').textContent = i === 0 ? 'Ver cómo se juega →' : i < STEPS.length - 1 ? 'Siguiente →' : 'Cerrar';
     }
     $('.onb-skip').addEventListener('click', close);
+    $('.onb-play').addEventListener('click', () => { markSeen(); location.href = '/blitz'; });
     $('.onb-next').addEventListener('click', () => { if (i < STEPS.length - 1) { i += 1; render(); } else close(); });
     wrap.addEventListener('click', (e) => { if (e.target === wrap) close(); });
     document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { close(); document.removeEventListener('keydown', esc); } });
     render();
-    $('.onb-next').focus();
+    $('.onb-play').focus();
   }
 
   window.YSLOnboarding = { open };
