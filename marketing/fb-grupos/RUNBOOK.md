@@ -23,7 +23,13 @@ Cada día una tarea programada publica en 3 grupos de Facebook, **como la págin
      selector de archivos nativo, interceptar el input (`HTMLInputElement.prototype.click` →
      marcar `data-captured`, añadir al body) y usar `file_upload` con el `ref` del input.
    - Publicar («Postează» / «Publicar») y comprobar que aparece (o «en espera de aprobación»).
-4. Nada de enlaces, nada de comentarios en publicaciones ajenas, nada de mensajes privados.
+   - **Solo si `group.promo` es `true` y el post ya está publicado** (no si queda pendiente de
+     aprobación): escribir como Yo Soy Listo **un único primer comentario** en ese mismo post,
+     exactamente este texto (aprobado por Cristian el 8-dic-2026):
+     `Por si alguien quiere seguir jugando con preguntas así: https://www.yosoylisto.es/?utm_source=grupos 😊`
+     En grupos con `promo: false`, ningún enlace ni comentario.
+4. El enlace va solo en ese primer comentario propio (paso 3); nunca en el texto del post.
+   Nada de comentarios en publicaciones ajenas, nada de mensajes privados.
    No unirse a grupos nuevos. No publicar fuera de los grupos del plan.
 5. Al terminar, resumen breve: grupos publicados / pendientes de aprobación / saltados y por qué.
 
