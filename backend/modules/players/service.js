@@ -228,7 +228,7 @@ async function loginWithGoogle(identity, guestToken, { onCreated } = {}) {
 
 // Jugador de un portal de juegos (CrazyGames…): cuenta anónima creada al momento, sin correo.
 // No tiene fecha de nacimiento, así que nunca ve el modo +18.
-const PORTALS = ['crazygames', 'itch', 'web'];
+const PORTALS = ['crazygames', 'gamedistribution', 'itch', 'web'];
 async function createPortal(source, { onCreated } = {}) {
   if (!PORTALS.includes(source)) throw httpError(400, 'Portal no válido');
   const db = getDb();

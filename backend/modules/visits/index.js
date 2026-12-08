@@ -22,6 +22,7 @@ const HOSTS = [
   [/reddit/, 'reddit'],
   [/youtube|youtu\.be/, 'youtube'],
   [/crazygames/, 'crazygames'],
+  [/gamedistribution|gamemonetize|html5\.gamedistribution/, 'gamedistribution'],
   [/itch\.(io|zone)/, 'itch'],
   [/android-app:\/\/es\.yosoylisto|^es\.yosoylisto\.app/, 'android'],
 ];
