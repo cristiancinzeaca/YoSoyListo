@@ -342,6 +342,7 @@ function layout({ title, description, canonical, body, jsonld = [] }) {
 ${body}
     <footer class="site-footer">© Yo Soy Listo · <a href="/preguntas">Preguntas con respuestas</a> · <a href="/test-de-cultura-general">Test de cultura general</a> · <a href="/actualidad">Actualidad</a> · <a href="/privacidad">Privacidad</a></footer>
   </div>
+<script src="/js/visit.js" defer></script>
 </body>
 </html>`;
 }

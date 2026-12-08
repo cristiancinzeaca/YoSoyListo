@@ -88,6 +88,12 @@ function createApp() {
   app.use(compression());
   app.use('/api', cors());
   app.use(express.json({ limit: '1mb' }));
+  app.post('/api/visit', express.text({ type: '*/*', limit: '2kb' }), (req, res) => {
+    if (typeof req.body === 'string') {
+      try { req.body = JSON.parse(req.body); } catch { req.body = {}; }
+    }
+    app.visits.beacon(req, res);
+  });
 
   // Con dominio propio, la dirección antigua de Railway manda a la nueva (una sola copia para Google).
   app.use((req, res, next) => {
@@ -100,7 +106,6 @@ function createApp() {
 
   // Contador de visitas (sin cookies): por día, origen y página.
   app.visits = createVisits();
-  app.use(app.visits.middleware);
 
   app.get('/health', (req, res) => {
     res.json({ status: 'ok', service: 'yosoylisto-backend' });

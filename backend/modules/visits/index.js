@@ -1,4 +1,6 @@
 // Visitas a la web, sin cookies ni datos personales: por día, origen y página.
+// Solo cuentan las visitas de navegadores de verdad: cada página manda un aviso (/api/visit)
+// cuando se carga. Los robots que piden el HTML sin ejecutarlo ya no inflan las cifras.
 // Los «únicos» se cuentan con una huella de un solo día (IP + navegador + sal), que vive
 // solo en memoria y se tira a medianoche; a la base de datos llegan únicamente los totales.
 const crypto = require('crypto');
@@ -73,20 +75,26 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
     buffer.set(key, row);
   }
 
-  function middleware(req, res, next) {
-    if (req.method !== 'GET' || SKIP.test(req.path) || /\.[a-z0-9]{2,5}$/i.test(req.path)) return next();
-    if (!/text\/html/.test(req.get('accept') || '') || BOTS.test(req.get('user-agent') || '')) return next();
-    if (req.get('purpose') === 'prefetch' || req.get('sec-purpose')) return next();
-    res.on('finish', () => {
-      if (res.statusCode === 200) {
-        try {
-          record(req);
-        } catch (err) {
-          console.error('[visitas]', err.message);
-        }
-      }
-    });
-    next();
+  // Aviso desde la página: { page, src, ref } → se cuenta con la IP y el navegador de la petición.
+  function beacon(req, res) {
+    res.status(204).end();
+    const ua = req.get('user-agent') || '';
+    if (BOTS.test(ua)) return;
+    const b = req.body && typeof req.body === 'object' ? req.body : {};
+    const page = String(b.page || '/').slice(0, 120);
+    if (!page.startsWith('/') || SKIP.test(page)) return;
+    const fake = {
+      ip: req.ip,
+      path: page,
+      hostname: req.hostname,
+      query: { utm_source: typeof b.src === 'string' ? b.src : '' },
+      get: (k) => (k.toLowerCase() === 'referer' ? String(b.ref || '').slice(0, 300) : req.get(k)),
+    };
+    try {
+      record(fake);
+    } catch (err) {
+      console.error('[visitas]', err.message);
+    }
   }
 
   async function flush() {
@@ -100,7 +108,7 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   const timer = setInterval(() => flush().catch((e) => console.error('[visitas]', e.message)), flushMs);
   timer.unref();
 
-  return { middleware, flush, close: () => clearInterval(timer), _peek: () => [...buffer.values()] };
+  return { beacon, flush, close: () => clearInterval(timer), _peek: () => [...buffer.values()] };
 }
 
 module.exports = { createVisits, sourceOf };
