@@ -1418,3 +1418,7 @@ html.portal .chat-btn {
 .ad-reward { display: grid; gap: 4px; justify-items: center; margin-top: 12px; }
 .ad-reward small { color: var(--muted); }
 #ads-privacy .btn { margin: 4px auto 12px; }
+
+/* Enlace a la app de Google Play (solo Android, fuera de la app) */
+.play-badge { display: block; margin: 10px auto 0; text-align: center; color: #ffd84a; font-weight: 800; text-decoration: underline; }
+.play-badge[hidden] { display: none; }
