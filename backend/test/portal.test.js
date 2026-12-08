@@ -191,20 +191,23 @@ test('web sin cuenta: al entrar con Google se queda la misma cuenta', async () =
   assert.equal(res.created, false);
 });
 
-test('visitas: se cuentan las páginas (no bots ni ficheros) con su origen', async () => {
+test('visitas: solo cuentan las páginas que avisan desde el navegador (no bots ni HTML a secas)', async () => {
   const visits = server.visits;
   await visits.flush();
-  const html = { Accept: 'text/html', 'User-Agent': 'Mozilla/5.0 (iPhone) BytedanceWebview' };
-  await fetch(`http://${base}/`, { headers: { ...html, Referer: 'https://www.tiktok.com/' } });
-  await fetch(`http://${base}/conquista?utm_source=Instagram`, { headers: html });
-  await fetch(`http://${base}/`, { headers: { Accept: 'text/html', 'User-Agent': 'Googlebot/2.1' } });
-  await fetch(`http://${base}/styles.css`, { headers: html });
+  const ua = { 'User-Agent': 'Mozilla/5.0 (iPhone) BytedanceWebview' };
+  const beacon = (body, headers = ua) => fetch(`http://${base}/api/visit`, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8', ...headers }, body: JSON.stringify(body) });
+  // Pedir el HTML ya no cuenta: solo el aviso que manda la página al cargarse.
+  await fetch(`http://${base}/`, { headers: { Accept: 'text/html', ...ua } });
+  await beacon({ page: '/', ref: 'https://www.tiktok.com/' });
+  await beacon({ page: '/conquista', src: 'Instagram' });
+  await beacon({ page: '/' }, { 'User-Agent': 'Googlebot/2.1' });
+  await beacon({ page: '/api/admin' });
   await new Promise((r) => setTimeout(r, 50));
   await visits.flush();
   const rows = db.tables.visits;
   assert.deepEqual(rows.find((r) => r.page === '/' && r.source === 'tiktok'), { day: rows[0].day, source: 'tiktok', page: '/', views: 1, uniques: 1 });
   assert.ok(rows.find((r) => r.page === '/conquista' && r.source === 'instagram'));
-  assert.equal(rows.reduce((a, r) => a + r.views, 0), 2, 'sin bots ni ficheros');
+  assert.equal(rows.reduce((a, r) => a + r.views, 0), 2, 'sin bots, sin HTML a secas, sin rutas internas');
   const req = (h, q = {}) => ({ query: q, hostname: 'www.yosoylisto.es', get: (k) => h[k.toLowerCase()] });
   assert.equal(sourceOf(req({ referer: 'https://www.google.es/' })), 'google');
   assert.equal(sourceOf(req({})), 'directo');
