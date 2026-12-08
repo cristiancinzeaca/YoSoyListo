@@ -1,3 +1,10 @@
+// En Android (navegador, no dentro de la app) se ofrece la app de Google Play.
+(function () {
+  const ua = navigator.userAgent || '';
+  const badge = document.getElementById('play-badge');
+  if (badge && /Android/i.test(ua) && !/YoSoyListoApp/.test(ua)) badge.hidden = false;
+})();
+
 (function () {
   // Música medieval de fondo en el menú (suena tras el primer toque, como exigen los navegadores).
   if (window.FX && FX.music) FX.music.start();
