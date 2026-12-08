@@ -84,7 +84,13 @@
   if (!PORTAL) return;
   // El portal nos pide entrar en la sala de un amigo (invitación aceptada con el juego abierto).
   window.addEventListener('message', (e) => {
-    if (e.source !== window.parent || !e.data || e.data.ysl !== 'joinRoom') return;
+    if (e.source !== window.parent || !e.data) return;
+    // Anuncio del portal: el juego se calla mientras dura y vuelve a sonar al acabar.
+    if (e.data.ysl === 'adStart' || e.data.ysl === 'adEnd') {
+      if (window.FX && FX.mute) FX.mute(e.data.ysl === 'adStart');
+      return;
+    }
+    if (e.data.ysl !== 'joinRoom') return;
     const code = String(e.data.code || '').toUpperCase();
     if (/^[A-Z0-9]{3,12}$/.test(code)) location.href = `/portal/conquista?lang=${lang}&c=${code}`;
   });

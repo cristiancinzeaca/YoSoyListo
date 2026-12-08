@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yo Soy Listo · Trivia Conquest</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #1b1035; overflow: hidden; font-family: system-ui, sans-serif; }
+    iframe { border: 0; width: 100%; height: 100%; display: none; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+      background: radial-gradient(circle at 50% 35%, #3b1f7a, #1b1035 70%); color: #fff; text-align: center; padding: 20px; box-sizing: border-box; }
+    #splash h1 { margin: 0; font-size: clamp(28px, 6vw, 54px); color: #ffd23f; text-shadow: 0 4px 0 #7a3cff; }
+    #splash p { margin: 0; max-width: 520px; opacity: .85; font-size: clamp(14px, 2.4vw, 18px); }
+    #play { font: 800 clamp(20px, 4vw, 30px) system-ui, sans-serif; padding: 14px 56px; border: 0; border-radius: 16px; cursor: pointer;
+      background: linear-gradient(#ffe066, #f5b400); color: #3b1f00; box-shadow: 0 6px 0 #b07800; }
+    #play:active { transform: translateY(3px); box-shadow: 0 3px 0 #b07800; }
+    #play[disabled] { opacity: .6; cursor: default; }
+  </style>
+</head>
+<body>
+  <!-- El juego vive en www.yosoylisto.es (necesita nuestro servidor para el multijugador).
+       Esta página lo contiene, pone los anuncios de GameDistribution (antes de jugar y al acabar
+       una partida) y calla el juego mientras se ve un anuncio. -->
+  <div id="splash">
+    <h1>🏰 Trivia Conquest</h1>
+    <p>Online trivia for 3 players. Answer questions, win regions of Spain and knock down your rivals’ castles.</p>
+    <button id="play" type="button">▶ PLAY</button>
+  </div>
+  <iframe id="game" title="Yo Soy Listo" allow="autoplay; fullscreen; clipboard-write; vibrate"></iframe>
+  <script>
+    (function () {
+      var GAME = 'https://www.yosoylisto.es';
+      var GAME_ID = 'GD_GAME_ID'; // se cambia por el ID que da GameDistribution al crear el juego
+      var frame = document.getElementById('game');
+      var playBtn = document.getElementById('play');
+      var started = false;
+      var waitingPreroll = false;
+
+      var lang = (navigator.language || 'en').slice(0, 2).toLowerCase() === 'es' ? 'es' : 'en';
+      if (lang === 'es') {
+        playBtn.textContent = '▶ JUGAR';
+        document.querySelector('#splash p').textContent = 'Preguntas online para 3 jugadores. Responde, gana regiones de España y derriba los castillos rivales.';
+      }
+
+      function tellGame(msg) {
+        try { frame.contentWindow.postMessage({ ysl: msg }, GAME); } catch (e) { /* nada */ }
+      }
+      function startGame() {
+        if (started) return;
+        started = true;
+        waitingPreroll = false;
+        document.getElementById('splash').style.display = 'none';
+        frame.style.display = 'block';
+        frame.src = GAME + '/portal?portal=gamedistribution&lang=' + lang;
+      }
+
+      window.GD_OPTIONS = {
+        gameId: GAME_ID,
+        onEvent: function (event) {
+          switch (event.name) {
+            case 'SDK_GAME_PAUSE':
+              tellGame('adStart');
+              break;
+            case 'SDK_GAME_START':
+              tellGame('adEnd');
+              if (waitingPreroll) startGame();
+              break;
+            case 'AD_ERROR':
+            case 'SDK_ERROR':
+              tellGame('adEnd');
+              if (waitingPreroll) startGame();
+              break;
+          }
+        },
+      };
+      (function (d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s);
+        js.id = id;
+        js.src = 'https://html5.api.gamedistribution.com/main.min.js';
+        fjs.parentNode.insertBefore(js, fjs);
+      })(document, 'script', 'gamedistribution-jssdk');
+
+      function showAd() {
+        try {
+          if (typeof gdsdk !== 'undefined' && gdsdk.showAd) return gdsdk.showAd();
+        } catch (e) { /* sin anuncios */ }
+        return null;
+      }
+
+      // Pre-roll: al pulsar JUGAR. Si no hay anuncio (bloqueador, sin conexión…), el juego arranca igual.
+      playBtn.addEventListener('pointerup', function () {
+        if (waitingPreroll || started) return;
+        waitingPreroll = true;
+        playBtn.disabled = true;
+        var p = showAd();
+        if (!p) return startGame();
+        if (p.then) p.then(function () { if (waitingPreroll) startGame(); }, function () { startGame(); });
+        setTimeout(function () { if (waitingPreroll) startGame(); }, 8000);
+      });
+
+      // Mid-roll: al terminar una partida (pantalla final). El SDK respeta el tiempo mínimo entre anuncios.
+      window.addEventListener('message', function (e) {
+        if (e.origin !== GAME || !e.data || typeof e.data.ysl !== 'string') return;
+        if (e.data.ysl === 'gameplayStop') setTimeout(showAd, 1200);
+      });
+    })();
+  </script>
+</body>
+</html>

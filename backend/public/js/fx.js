@@ -746,8 +746,14 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 
+  // Silencio total (el portal lo pide mientras se ve un anuncio).
+  function mute(on) {
+    if (master && ctx) master.gain.setValueAtTime(on ? 0 : 0.35, ctx.currentTime);
+  }
+
   window.FX = {
     play,
+    mute,
     music: { start: musicStart, stop: () => musicStop() },
     vibrate,
     confetti,
