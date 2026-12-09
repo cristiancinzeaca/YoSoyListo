@@ -1,0 +1,35 @@
+{
+  "slug": "lo-mas-buscado-google-espana-2026",
+  "date": "2026-12-09",
+  "category": "general",
+  "title": "Lo más buscado en Google en España en 2026: test de 15 preguntas",
+  "h1": "Lo más buscado en Google en 2026: ¿cuánto sabes de lo que más nos interesó?",
+  "description": "El Mundial, los Juegos de Invierno, el eclipse y «La bola negra», lo más buscado en Google en España en 2026. Pon a prueba tu cultura general con 15 preguntas.",
+  "news": "El 9 de diciembre de 2026, Google publicó su informe anual «El año en búsquedas» para España. La Copa del Mundo 2026, que ganó la selección española, fue la tendencia número uno, seguida de los Juegos Olímpicos de Invierno de Milán-Cortina; en la lista también figuran la película «La bola negra» y el eclipse total de Sol del 12 de agosto.",
+  "intro": [
+    "Cada diciembre, Google repasa qué temas despertaron más curiosidad entre quienes buscan desde España. Este año, el deporte se ha llevado los dos primeros puestos: un Mundial que terminó con la segunda estrella para España y unos Juegos de Invierno en los que volvió a sonar el himno español en lo más alto del podio. La ciencia también tuvo su hueco, con un eclipse total que no se veía en la península desde hacía más de un siglo.",
+    "Hemos aprovechado esa lista para preparar un test que va más allá del dato del año: fútbol, deportes de invierno, astronomía, literatura, química y geografía. Algunas preguntas son de lo que pasó en 2026 y otras te servirán siempre. Responde y despliega cada respuesta para comprobarla."
+  ],
+  "sources": [
+    { "title": "Hipertextual: Google revela lo más buscado en España en 2026", "url": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/" },
+    { "title": "Infobae (Europa Press): El Mundial 2026 y los Juegos de Invierno encabezan lo más buscado en Google", "url": "https://www.infobae.com/america/agencias/2026/12/09/el-mundial-2026-y-los-juegos-olimpicos-de-invierno-encabezan-lo-mas-buscado-por-los-espanoles-en-google/" },
+    { "title": "El Independiente: Qué han buscado los españoles en Google este 2026", "url": "https://www.elindependiente.com/tendencias/2026/12/09/que-han-buscado-espanoles-google-2026/" }
+  ],
+  "questions": [
+    ["¿Qué fue la búsqueda tendencia número uno en Google en España en 2026?", "La Copa del Mundo de fútbol", ["Los Juegos Olímpicos de Invierno", "El eclipse total de Sol", "Eurovisión"], 1, "Los Juegos Olímpicos de Invierno quedaron en segundo lugar."],
+    ["¿Qué tres países organizaron el Mundial de fútbol de 2026?", "Estados Unidos, México y Canadá", ["Estados Unidos, México y Cuba", "Canadá, Estados Unidos y Colombia", "México, Guatemala y Estados Unidos"], 1, null],
+    ["¿Cuántas selecciones disputaron el Mundial de 2026, el primero con este formato?", "48", ["32", "40", "64"], 2, "Hasta Catar 2022 jugaban 32 selecciones."],
+    ["¿A qué selección venció España en la final del Mundial de 2026?", "Argentina", ["Francia", "Brasil", "Portugal"], 1, "La final se jugó el 19 de julio en el estadio MetLife, cerca de Nueva York."],
+    ["¿Quién marcó el único gol de España en la final del Mundial de 2026?", "Ferran Torres", ["Lamine Yamal", "Mikel Oyarzabal", "Dani Olmo"], 2, "Llegó en la prórroga, de cabeza, tras un centro de Nico Williams."],
+    ["¿En qué país ganó España su primer Mundial de fútbol, en 2010?", "Sudáfrica", ["Brasil", "Alemania", "Catar"], 1, "Venció a Países Bajos en la final con un gol de Iniesta."],
+    ["¿Qué localidades italianas organizaron los Juegos Olímpicos de Invierno de 2026?", "Milán y Cortina d'Ampezzo", ["Turín y Sestriere", "Roma y Bolzano", "Venecia y Trento"], 1, null],
+    ["¿En qué deporte ganó Oriol Cardona la medalla de oro en los Juegos de Invierno de 2026?", "Esquí de montaña", ["Esquí alpino", "Snowboard", "Biatlón"], 2, "El esquí de montaña debutaba como deporte olímpico."],
+    ["¿Quién ganó la primera medalla de oro de España en unos Juegos Olímpicos de Invierno, en Sapporo 1972?", "Francisco Fernández Ochoa", ["Blanca Fernández Ochoa", "Javier Fernández", "Johann Mühlegg"], 2, "«Paquito» ganó el eslalon; el oro de Cardona llegó 54 años después."],
+    ["¿En qué año se había visto el anterior eclipse total de Sol en la península ibérica española, antes del de agosto de 2026?", "1905", ["1959", "1961", "1999"], 3, "Por eso el eclipse del 12 de agosto de 2026 fue un acontecimiento histórico."],
+    ["¿Cómo se llama la misión de la NASA que en abril de 2026 llevó a cuatro astronautas alrededor de la Luna?", "Artemis II", ["Apolo 18", "Gemini IV", "Orion I"], 1, "Fue la primera misión tripulada hacia la Luna en más de 50 años; Christina Koch se convirtió en la primera mujer en viajar a la Luna."],
+    ["¿Qué escritor dejó inacabada la obra teatral en la que se inspira «La bola negra», la película de Los Javis?", "Federico García Lorca", ["Rafael Alberti", "Antonio Machado", "Luis Cernuda"], 2, "Fue la película más buscada del año en España."],
+    ["¿Quién escribió la novela «Cumbres borrascosas», otra de las películas más buscadas de 2026?", "Emily Brontë", ["Charlotte Brontë", "Jane Austen", "Mary Shelley"], 1, "Se publicó en 1847 y fue su única novela."],
+    ["¿Cuál es el símbolo químico del oro?", "Au", ["Or", "Ag", "Go"], 1, "Viene del latín «aurum». Ag es la plata, de «argentum»."],
+    ["¿Qué río pasa por Oporto antes de desembocar en el Atlántico?", "Duero", ["Tajo", "Miño", "Mondego"], 2, "Lisboa, en cambio, se asoma al estuario del Tajo."]
+  ]
+}
