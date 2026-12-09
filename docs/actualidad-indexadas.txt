@@ -1,0 +1,12 @@
+# URLs de /actualidad confirmadas en Google Search Console
+# (indexación solicitada o ya "La URL está en Google")
+
+# 2026-12-09
+https://www.yosoylisto.es/actualidad/lo-mas-buscado-google-espana-2026
+https://www.yosoylisto.es/actualidad/guia-michelin-2027-voro-tres-estrellas
+https://www.yosoylisto.es/actualidad/bodegas-ysios-segundo-mejor-vinedo-del-mundo
+https://www.yosoylisto.es/actualidad/granada-capital-europea-cultura-2031
+https://www.yosoylisto.es/actualidad/copa-davis-2026-italia-gana-a-espana-bolonia
+https://www.yosoylisto.es/actualidad/premios-ondas-2026-rosalia-leiva-alboran
+https://www.yosoylisto.es/actualidad/mariana-de-austria-exposicion-prado
+https://www.yosoylisto.es/actualidad/alcaraz-gana-atp-finals-turin
