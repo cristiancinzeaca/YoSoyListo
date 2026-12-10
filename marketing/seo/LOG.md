@@ -15,4 +15,5 @@
   /preguntas/100-preguntas-de-cultura-general (descripción e intro: «y sus respuestas», «historia de España y del mundo»)
   y /preguntas/general (descripción e intro: «preguntas y respuestas», «trivial», fáciles → difíciles).
   Inspección de URL: portada indexada → indexación solicitada OK (el error del 8-dic ya no se repite);
-  /actualidad/lo-mas-buscado-google-espana-2026 ya indexada y sin cambios.
+  /actualidad/lo-mas-buscado-google-espana-2026 ya indexada y sin cambios. Tras el despliegue (PR #82),
+  indexación solicitada OK de /preguntas/100-preguntas-de-cultura-general y /preguntas/general.
