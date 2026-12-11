@@ -1,0 +1,35 @@
+{
+  "slug": "basque-culinary-world-prize-2026-chinampas-xochimilco",
+  "date": "2026-12-11",
+  "category": "general",
+  "title": "Basque Culinary World Prize 2026: test de chinampas y gastronomía",
+  "h1": "Lucio Usobiaga recoge el Basque Culinary World Prize por salvar las chinampas: ¿cuánto sabes?",
+  "description": "El mexicano Lucio Usobiaga recoge el Basque Culinary World Prize 2026 por rescatar las chinampas de Xochimilco. Pon a prueba lo que sabes con 15 preguntas.",
+  "news": "El 8 de noviembre de 2026, en Curitiba (Brasil), el Basque Culinary Center y el Gobierno Vasco anunciaron que el mexicano Lucio Usobiaga, fundador de Arca Tierra, gana la undécima edición del Basque Culinary World Prize, dotado con 100.000 euros. Su proyecto, nacido en 2020, recupera la agricultura chinampera de Xochimilco y conecta a unas 50 familias productoras con unos 60 restaurantes. Este viernes 11 de diciembre Usobiaga recoge el galardón, conocido como el «Nobel de la gastronomía».",
+  "intro": [
+    "El premio que impulsan desde San Sebastián el Basque Culinary Center y el Gobierno Vasco no busca al mejor plato del año, sino a quien usa la cocina para cambiar algo fuera de ella. Este año el jurado, presidido por Joan Roca, ha mirado lejos de los fogones: a los canales de Xochimilco, donde Lucio Usobiaga trabaja con familias campesinas para que las chinampas sigan dando de comer a Ciudad de México.",
+    "Las chinampas son una de las grandes invenciones agrícolas de la historia: parcelas levantadas sobre el agua que alimentaron a los mexicas mucho antes de la llegada de los españoles. Aprovechamos el premio para viajar del lago de Texcoco al ajolote, del teosinte a la milpa y de Donostia a Girona. ¿Cuánto sabes?"
+  ],
+  "sources": [
+    { "title": "Excélsior: Lucio Usobiaga gana el «Nobel de la Gastronomía» por su trabajo en Xochimilco", "url": "https://www.excelsior.com.mx/recetas/mexicano-lucio-usobiaga-gana-nobel-gastronomia-por-trabajo-xochimilco" },
+    { "title": "Restauración News: Lucio Usobiaga gana el Basque Culinary World Prize 2026", "url": "https://restauracionnews.com/2026/11/basque-culinary-world-prize-2026/" },
+    { "title": "FAO: Sistema agrícola de chinampas de Ciudad de México (SIPAM)", "url": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en" }
+  ],
+  "questions": [
+    ["¿En qué ciudad tiene su sede el Basque Culinary Center, que impulsa el premio?", "San Sebastián", ["Bilbao", "Vitoria", "Pamplona"], 1, "El centro universitario de gastronomía está en Donostia-San Sebastián."],
+    ["¿Cómo se llaman las parcelas de cultivo construidas sobre el agua que Arca Tierra ayuda a conservar?", "Chinampas", ["Terrazas", "Bancales", "Huertas flotantes de arroz"], 1, "Se levantan con lodo del fondo del lago y restos vegetales, separadas por canales."],
+    ["¿Cómo se llaman las coloridas barcas que recorren los canales de Xochimilco?", "Trajineras", ["Góndolas", "Piraguas", "Falúas"], 1, null],
+    ["¿Qué anfibio capaz de regenerar sus extremidades es endémico de la zona de Xochimilco?", "El ajolote", ["El tritón jaspeado", "La salamandra gigante", "El proteo"], 1, "Su hábitat natural son los canales y lagos del valle de México."],
+    ["¿En qué ciudad está El Celler de Can Roca, de Joan Roca, presidente del jurado?", "Girona", ["Barcelona", "Tarragona", "Figueres"], 1, null],
+    ["¿En qué país se anunció en noviembre el ganador del premio de 2026?", "Brasil", ["México", "España", "Perú"], 1, "El anuncio se hizo en Curitiba durante un encuentro organizado por el Basque Culinary Center."],
+    ["¿Con cuánto dinero está dotado el Basque Culinary World Prize?", "100.000 euros", ["50.000 euros", "250.000 euros", "1 millón de euros"], 2, "El ganador debe destinarlo a un proyecto relacionado con la gastronomía."],
+    ["¿En qué año se concedió por primera vez el Basque Culinary World Prize?", "2016", ["2010", "2012", "2020"], 2, "La edición de 2026 es la undécima."],
+    ["¿Qué chef asturiano ganó el premio en 2020 por su ONG World Central Kitchen?", "José Andrés", ["Nacho Manzano", "Ferran Adrià", "Dani García"], 2, null],
+    ["¿De qué lengua procede la palabra «chinampa»?", "Del náhuatl", ["Del maya", "Del quechua", "Del taíno"], 2, null],
+    ["¿Qué tres cultivos forman la milpa tradicional mesoamericana?", "Maíz, frijol y calabaza", ["Maíz, patata y tomate", "Trigo, maíz y cacao", "Arroz, frijol y chile"], 2, "Se siembran juntos porque se benefician mutuamente."],
+    ["¿Sobre un islote de qué lago fundaron los mexicas Tenochtitlan?", "El lago de Texcoco", ["El lago Titicaca", "El lago de Chapala", "El lago de Pátzcuaro"], 2, null],
+    ["¿Qué organismo de la ONU reconoció en 2017 las chinampas como Sistema Importante del Patrimonio Agrícola Mundial?", "La FAO", ["La UNESCO", "La OMS", "UNICEF"], 2, null],
+    ["¿En qué año la UNESCO declaró Patrimonio de la Humanidad el centro histórico de Ciudad de México y Xochimilco?", "1987", ["1972", "1999", "2010"], 3, null],
+    ["¿De qué planta silvestre procede el maíz, domesticado hace miles de años en México?", "Del teosinte", ["Del sorgo", "Del mijo", "De la quinoa"], 3, null]
+  ]
+}
