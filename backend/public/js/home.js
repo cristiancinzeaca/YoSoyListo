@@ -1,8 +1,10 @@
 // En Android (navegador, no dentro de la app) se ofrece la app de Google Play.
 (function () {
-  const ua = navigator.userAgent || '';
-  const badge = document.getElementById('play-badge');
-  if (badge && /Android/i.test(ua) && !/YoSoyListoApp/.test(ua)) badge.hidden = false;
+  const box = document.getElementById('play-badge');
+  if (box && window.PlayPromo && PlayPromo.eligible) {
+    box.appendChild(PlayPromo.badge('portada'));
+    box.hidden = false;
+  }
 })();
 
 (function () {

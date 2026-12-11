@@ -533,6 +533,8 @@
       list.appendChild(li);
     }
 
+    const playBox = $('end-play');
+    if (playBox && window.PlayPromo) playBox.replaceChildren(PlayPromo.endCard('final_duelo') || '');
     const actions = $('end-actions');
     actions.replaceChildren();
     if (me) actions.appendChild(coinReward(me));
