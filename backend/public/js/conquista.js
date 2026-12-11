@@ -962,6 +962,12 @@
       if (me && me.xp && window.Hero) coinsBox.appendChild(Hero.xpResult(me.xp));
     }
     $('end-friends').hidden = PORTAL || VARIANT === 'x18';
+    const playBox = $('end-play');
+    if (playBox && window.PlayPromo && state.playShown !== s.code) {
+      state.playShown = s.code;
+      const card = PlayPromo.endCard('final_conquista');
+      playBox.replaceChildren(card || '');
+    }
     if (state.saveShown !== s.code) {
       state.saveShown = s.code;
       Player.refresh().catch(() => {}).finally(() => Player.nudgeSave($('end-save')));

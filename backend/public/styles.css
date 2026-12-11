@@ -1420,5 +1420,13 @@ html.portal .chat-btn {
 #ads-privacy .btn { margin: 4px auto 12px; }
 
 /* Enlace a la app de Google Play (solo Android, fuera de la app) */
-.play-badge { display: block; margin: 10px auto 0; text-align: center; color: #ffd84a; font-weight: 800; text-decoration: underline; }
-.play-badge[hidden] { display: none; }
+.play-home { margin: 14px auto 0; text-align: center; }
+.play-home[hidden] { display: none; }
+.play-btn { display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px 8px 14px; background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 10px; text-decoration: none; line-height: 1.05; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.play-btn svg { width: 26px; height: 26px; color: #3ddc84; flex: none; }
+.play-btn span { display: grid; text-align: left; font-size: 1.15rem; font-weight: 700; }
+.play-btn small { font-size: .62rem; font-weight: 600; letter-spacing: .06em; opacity: .85; }
+.play-btn:active { transform: translateY(1px); }
+.play-promo { position: relative; margin: 14px 0 4px; padding: 14px 36px 14px 14px; border-radius: 14px; background: linear-gradient(135deg, rgba(61,220,132,.18), rgba(255,216,74,.14)); border: 1px solid rgba(61,220,132,.45); text-align: center; }
+.play-promo p { margin: 0 0 10px; }
+.play-promo-close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: inherit; font-size: 1rem; opacity: .7; cursor: pointer; padding: 4px; }
