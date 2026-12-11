@@ -36,3 +36,16 @@ Cada día una tarea programada publica en 3 grupos de Facebook, **como la págin
 ## Para contestar comentarios (Cristian)
 La respuesta correcta está en `posts.json → answer`. Respuesta tipo, como la página:
 «¡Correcto! 👏 … Si te gustan estos retos, en nuestra página tenemos un juego gratis 😉»
+
+## Vídeos (desde el 12-dic, día 7; pedido por Cristian el 11-dic-2026)
+Los días que tengan `videos` en `plan.json`, cada post del día lleva **un vídeo en vez de la imagen**:
+el post número i del día usa `videos[i % len(videos)]` (así salen 3 vídeos distintos al día, uno por grupo).
+- Descargar el vídeo a la carpeta de trabajo (bajo /home/claude, no /tmp):
+  `curl -sLo <file> https://raw.githubusercontent.com/cristiancinzeaca/YoSoyListo/social-clips/fb/<file>`
+  (son copias ligeras < 3,8 MB para poder subirlas con `file_upload`).
+- Texto del post: el `text` de ese vídeo, exactamente igual (sin enlace).
+- Adjuntar el vídeo con el botón de foto/vídeo del composer, igual que la imagen (interceptar el input y `file_upload`).
+  Esperar a que el vídeo termine de subir antes de publicar.
+- El resto de reglas no cambia: solo como la página Yo Soy Listo, primer comentario con enlace solo en grupos `promo: true`
+  y solo si el post ya está publicado, nada de grupos nuevos ni mensajes.
+- Los vídeos del modo +18 nunca se publican en grupos.
