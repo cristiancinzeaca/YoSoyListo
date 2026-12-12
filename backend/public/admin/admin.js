@@ -158,7 +158,9 @@
       tile('Vuelven otro día', g.came_back, pct(g.came_back, g.created)),
       tile('Guardan su cuenta', g.saved, pct(g.saved, g.created))
     );
-    table($('act-sources'), ['Origen (14 días)', 'Visitantes', 'Páginas'], (s.visit_sources || []).map((x) => [x.source, x.uniques, x.views]));
+    const modes = (m) => Object.entries(m || {}).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(' · ') || '—';
+    table($('act-sources'), ['Origen (14 días)', 'Visitantes', 'Juegan', '% juegan', 'Modos'],
+      (s.visit_sources || []).map((x) => [x.source, x.uniques || 0, x.players || 0, pct(x.players || 0, x.uniques || 0), modes(x.modes)]));
     table($('act-pages'), ['Página (7 días)', 'Vistas', 'Visitantes'], (s.visit_pages || []).map((x) => [x.page, x.views, x.uniques]));
     // Barras por día
     const days = s.per_day || [];

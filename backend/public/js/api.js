@@ -33,6 +33,13 @@ const api = {
     return this.request(path);
   },
   post(path, body) {
+    // Primera respuesta en Blitz / Reto diario → aviso para las estadísticas por origen (visit.js).
+    try {
+      if (window.YSLPlayed) {
+        if (/^\/api\/blitz\/[^/]+\/answer$/.test(path)) window.YSLPlayed('blitz');
+        else if (/^\/api\/daily\/runs\/[^/]+\/answer$/.test(path)) window.YSLPlayed('reto');
+      }
+    } catch (e) { /* nada */ }
     return this.request(path, { method: 'POST', body: JSON.stringify(body || {}) });
   },
   patch(path, body) {

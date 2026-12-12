@@ -27,10 +27,22 @@ const HOSTS = [
   [/android-app:\/\/es\.yosoylisto|^es\.yosoylisto\.app/, 'android'],
 ];
 
+// Navegadores internos de las apps (no mandan referer): TikTok, Instagram, Facebook.
+function appOf(ua) {
+  if (/musical_ly|TikTok|BytedanceWebview|trill_/i.test(ua)) return 'tiktok';
+  if (/Instagram/i.test(ua)) return 'instagram';
+  if (/FBAN|FBAV|FB_IAB/i.test(ua)) return 'facebook';
+  return '';
+}
+
 function sourceOf(req) {
   const tag = String(req.query.utm_source || req.query.ref || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 20);
   if (tag) return tag;
   const ref = req.get('referer') || '';
+  if (!ref || /yosoylisto/.test(ref)) {
+    const app = appOf(req.get('user-agent') || '');
+    if (app) return app;
+  }
   if (!ref) return 'directo';
   let host = ref;
   try {
@@ -67,8 +79,10 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
     const source = sourceOf(req);
     const page = pageOf(req.path);
     const print = crypto.createHash('sha256').update(salt).update(req.ip || '').update(req.get('user-agent') || '').digest('base64').slice(0, 16);
-    const unique = !seen.has(print);
-    if (unique) seen.add(print);
+    // «/@juega…» (ha contestado su primera pregunta) se cuenta aparte de las visitas.
+    const mark = page.startsWith('/@juega') ? `${print}${page}` : print;
+    const unique = !seen.has(mark);
+    if (unique) seen.add(mark);
     const key = `${d}|${source}|${page}`;
     const row = buffer.get(key) || { day: d, source, page, views: 0, uniques: 0 };
     row.views++;
@@ -112,4 +126,4 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   return { beacon, flush, close: () => clearInterval(timer), _peek: () => [...buffer.values()] };
 }
 
-module.exports = { createVisits, sourceOf };
+module.exports = { createVisits, sourceOf, appOf };

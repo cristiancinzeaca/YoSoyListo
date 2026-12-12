@@ -905,14 +905,19 @@ language sql stable as $$
         'saved', count(*) filter (where saved)
       ) from guests),
     'visits_14d', (select jsonb_build_object('views', coalesce(sum(views), 0), 'uniques', coalesce(sum(uniques), 0))
-      from visits where day > (select today from tz) - 14),
+      from visits where day > (select today from tz) - 14 and page not like '/@juega%'),
     'visit_sources', (select coalesce(jsonb_agg(x order by x.uniques desc, x.views desc), '[]'::jsonb) from (
-        select source, sum(uniques)::int as uniques, sum(views)::int as views
-        from visits where day > (select today from tz) - 14 and source <> 'interno'
-        group by source) x),
+        select source,
+          sum(uniques) filter (where page not like '/@juega%')::int as uniques,
+          sum(views) filter (where page not like '/@juega%')::int as views,
+          coalesce(sum(uniques) filter (where page = '/@juega'), 0)::int as players,
+          coalesce(jsonb_object_agg(substr(page, 9), uniques) filter (where page like '/@juega/%'), '{}'::jsonb) as modes
+        from (select source, page, sum(views) as views, sum(uniques) as uniques from visits
+              where day > (select today from tz) - 14 and source <> 'interno' group by source, page) v
+        group by source having sum(uniques) filter (where page not like '/@juega%') > 0 or sum(uniques) filter (where page = '/@juega') > 0) x),
     'visit_pages', (select coalesce(jsonb_agg(x order by x.views desc), '[]'::jsonb) from (
         select page, sum(views)::int as views, sum(uniques)::int as uniques
-        from visits where day > (select today from tz) - 7
+        from visits where day > (select today from tz) - 7 and page not like '/@juega%'
         group by page order by sum(views) desc limit 15) x),
     'matches_7d', (select coalesce(jsonb_object_agg(mode, n), '{}'::jsonb) from (select mode, count(*) as n from human_matches where finished_at > now() - interval '7 days' group by mode) x),
     'blitz_7d', (select count(*) from blitz_sessions where player_id is not null and started_at > now() - interval '7 days'),
@@ -921,7 +926,8 @@ language sql stable as $$
       select jsonb_agg(jsonb_build_object(
         'day', to_char(d.day, 'YYYY-MM-DD'),
         'signups', (select count(*) from acc where (created_at at time zone 'Europe/Madrid')::date = d.day),
-        'visitors', (select coalesce(sum(uniques), 0) from visits v where v.day = d.day),
+        'visitors', (select coalesce(sum(uniques), 0) from visits v where v.day = d.day and v.page not like '/@juega%'),
+        'players_web', (select coalesce(sum(uniques), 0) from visits v where v.day = d.day and v.page = '/@juega'),
         'guests', (select count(*) from players g where (g.guest_at at time zone 'Europe/Madrid')::date = d.day),
         'matches', (select count(*) from human_matches h where h.day = d.day),
         'blitz', (select count(*) from blitz_sessions b where b.player_id is not null and (b.started_at at time zone 'Europe/Madrid')::date = d.day),
