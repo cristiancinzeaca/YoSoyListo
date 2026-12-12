@@ -1405,6 +1405,8 @@ html.portal .chat-btn {
 .onb-img { width: 100%; max-height: 210px; object-fit: contain; border-radius: 16px; }
 .onb-title { margin: 4px 0 0; }
 .onb-text { margin: 0; line-height: 1.45; }
+.onb-big { font-size: 1.6rem; padding: 18px 20px; text-decoration: none; animation: onb-pulse 1.2s ease-in-out infinite; }
+@keyframes onb-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 .onb-dots { display: flex; justify-content: center; gap: 8px; margin: 4px 0; }
 .onb-dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.3); }
 .onb-dots span.on { background: #ffcb2b; }
