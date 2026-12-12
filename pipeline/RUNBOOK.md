@@ -1,0 +1,54 @@
+# Fábrica diaria de clips · Yo Soy Listo
+
+Cristian lo pidió el 11-dic-2026: cada día, en TikTok y YouTube Shorts (vía Metricool), 3 clips:
+**10:00** clip de pregunta (trivia) · **14:00** clip de gameplay con comentario (fallos graciosos) · **18:30** clip de pregunta.
+Cada ejecución prepara el **día D+2** (fecha de hoy en Europe/Madrid + 2 días). Si en Metricool ya hay posts ese día a esas horas, no dupliques: haz solo lo que falte.
+
+## 0. Entorno
+`bash /home/claude/clipsrepo/pipeline/setup.sh` (o, si aún no existe, clona primero la rama:
+`git clone -q --single-branch -b social-clips https://github.com/cristiancinzeaca/YoSoyListo /home/claude/clipsrepo`).
+Debe terminar en `SETUP_OK`. Carpetas: `/home/claude/gp` (gameplay) y `/home/claude/clipfab` (trivia).
+
+## 1. Clip de gameplay (14:00)
+Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 Blitz (`/blitz`), 2 Duelo (`/duelo`),
+3 Reto diario (`/reto`, plan con `"pre":["text=¡Empezar el reto!"]`), 4 Pareja +18 (`/pareja`, plan = `gp/x1plan.json` con `wrong_at` nuevos).
+1. Grabar: `cd /home/claude/gp && python3 rec.py <ruta> rec_D <segundos> '<plan>'` (Conquista/Pareja 170 s, Duelo 110 s, Blitz 75 s, Reto 110 s;
+   plan p. ej. `{"wrong_at":[1,4,7],"slow_at":[3],"p_ok":0.75}`). El log muestra cada pregunta con `chose` y `correct`.
+2. Elegir 2–3 fallos de verdad graciosos (absurdos, de cultura general popular). En +18 evita lo explícito y cualquier pregunta sobre menores o la regla; prefiere mitos, cine, fechas.
+3. Tiempos: `python3 scan.py rec_D` da `q~` (aparece la pregunta) y `reveal~`. En Conquista/Pareja/Duelo la solución sale varios segundos después de responder:
+   busca el cambio grande con el script de diferencias (ver `fr.py` para hojas de contacto) y **mira los fotogramas** (`python3 fr.py rec_D /tmp/x.jpg t1 t2 …` + Read) antes de fijar `ans` (= momento en que se ve la solución) y `next` (cuando cambia de pantalla).
+4. Guion: 1 frase gancho + 1 frase por fallo (pregunta → «¡respuesta absurda!» → remate con la respuesta correcta) + CTA
+   («¿…? Juega gratis en Yo Soy Listo.»). Tono de comentarista deportivo con humor, sin insultar. Números escritos con letras en la locución.
+5. Voz: ElevenLabs `creative_generate_speech`, flow `45dKKTUuCAIZnsxj2jq5`, voz Enzo `4L2A19qwD3pMcNlt484F`, modelo `eleven_v4`, `generations_count: 1`,
+   frases separadas por `[long pause]`, con etiquetas `[excited]`, `[shocked]`, `[laughs]`, `[incredulous]`. Descarga el `preview_url` con curl a `gp/voz/gD.mp3`.
+6. Guion JSON como `gp/g06.json` (Conquista), `g07.json` (Duelo), `g08.json` (Blitz), `g02.json` (Reto), `g09.json` (+18): `id`, `src`, `voice`, `lines`
+   (mismo texto que la locución, números en cifras), `hook` (fotograma del fallo, zoom, título corto en mayúsculas con «¿…?», `stamp`), `bloopers`
+   (`q`, `ans`, `next`, `punch` = fracción de la frase donde se dice la respuesta, `label`, `z`). `python3 build.py gD.json` → `out/ysl-gameplay-<id>.mp4`.
+7. Revisa 6 fotogramas (`fr_<id>/…`): la etiqueta y la solución deben aparecer cuando la voz dice la respuesta y no pisar la pregunta siguiente.
+
+## 2. Dos clips de pregunta (10:00 y 18:30)
+1. Elige 2 preguntas de `yosoylisto/backend/db/questions/*.json` (formato `[pregunta, correcta, [3 incorrectas], dificultad, null]`) que no estén en
+   `clipsrepo/pipeline/used.json`. Que sean sorprendentes o con trampa; en diciembre/enero, temas de Navidad, Nochevieja y Reyes. Comprueba que la respuesta es correcta.
+2. Añade a `clipfab/clips.json` una entrada por clip (copia el formato de las existentes): `id` (p. ej. `20261221a`), `hook` (2 líneas con `<br>` y emoji),
+   `q`, `opts` (correcta en posición variada), `good`, `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `dir` (`game_a`…`game_d`), `tags`, `gameTitle`.
+3. Voz (mismos ajustes): `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>` → `clipfab/voz/q<id>.mp3`.
+4. `cd /home/claude/clipfab && python3 batch.py <id1> <id2>` → `out/ysl-trivia-<id>.mp4`. Revisa un fotograma de la pregunta y uno de la respuesta.
+
+## 3. Subir y programar
+1. Copia los 3 mp4 a `/home/claude/clipsrepo/`, y también una copia ligera en `clipsrepo/fb/`
+   (`ffmpeg -i X -vf scale=720:1280 -c:v libx264 -preset veryfast -crf 27 -maxrate 1000k -bufsize 2000k -c:a aac -b:a 96k fb/X`).
+   Añade las preguntas usadas a `pipeline/used.json`. Commit (autor `Cristian`, email `cristiancinzeaca@users.noreply.github.com`,
+   líneas `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`) y `git push origin social-clips`. Comprueba que
+   `https://raw.githubusercontent.com/cristiancinzeaca/YoSoyListo/social-clips/<archivo>` da 200. Nunca reutilices un nombre de archivo ya subido.
+2. Metricool `createScheduledPost`, blogId `8748803`, zona `Europe/Madrid`, providers tiktok + youtube, `autoPublish: true`:
+   - tiktokData: `{"privacyOption":"PUBLIC_TO_EVERYONE","isAigc":true,"autoAddMusic":false,"title":"<título corto>"}`
+   - youtubeData: `{"title":"<título> #shorts","type":"short","privacy":"public","madeForKids":false,"category":"EDUCATION" (trivia) | "GAMING" | "ENTERTAINMENT" (+18),"tags":[…]}`
+   - Texto trivia (plantilla aprobada): `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Juega GRATIS contra 2 rivales en yosoylisto.es (link en el perfil) 🏰\n\n<tags> #yosoylisto`
+   - Texto gameplay (plantilla aprobada): `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nJuega GRATIS en yosoylisto.es (link en el perfil) <emoji>\n\n#trivial #fail #humor … #yosoylisto`
+     (+18: «Solo para mayores de 18 en yosoylisto.es (link en el perfil) 🔥», hashtags sin términos sexuales).
+3. Al final, mensaje breve en rumano para Cristian: qué se programó para D (horas + títulos) y cualquier problema.
+
+## Reglas
+- Publicar solo como la marca Yo Soy Listo. Nada de datos personales de Cristian.
+- Los clips +18 no van nunca a grupos de Facebook.
+- Si algo falla (voz, grabación, Metricool), no inventes: programa lo que esté bien y avisa del resto.
