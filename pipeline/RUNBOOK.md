@@ -1,6 +1,6 @@
 # Fábrica diaria de clips · Yo Soy Listo
 
-Cristian lo pidió el 11-dic-2026: cada día, en TikTok y YouTube Shorts (vía Metricool), 3 clips:
+Cristian lo pidió el 11-dic-2026 (y el 12-dic pidió seguir más allá del 6 de enero): cada día, en TikTok y YouTube Shorts (vía Metricool), 3 clips:
 **10:00** clip de pregunta (trivia) · **14:00** clip de gameplay con comentario (fallos graciosos) · **18:30** clip de pregunta.
 Cada ejecución prepara el **día D+2** (fecha de hoy en Europe/Madrid + 2 días). Si en Metricool ya hay posts ese día a esas horas, no dupliques: haz solo lo que falte.
 
@@ -37,7 +37,12 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
 ## 3. Subir y programar
 1. Copia los 3 mp4 a `/home/claude/clipsrepo/`, y también una copia ligera en `clipsrepo/fb/`
    (`ffmpeg -i X -vf scale=720:1280 -c:v libx264 -preset veryfast -crf 27 -maxrate 1000k -bufsize 2000k -c:a aac -b:a 96k fb/X`).
-   Añade las preguntas usadas a `pipeline/used.json`. Commit (autor `Cristian`, email `cristiancinzeaca@users.noreply.github.com`,
+   Añade las preguntas usadas a `pipeline/used.json`.
+   Escribe también `pipeline/days/<D>.json` (D = AAAA-MM-DD) para la campaña de grupos de Facebook:
+   `{"videos":[{"file":"<mp4>","text":"<texto>"}, …]}` con los 3 clips del día en orden 10:00, 14:00, 18:30,
+   **quitando el de gameplay si es +18** (y en su lugar repite cualquier clip de gameplay no +18 anterior que ya esté en `fb/`).
+   Textos para grupos (sin enlace): trivia → `<pregunta> 🤔\n\nResponde antes de que acabe el tiempo y te leo en los comentarios 👇`;
+   gameplay → `<gancho> 😂 <una frase del modo>. ¿Tú habrías acertado? 👇`. Commit (autor `Cristian`, email `cristiancinzeaca@users.noreply.github.com`,
    líneas `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`) y `git push origin social-clips`. Comprueba que
    `https://raw.githubusercontent.com/cristiancinzeaca/YoSoyListo/social-clips/<archivo>` da 200. Nunca reutilices un nombre de archivo ya subido.
 2. Metricool `createScheduledPost`, blogId `8748803`, zona `Europe/Madrid`, providers tiktok + youtube, `autoPublish: true`:
