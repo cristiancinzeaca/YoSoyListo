@@ -570,6 +570,7 @@ body {
     url("/img/fondo-lobby.webp") center top / cover fixed no-repeat;
   background-color: #140a2e;
 }
+@media (max-width: 700px) { body { background-attachment: scroll, scroll; } }
 @supports (-webkit-touch-callout: none) { body { background-attachment: scroll; } }
 
 /* Texto «de juego»: blanco con contorno y sombra */

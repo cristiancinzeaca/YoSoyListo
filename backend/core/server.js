@@ -220,6 +220,8 @@ function createApp() {
         // El HTML siempre fresco, para que los cambios se vean al momento.
         if (filePath.endsWith('.html')) res.setHeader('Cache-Control', 'no-cache');
         if (filePath.endsWith('.woff2')) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+        // Imágenes y sonidos: una semana (si se cambia una, se sube con otro nombre).
+        else if (/\.(webp|png|jpe?g|svg|gif|mp3|ogg)$/i.test(filePath)) res.setHeader('Cache-Control', 'public, max-age=604800');
       },
     })
   );

@@ -3,7 +3,7 @@
 (function () {
   const KEY = 'ysl_onboarded_v1';
   const STEPS = [
-    { img: '/img/hero.webp', title: '¡Bienvenido a Yo Soy Listo!', text: 'El juego de preguntas para demostrar lo que sabes. Es gratis y puedes empezar ya, sin registrarte.' },
+    { img: '/img/hero-720.webp', title: '¡Bienvenido a Yo Soy Listo!', text: 'El juego de preguntas para demostrar lo que sabes. Es gratis y puedes empezar ya, sin registrarte.' },
     { img: '/img/modo-conquista.webp', title: '🏰 Conquista España', text: 'Primero os repartís el mapa: quien más se acerque a la respuesta elige comunidades. Después atacáis comunidades vecinas por turnos. Cada castillo aguanta 3 ataques.' },
     { img: '/img/modo-blitz.webp', title: '⚡ Blitz y ⚔️ Duelos', text: 'Blitz: 60 segundos para acertar todas las que puedas; las rachas multiplican tus puntos. En los duelos, la misma pregunta para los dos y 15 segundos: cuanto más rápido aciertes, más puntos.' },
     { img: '/img/mascota-gana-zorro.webp', title: '🪙 Monedas y comodines', text: 'Cada partida te da monedas. Úsalas en la tienda para comprar comodines (50/50, tiempo extra, saltar, pista) y avatares. ¡Y no te pierdas el reto diario!' },
