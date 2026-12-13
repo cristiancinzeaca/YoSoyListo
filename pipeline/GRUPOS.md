@@ -4,7 +4,7 @@ Cristian lo pidió el 11-dic y el 12-dic-2026 («hasta el 6 de enero y, si se pu
 publicados **como la página Yo Soy Listo** (nunca como el perfil personal de Cristian).
 
 1. Hoy = fecha en Europe/Madrid. Lee `pipeline/days/<hoy>.json`. Si no existe, no publiques nada y avisa en el resumen.
-2. Grupos: `pipeline/grupos.json` (20 grupos; usa siempre len(grupos), N). i = días desde el 2026-12-21. Los 3 grupos de hoy son `grupos[(3*i + k) % 14]` para k = 0, 1, 2,
+2. Grupos: `pipeline/grupos.json` (20 grupos; usa siempre len(grupos), N). i = días desde el 2026-12-21. Los 3 grupos de hoy son `grupos[(3*i + k) % N]` para k = 0, 1, 2,
    y el grupo k lleva `videos[k % len(videos)]`.
 3. Para cada uno, igual que `marketing/fb-grupos/RUNBOOK.md` del repo principal (sección «Vídeos»): descargar
    `https://raw.githubusercontent.com/cristiancinzeaca/YoSoyListo/social-clips/fb/<file>` a /home/claude, abrir
