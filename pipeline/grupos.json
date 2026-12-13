@@ -68,5 +68,35 @@
   "id": "234160649982370",
   "name": "Españoles en Amsterdam",
   "promo": false
+ },
+ {
+  "id": "universoindiegamedev",
+  "name": "Universo Indie Game Dev",
+  "promo": true
+ },
+ {
+  "id": "1058119658058152",
+  "name": "Juegos y más juegos",
+  "promo": true
+ },
+ {
+  "id": "827347330649190",
+  "name": "PREGUNTAS Y RESPUESTAS Y UN POCO DE TODO",
+  "promo": true
+ },
+ {
+  "id": "1552734571648544",
+  "name": "PREGUNTAS Y RESPUESTAS",
+  "promo": true
+ },
+ {
+  "id": "485791931438602",
+  "name": "Gamers de España",
+  "promo": true
+ },
+ {
+  "id": "espanaresponde",
+  "name": "España Responde",
+  "promo": true
  }
 ]
