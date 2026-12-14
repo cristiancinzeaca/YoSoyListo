@@ -1,0 +1,35 @@
+{
+  "slug": "geminidas-2026-lluvia-de-estrellas-faeton",
+  "date": "2026-12-14",
+  "category": "ciencia",
+  "title": "Gemínidas 2026: test de lluvias de estrellas y astronomía",
+  "h1": "Gemínidas 2026: ¿cuánto sabes de lluvias de estrellas, meteoros y el asteroide Faetón?",
+  "description": "Las Gemínidas llegan a su máximo el 14 de diciembre de 2026. ¿Sabes de dónde vienen las estrellas fugaces? 15 preguntas de astronomía.",
+  "news": "Las Gemínidas, la lluvia de estrellas más intensa del año, alcanzan su máximo el lunes 14 de diciembre de 2026 hacia las 15:00, hora peninsular, según el Instituto Geográfico Nacional. Como ese momento cae de día, las mejores noches para verlas en España son la del 13 al 14 y la del 14 al 15, con una Luna iluminada en torno al 20 % que se pone pronto. En cielos oscuros pueden contarse hasta unos 150 meteoros por hora.",
+  "intro": [
+    "Cada diciembre la Tierra atraviesa el reguero de polvo que deja a su paso un pequeño asteroide, y el resultado es el espectáculo de estrellas fugaces más generoso del calendario. Este año las condiciones acompañan: la Luna apenas molesta y el radiante, en Géminis, sube alto en el cielo a partir de la medianoche. Basta alejarse de las farolas, abrigarse bien y dejar que la vista se acostumbre a la oscuridad durante veinte minutos; no hacen falta prismáticos ni telescopio.",
+    "Aprovechamos la cita para repasar lo básico de la astronomía de andar por casa: qué diferencia hay entre un meteoro y un meteorito, qué cometas alimentan las otras grandes lluvias del año y qué estrellas forman a los gemelos que dan nombre a esta. Mezclamos datos de la noticia con cultura general que te servirá cualquier noche despejada; despliega cada respuesta para comprobar si has acertado."
+  ],
+  "sources": [
+    { "title": "IGN (Observatorio Astronómico Nacional): Gemínidas", "url": "https://astronomia.ign.es/es/web/guest/geminidas" },
+    { "title": "Demócrata: Gemínidas 2026, cuándo, a qué hora y dónde ver la lluvia de estrellas", "url": "https://www.democrata.es/sociedad/geminidas-2026-cuando-hora-ver-lluvia-estrellas-diciembre/" },
+    { "title": "Star Walk: Gemínidas 2026, cómo ver la mejor lluvia de meteoros de diciembre", "url": "https://starwalk.space/es/news/geminid-meteor-shower" }
+  ],
+  "questions": [
+    ["¿En qué constelación está el radiante de las Gemínidas?", "Géminis", ["Orión", "Tauro", "Perseo"], 1, "Las lluvias de meteoros toman el nombre de la constelación de la que parecen surgir."],
+    ["¿Qué cuerpo celeste deja el polvo que produce las Gemínidas?", "El asteroide Faetón", ["El cometa Halley", "El cometa Swift-Tuttle", "El cometa Hale-Bopp"], 2, "Es una rareza: casi todas las grandes lluvias proceden de cometas, no de asteroides."],
+    ["¿Hacia qué hora (peninsular) se produjo el máximo de las Gemínidas el 14 de diciembre de 2026?", "Hacia las 15:00", ["Hacia las 3:00", "Hacia las 21:00", "Hacia las 7:00"], 2, "Al caer de día, se recomendaron las noches anterior y posterior."],
+    ["¿Cuántos meteoros por hora pueden llegar a verse en el máximo de las Gemínidas con un cielo ideal?", "Unos 150", ["Unos 10", "Unos 1.000", "Unos 30"], 2, null],
+    ["¿En qué año se descubrió el asteroide Faetón?", "1983", ["1910", "1966", "2001"], 3, "Lo detectó el satélite infrarrojo IRAS."],
+    ["¿A qué velocidad aproximada entran en la atmósfera los meteoros de las Gemínidas?", "35 km/s", ["3 km/s", "11 km/s", "72 km/s"], 3, "Son relativamente lentos; las Leónidas, por ejemplo, superan los 70 km/s."],
+    ["¿Cómo se llama el fragmento de roca espacial que sobrevive a la atmósfera y llega al suelo?", "Meteorito", ["Meteoro", "Asteroide", "Cometa"], 1, "El meteoro es el destello luminoso; el meteorito, la piedra que cae."],
+    ["¿Qué nombre recibe un meteoro especialmente brillante, más que cualquier planeta?", "Bólido", ["Púlsar", "Nebulosa", "Quásar"], 2, null],
+    ["¿A qué altura aproximada se queman la mayoría de las estrellas fugaces?", "Unos 100 km", ["Unos 10 km", "Unos 400 km", "Unos 1.000 km"], 2, null],
+    ["¿Qué lluvia de estrellas tiene su máximo a mediados de agosto?", "Las Perseidas", ["Las Leónidas", "Las Cuadrántidas", "Las Oriónidas"], 1, null],
+    ["¿Qué cometa origina las Perseidas?", "Swift-Tuttle", ["Halley", "Hale-Bopp", "Encke"], 2, null],
+    ["¿Qué lluvia de meteoros de octubre está asociada al cometa Halley?", "Las Oriónidas", ["Las Perseidas", "Las Gemínidas", "Las Leónidas"], 3, "El Halley alimenta también las Eta Acuáridas de mayo."],
+    ["¿Qué lluvia de meteoros abre el año, con su máximo a principios de enero?", "Las Cuadrántidas", ["Las Líridas", "Las Úrsidas", "Las Táuridas"], 3, "Su nombre viene de una constelación que ya no existe, Quadrans Muralis."],
+    ["¿Cómo se llaman las dos estrellas más brillantes de la constelación de Géminis?", "Cástor y Pólux", ["Betelgeuse y Rigel", "Sirio y Proción", "Aldebarán y Antares"], 2, "Llevan el nombre de los gemelos de la mitología griega."],
+    ["¿De qué dios era hijo Faetón, el personaje mitológico que condujo el carro del Sol y da nombre al asteroide?", "Helios", ["Zeus", "Poseidón", "Hermes"], 2, "Perdió el control del carro y Zeus lo derribó con un rayo."]
+  ]
+}
