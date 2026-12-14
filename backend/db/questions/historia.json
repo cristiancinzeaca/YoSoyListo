@@ -225,5 +225,10 @@
 ["¿Quién era el dios del sol en el antiguo Egipto?", "Ra", ["Anubis", "Set", "Thot"], 2, null, "mitologia"],
 ["¿Cómo se llamaba el dios romano de la guerra?", "Marte", ["Mercurio", "Vulcano", "Apolo"], 1, "El planeta rojo lleva su nombre.", "mitologia"],
 ["¿Qué dios romano era el mensajero de los dioses?", "Mercurio", ["Marte", "Baco", "Jano"], 2, "En Grecia era Hermes.", "mitologia"],
-["¿Qué gemelos, según la leyenda, fundaron Roma?", "Rómulo y Remo", ["Cástor y Pólux", "Apolo y Artemisa", "Eneas y Ascanio"], 1, "Los amamantó una loba.", "mitologia"]
+["¿Qué gemelos, según la leyenda, fundaron Roma?", "Rómulo y Remo", ["Cástor y Pólux", "Apolo y Artemisa", "Eneas y Ascanio"], 1, "Los amamantó una loba.", "mitologia"],
+["¿Qué dios romano de dos caras, una mirando al pasado y otra al futuro, da nombre al mes de enero?", "Jano", ["Júpiter", "Saturno", "Marte"], 2, null, "nochevieja"],
+["¿Qué relojero regaló a Madrid en 1866 el famoso reloj de la Puerta del Sol?", "José Rodríguez de Losada", ["Abraham-Louis Breguet", "Juanelo Turriano", "Isaac Peral"], 3, "Era un relojero leonés que triunfó en Londres.", "nochevieja"],
+["¿En qué año empezó Televisión Española a retransmitir las campanadas de la Puerta del Sol?", "1962", ["1956", "1975", "1990"], 3, null, "nochevieja"],
+["¿Qué rey de Judea pidió a los Magos que le avisaran cuando encontraran al Niño Jesús?", "Herodes", ["Salomón", "David", "Poncio Pilato"], 2, null, "reyes"],
+["¿En qué catedral se guardan las reliquias que la tradición atribuye a los Reyes Magos?", "La catedral de Colonia", ["La catedral de Santiago", "La catedral de Toledo", "Notre Dame de París"], 3, "Están en un relicario de oro del siglo XII.", "reyes"]
 ]

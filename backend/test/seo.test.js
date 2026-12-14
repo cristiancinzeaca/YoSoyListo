@@ -48,3 +48,19 @@ test('sitemap con lastmod e incluye los tests', async () => {
   assert.match(xml, /<loc>[^<]+\/test-de-cultura-general<\/loc><lastmod>\d{4}-\d\d-\d\d<\/lastmod>/);
   assert.match(xml, /100-preguntas-de-cultura-general/);
 });
+
+test('racimo «trivial»: Nochevieja y Reyes con título, enlace a la portada, 20+ preguntas, sitemap y enlaces en /preguntas', async () => {
+  const xml = await (await fetch(`${base}/sitemap.xml`)).text();
+  const index = await (await fetch(`${base}/preguntas`)).text();
+  for (const [slug, title] of [['trivial-de-nochevieja', 'Trivial de Nochevieja'], ['trivial-de-reyes-magos', 'Trivial de Reyes Magos']]) {
+    const res = await fetch(`${base}/preguntas/${slug}`);
+    assert.equal(res.status, 200);
+    const html = await res.text();
+    assert.match(html, new RegExp(`<title>${title} [^<]*con respuestas: \\d+ preguntas`));
+    assert.match(html, /<meta name="description" content="Trivial /);
+    assert.match(html, /<a href="\/">trivial online gratis<\/a>/);
+    assert.ok((html.match(/class="qa-item"/g) || []).length >= 20);
+    assert.ok(xml.includes(`/preguntas/${slug}</loc>`));
+    assert.ok(index.includes(`href="/preguntas/${slug}"`));
+  }
+});

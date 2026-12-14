@@ -207,5 +207,8 @@
 ["¿Qué personaje de Disney tiene poderes de hielo y canta «Suéltalo»?", "Elsa", ["Anna", "Rapunzel", "Mérida"], 1, null],
 ["¿Qué famoso dibujo animado es un conejo que dice «¿Qué hay de nuevo, viejo?»?", "Bugs Bunny", ["El Pato Lucas", "Piolín", "El Coyote"], 1, null],
 ["¿Qué guitarrista zurdo es una leyenda del rock y tocó en Woodstock en 1969?", "Jimi Hendrix", ["Eric Clapton", "Jimmy Page", "Carlos Santana"], 2, null],
-["¿Cuál es la obra más famosa de Homero sobre la guerra de Troya?", "La Ilíada", ["La Eneida", "La Odisea", "Las metamorfosis"], 2, "La Odisea cuenta el regreso de Ulises, después de la guerra."]
+["¿Cuál es la obra más famosa de Homero sobre la guerra de Troya?", "La Ilíada", ["La Eneida", "La Odisea", "Las metamorfosis"], 2, "La Odisea cuenta el regreso de Ulises, después de la guerra."],
+["¿Qué orquesta ofrece cada 1 de enero el famoso Concierto de Año Nuevo?", "La Filarmónica de Viena", ["La Filarmónica de Berlín", "La Orquesta Nacional de España", "La Sinfónica de Londres"], 1, null, "nochevieja"],
+["¿Con qué marcha, acompañada por las palmas del público, termina el Concierto de Año Nuevo de Viena?", "La Marcha Radetzky", ["La Marcha Real", "La Marcha nupcial", "La Marcha turca"], 2, "La compuso Johann Strauss padre.", "nochevieja"],
+["¿Qué vals de Johann Strauss hijo suena casi cada año como propina del Concierto de Año Nuevo?", "El Danubio azul", ["El vals del Emperador", "Cuentos de los bosques de Viena", "El vals de las flores"], 2, null, "nochevieja"]
 ]
