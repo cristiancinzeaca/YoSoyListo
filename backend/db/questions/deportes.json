@@ -196,5 +196,7 @@
 ["¿Qué medalla se da al tercer clasificado en los Juegos Olímpicos?", "Bronce", ["Plata", "Oro", "Cobre"], 1, null],
 ["¿Qué deporte practica un jinete en el salto de obstáculos?", "Hípica", ["Polo", "Rodeo", "Turf"], 1, null],
 ["¿Cuántos cuartos tiene un partido de baloncesto?", "4", ["2", "3", "5"], 1, null],
-["¿En qué deporte se hace un «mate» o «slam dunk»?", "Baloncesto", ["Voleibol", "Tenis", "Balonmano"], 1, null]
+["¿En qué deporte se hace un «mate» o «slam dunk»?", "Baloncesto", ["Voleibol", "Tenis", "Balonmano"], 1, null],
+["¿En qué barrio de Madrid termina la San Silvestre más famosa de España?", "Vallecas", ["Chamberí", "Carabanchel", "Salamanca"], 2, null, "nochevieja"],
+["¿En qué torneo de saltos de esquí se salta cada 1 de enero en Garmisch-Partenkirchen?", "El Torneo de los Cuatro Trampolines", ["La Copa de Navidad", "El Gran Premio de Año Nuevo", "El Mundial de Vuelo"], 3, null, "nochevieja"]
 ]

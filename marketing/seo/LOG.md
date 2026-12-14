@@ -17,3 +17,9 @@
   Inspección de URL: portada indexada → indexación solicitada OK (el error del 8-dic ya no se repite);
   /actualidad/lo-mas-buscado-google-espana-2026 ya indexada y sin cambios. Tras el despliegue (PR #82),
   indexación solicitada OK de /preguntas/100-preguntas-de-cultura-general y /preguntas/general.
+
+- 2026-12-14 (tarea semanal, racimo «trivial», prioridad Navidad): 2 páginas nuevas con título «Trivial de…», intro que enlaza
+  a la portada con el ancla «trivial online gratis», en el sitemap y en los enlaces de /preguntas:
+  https://www.yosoylisto.es/preguntas/trivial-de-nochevieja (27 preguntas, 21 nuevas) y
+  https://www.yosoylisto.es/preguntas/trivial-de-reyes-magos (27 preguntas, 25 nuevas). 46 preguntas nuevas en db/questions
+  (etiquetas «nochevieja» y «reyes»). Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).

@@ -195,6 +195,24 @@ const THEMES = {
       'Preguntas de Navidad con respuestas: los Reyes Magos, las uvas y las campanadas, la Lotería de Navidad, los villancicos, el turrón, el belén y las tradiciones de cada rincón de España y del mundo. Perfectas para la cena de Nochebuena o para jugar en familia. Toca «Ver respuesta» para comprobar si has acertado.',
     filter: (q) => q.tag === 'navidad' || /navidad|nochebuena|nochevieja|reyes magos|papa noel|villancico|turron/.test(norm(`${q.text} ${q.correct}`)),
   },
+  // Racimo «trivial» (plan SEO): títulos con «trivial» e intro con enlace a la portada ([[ancla]] → <a href="/">).
+  'trivial-de-nochevieja': {
+    name: 'Trivial de Nochevieja',
+    title: 'Trivial de Nochevieja y Año Nuevo con respuestas',
+    desc: 'Trivial de Nochevieja y Año Nuevo con respuestas: uvas y campanadas de la Puerta del Sol, Concierto de Viena, San Silvestre y costumbres del mundo.',
+    intro:
+      'Un trivial de Nochevieja y Año Nuevo para jugar mientras esperáis las campanadas: el reloj de la Puerta del Sol, las uvas, los cuartos, el Concierto de Año Nuevo de Viena, la San Silvestre y cómo se recibe el año en otros países. Leed las preguntas en voz alta y apuntad quién acierta más antes de las doce. Y cuando acabéis, seguid con nuestro [[trivial online gratis]] desde el móvil.',
+    filter: (q) => q.tag === 'nochevieja' || /nochevieja|ano nuevo|campanadas|san silvestre/.test(norm(`${q.text} ${q.correct}`)),
+  },
+  'trivial-de-reyes-magos': {
+    name: 'Trivial de Reyes',
+    title: 'Trivial de Reyes Magos con respuestas',
+    desc: 'Trivial de Reyes Magos con respuestas: oro, incienso y mirra, el roscón, la cabalgata, la Epifanía y tradiciones del 6 de enero en España y el mundo.',
+    intro:
+      'Un trivial de Reyes Magos con respuestas para la merienda del roscón o para la espera de la cabalgata: lo que cuenta el Evangelio, los regalos de Melchor, Gaspar y Baltasar, el haba, el carbón y cómo se celebra el 6 de enero en Italia, Francia o México. Sirve para niños y mayores, porque mezcla preguntas fáciles con otras muy difíciles. Si os sabe a poco, jugad a nuestro [[trivial online gratis]] contra otros jugadores.',
+    // La pregunta del roscón está repetida con otras palabras en general.json: se muestra solo una.
+    filter: (q) => (q.tag === 'reyes' || /reyes magos|roscon|cabalgata/.test(norm(`${q.text} ${q.correct}`))) && q.text !== '¿Qué se esconde tradicionalmente dentro del roscón de Reyes?',
+  },
   mitologia: {
     name: 'Mitología',
     title: 'Preguntas de mitología con respuestas',
@@ -268,6 +286,8 @@ const LEVELS = { 1: 'Preguntas fáciles', 2: 'Preguntas de dificultad media', 3:
 
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+// Intro con enlaces a la portada: «[[trivial online gratis]]» → <a href="/">trivial online gratis</a>.
+const introHtml = (t) => esc(t).replace(/\[\[([^\]]+)\]\]/g, '<a href="/">$1</a>');
 
 // Orden fijo de las opciones (para que la correcta no sea siempre la primera y la página no cambie).
 function shuffledOptions(q) {
@@ -460,7 +480,7 @@ function categoryPage(base, cat) {
       <section class="card prose qa-head">
         <p class="qa-crumbs"><a href="/preguntas">Preguntas con respuestas</a> › ${esc(info.name)}</p>
         <h1>${esc(info.title)} (${list.length})</h1>
-        <p>${esc(info.intro)}</p>
+        <p>${introHtml(info.intro)}</p>
         ${catLinks(isTheme ? null : cat)}
         ${themeLinks(isTheme ? cat : null)}
       </section>
@@ -471,7 +491,11 @@ function categoryPage(base, cat) {
   const count = list.length >= 100 ? Math.floor(list.length / 10) * 10 : list.length;
   const levels = new Set(list.map((q) => q.difficulty));
   const tail = levels.has(1) && levels.has(3) ? ' (fáciles y difíciles)' : '';
-  const lead = /^\d/.test(info.title) ? info.title : `${count}${list.length > count ? '+' : ''} ${info.title.charAt(0).toLowerCase()}${info.title.slice(1)}`;
+  const lead = /^\d/.test(info.title)
+    ? info.title
+    : /^Trivial /.test(info.title)
+    ? `${info.title}: ${count}${list.length > count ? '+' : ''} preguntas`
+    : `${count}${list.length > count ? '+' : ''} ${info.title.charAt(0).toLowerCase()}${info.title.slice(1)}`;
   const quiz = {
     '@context': 'https://schema.org',
     '@type': 'Quiz',
