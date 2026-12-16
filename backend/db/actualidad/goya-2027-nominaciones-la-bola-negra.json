@@ -1,0 +1,35 @@
+{
+  "slug": "goya-2027-nominaciones-la-bola-negra",
+  "date": "2026-12-16",
+  "category": "arte",
+  "title": "Goya 2027: test de cine español tras las nominaciones",
+  "h1": "Nominaciones a los Goya 2027: «La bola negra» iguala el récord. ¿Cuánto sabes de cine español?",
+  "description": "«La bola negra» suma 20 nominaciones a los Goya 2027 e iguala el récord. Ponte a prueba con 15 preguntas sobre cine español, Lorca y la historia de los premios.",
+  "news": "El martes 15 de diciembre de 2026 Irene Escolar y Ricardo Gómez leyeron las nominaciones a la 41.ª edición de los Premios Goya. «La bola negra», de Javier Calvo y Javier Ambrossi, reúne 20 candidaturas e iguala la marca de «El buen patrón»; le sigue «El ser querido», de Rodrigo Sorogoyen, con 14. La gala será el 6 de febrero de 2027 en Pamplona, con Carmen Machi como presentadora.",
+  "intro": [
+    "La película más nominada del año nace de apenas cuatro páginas. Es lo que se conserva de «La bola negra», un drama que Federico García Lorca dejó sin terminar en 1936. Los Javis lo han cruzado con «La piedra oscura», la obra de teatro de Alberto Conejero, para contar la vida de tres hombres en tres épocas distintas, y con ella ganaron en mayo el premio a la mejor dirección en Cannes.",
+    "Las candidaturas son una buena excusa para repasar cuatro décadas de premios: la primera ganadora, la película que más estatuillas se ha llevado o el año en que hubo que repartir el premio gordo. También hay preguntas sobre Lorca, sobre el pintor que da nombre al galardón y sobre los Óscar del cine español. Responde y despliega cada solución para ver si aciertas."
+  ],
+  "sources": [
+    { "title": "¡Hola!: Nominaciones a los Goya 2027, lista completa", "url": "https://www.hola.com/actualidad/20261215940985/premios-goya-2027-lista-completa-nominados/" },
+    { "title": "La Guía GO!: «La bola negra» iguala el récord histórico con 20 candidaturas", "url": "https://www.laguiago.com/espana/nominados-premios-goya-2027-lista-la-bola-negra-20-candidaturas/" },
+    { "title": "UNIR: «La bola negra», la obra inacabada de Lorca", "url": "https://www.unir.net/revista/humanidades/la-bola-negra-cuando-obra-inacabada-lorca-vuelve-hablar-presente/" }
+  ],
+  "questions": [
+    ["¿Qué escritor dejó inacabada la obra de teatro «La bola negra»?", "Federico García Lorca", ["Ramón María del Valle-Inclán", "Miguel Hernández", "Antonio Machado"], 1, "Solo se conservan cuatro páginas del texto."],
+    ["¿Qué significaba recibir una bola negra en la votación de un club o casino?", "Que se rechazaba al aspirante", ["Que se le nombraba presidente", "Que debía pagar la cena", "Que la votación quedaba anulada"], 2, "Los socios votaban en secreto con bolas blancas (a favor) y negras (en contra)."],
+    ["¿Con qué película comparte «La bola negra» el récord de 20 nominaciones a los Goya?", "El buen patrón", ["Mar adentro", "La isla mínima", "Pa negre"], 2, "La comedia de Fernando León de Aranoa, con Javier Bardem, ganó seis premios en 2022."],
+    ["¿Qué película es la más premiada de la historia de los Goya, con 14 estatuillas?", "Mar adentro", ["¡Ay, Carmela!", "Belle Époque", "Blancanieves"], 2, "La dirigió Alejandro Amenábar y arrasó en la gala de 2005."],
+    ["¿Qué película ganó el primer Goya a la mejor película, en 1987?", "El viaje a ninguna parte", ["Mujeres al borde de un ataque de nervios", "El bosque animado", "Los santos inocentes"], 3, "Su director, Fernando Fernán Gómez, fue el gran triunfador de la noche, pero no acudió a la gala."],
+    ["¿Qué dos películas empataron en el Goya a la mejor película en 2025?", "El 47 y La infiltrada", ["Sirat y Los domingos", "As bestas y Alcarràs", "Campeones y El reino"], 2, "Fue la primera vez que el premio principal se repartió entre dos títulos."],
+    ["¿En qué provincia nació Francisco de Goya, el pintor que da nombre a los premios?", "Zaragoza", ["Madrid", "Teruel", "Burdeos"], 1, "Nació en 1746 en el pueblo de Fuendetodos y murió en Burdeos en 1828."],
+    ["¿En qué museo se exponen las «Pinturas negras» de Goya?", "Museo del Prado", ["Museo Thyssen-Bornemisza", "Museo Reina Sofía", "Museo del Louvre"], 1, "Las pintó sobre las paredes de su casa, la Quinta del Sordo, y después se pasaron a lienzo."],
+    ["¿Cómo se llamaba el grupo de teatro universitario que dirigió García Lorca y que recorría los pueblos?", "La Barraca", ["La Cuadra", "Els Joglars", "El Retablo"], 2, "Nació en 1932 y llevaba a los clásicos del Siglo de Oro por toda España."],
+    ["¿Qué obra de Lorca está protagonizada por una madre que impone a sus hijas ocho años de luto?", "La casa de Bernarda Alba", ["Bodas de sangre", "Yerma", "Doña Rosita la soltera"], 1, "La terminó en 1936 y no se estrenó hasta 1945, en Buenos Aires."],
+    ["¿Cuál fue la primera película española que ganó el Óscar a la mejor película de habla no inglesa?", "Volver a empezar", ["Belle Époque", "Todo sobre mi madre", "Mar adentro"], 3, "La película de José Luis Garci lo ganó en 1983."],
+    ["¿Con qué película ganó Pedro Almodóvar el Óscar a la mejor película de habla no inglesa?", "Todo sobre mi madre", ["Volver", "Hable con ella", "Dolor y gloria"], 2, "Con «Hable con ella» ganó después otro Óscar, el de mejor guion original."],
+    ["¿Por qué película ganó Javier Bardem el Óscar al mejor actor de reparto?", "No es país para viejos", ["Skyfall", "Biutiful", "Antes que anochezca"], 2, "En la cinta de los hermanos Coen interpreta al asesino Anton Chigurh."],
+    ["¿Qué director firma «As bestas» y «El reino», y está nominado este año por «El ser querido»?", "Rodrigo Sorogoyen", ["Alberto Rodríguez", "Juan Antonio Bayona", "Fernando León de Aranoa"], 2, null],
+    ["¿Qué novela de Ernest Hemingway hizo famosos en el mundo los Sanfermines de Pamplona, sede de la gala?", "Fiesta", ["Por quién doblan las campanas", "El viejo y el mar", "Adiós a las armas"], 2, "Se publicó en 1926 y su título original es «The Sun Also Rises»."]
+  ]
+}
