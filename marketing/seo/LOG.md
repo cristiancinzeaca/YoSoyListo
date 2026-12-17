@@ -23,3 +23,10 @@
   https://www.yosoylisto.es/preguntas/trivial-de-nochevieja (27 preguntas, 21 nuevas) y
   https://www.yosoylisto.es/preguntas/trivial-de-reyes-magos (27 preguntas, 25 nuevas). 46 preguntas nuevas en db/questions
   (etiquetas «nochevieja» y «reyes»). Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).
+
+- 2026-12-17 (revisión semanal, **incompleta**): Chrome no estaba conectado, así que no se pudo abrir Search Console.
+  Impresiones/clics 28 d: no consultados. «trivial», «trivial online», «trivial online gratis», «trivia» y «trivia online»:
+  no consultadas (no es «sin datos»: no se miró). Última medición válida: 2026-12-10.
+  Páginas: ningún cambio de título, descripción ni intro, por no tener consultas recientes en las que basarlo.
+  Pendiente: inspeccionar y, si hace falta, solicitar indexación de la portada, /preguntas/trivial-de-nochevieja y
+  /preguntas/trivial-de-reyes-magos (urgen por fecha), y repetir la lectura de consultas y páginas.
