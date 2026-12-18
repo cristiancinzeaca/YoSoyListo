@@ -1,0 +1,35 @@
+{
+  "slug": "loteria-de-navidad-2026-historia-del-sorteo",
+  "date": "2026-12-18",
+  "category": "historia",
+  "title": "Lotería de Navidad 2026: test de historia del sorteo y el Gordo",
+  "h1": "Lotería de Navidad 2026: el Gordo se canta el 22 de diciembre. ¿Cuánto sabes de su historia?",
+  "description": "Quedan días para el sorteo de la Lotería de Navidad 2026. Ponte a prueba con 15 preguntas sobre su origen en Cádiz, los niños de San Ildefonso y el Gordo.",
+  "news": "El martes 22 de diciembre de 2026 se celebra en el Teatro Real de Madrid el Sorteo Extraordinario de Navidad, que empieza a las 8:30 con los niños de San Ildefonso cantando los números. Loterías ha emitido 205 series de 100.000 billetes, 4.100 millones de euros, de los que 2.870 millones se reparten en premios, 98 millones más que en 2025. El Gordo paga 400.000 euros al décimo, que cuesta 20 euros.",
+  "intro": [
+    "Pocas tradiciones españolas son tan puntuales como esta: cada 22 de diciembre media España se despierta con la radio o la tele encendida para escuchar a unos niños cantar números y premios durante casi cuatro horas. El sorteo, sin embargo, nació muy lejos del espíritu navideño, en el Cádiz asediado por las tropas de Napoleón, como una forma de llenar las arcas de un Estado en guerra.",
+    "Aprovechamos los días previos al Gordo para repasar más de dos siglos de historia: el ministro que trajo la primera lotería a España, el colegio madrileño que pone las voces, las bolas de madera del bombo y los anuncios que todo el mundo recuerda. Responde y despliega cada solución para ver si aciertas."
+  ],
+  "sources": [
+    { "title": "Loterías y Apuestas del Estado: dossier de prensa del Sorteo de Navidad 2026", "url": "https://www.loteriasyapuestas.es/f/loterias/documentos/Loter%C3%ADa%20Nacional/Dossier%20de%20prensa/DOSSIER-NAVIDAD-2026.pdf" },
+    { "title": "Artículo 14: Lotería de Navidad, cuántos premios hay y cómo se reparten", "url": "https://www.articulo14.es/sociedad/loteria-de-navidad-cuantos-premios-hay-y-como-se-reparten-20261216.html" },
+    { "title": "The Diplomat in Spain: el origen bélico de la Lotería Nacional", "url": "https://thediplomatinspain.com/2024/12/22/el-origen-belico-de-la-loteria-nacional-de-esquilache-a-las-cortes-de-cadiz" }
+  ],
+  "questions": [
+    ["¿De qué colegio madrileño son los niños que cantan los números del sorteo?", "Colegio de San Ildefonso", ["Colegio de San Isidro", "Colegio del Pilar", "Colegio de Santa Cristina"], 1, "Sus alumnos cantan los premios de la lotería desde 1771."],
+    ["¿En qué teatro de Madrid se celebra el sorteo de Navidad?", "Teatro Real", ["Teatro Español", "Teatro de la Zarzuela", "Teatro Calderón"], 1, "Está en la plaza de Oriente, frente al Palacio Real."],
+    ["¿En qué ciudad se celebró en 1812 el sorteo considerado el origen de la Lotería de Navidad?", "Cádiz", ["Madrid", "Sevilla", "Zaragoza"], 1, "Fue el 18 de diciembre de 1812, con la ciudad sitiada por los franceses."],
+    ["¿Contra quién luchaba España cuando las Cortes de Cádiz aprobaron la nueva lotería para financiar la guerra?", "Napoleón", ["Gran Bretaña", "Portugal", "Los carlistas"], 1, "Era la Guerra de la Independencia (1808-1814)."],
+    ["¿Con qué apodo se conoce la Constitución aprobada en Cádiz en 1812?", "La Pepa", ["La Gloriosa", "La Niña", "La Chata"], 2, "Se promulgó el 19 de marzo, día de San José."],
+    ["¿Qué ministro de Carlos III, famoso por un motín contra la prohibición de capas largas y sombreros de ala ancha, creó la primera lotería estatal en 1763?", "El marqués de Esquilache", ["El conde de Floridablanca", "El conde de Aranda", "Godoy"], 3, "El motín de Esquilache estalló en Madrid en 1766."],
+    ["¿De qué reino fue rey Carlos III antes de serlo de España?", "Nápoles", ["Portugal", "Saboya", "Baviera"], 2, "Reinó en Nápoles y Sicilia hasta 1759, cuando heredó la corona española."],
+    ["¿Desde qué año se usa oficialmente el nombre de «Sorteo de Navidad»?", "1892", ["1812", "1939", "1763"], 3, "Desde 1897 el nombre aparece impreso en los décimos."],
+    ["¿Cómo se llaman popularmente los premios pequeños que salen a cientos en el sorteo?", "La pedrea", ["La calderilla", "El pellizco", "La morralla"], 1, "En 2026 hay 1.794 números premiados con la pedrea."],
+    ["¿Qué día se celebra el sorteo de la Lotería del Niño?", "El 6 de enero", ["El 28 de diciembre", "El 1 de enero", "El 31 de diciembre"], 1, "Coincide con el día de Reyes."],
+    ["¿De qué madera son las bolas que se usan en el bombo del sorteo?", "Boj", ["Pino", "Roble", "Haya"], 2, "Cada bola pesa 3 gramos y mide 18 milímetros."],
+    ["¿Cuánto paga el Gordo de la Lotería de Navidad 2026 por cada décimo de 20 euros?", "400.000 euros", ["200.000 euros", "1.000.000 de euros", "125.000 euros"], 1, "Los primeros 40.000 euros de cada décimo están exentos de impuestos."],
+    ["¿Qué terminación de dos cifras es la que más veces ha llevado el Gordo, con siete premios?", "85", ["13", "69", "00"], 3, null],
+    ["¿Qué actor protagonizó como «el calvo de la lotería» los anuncios del sorteo entre 1998 y 2005?", "Clive Arrindell", ["Anthony Blake", "Patrick Stewart", "Ben Kingsley"], 2, null],
+    ["¿Dónde trabajaba Justino, el vigilante nocturno del famoso anuncio de animación de 2015?", "En una fábrica de maniquíes", ["En un museo de cera", "En una juguetería", "En unos grandes almacenes"], 2, null]
+  ]
+}
