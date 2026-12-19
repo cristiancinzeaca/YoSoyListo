@@ -1,0 +1,55 @@
+# Explorador de competencia · diario 12:43 (Madrid)
+
+Objetivo: descubrir qué formatos de vídeo corto dan alcance y seguidores a las cuentas de nuestro nicho y convertirlo en
+ideas concretas para Yo Soy Listo. Nuestro nicho son dos cosas: (a) cuentas de trivia / preguntas / quiz en español y
+(b) juegos de trivia que promocionan su app o su web.
+
+Lee primero `pipeline/SISTEMA.md` (reglas comunes).
+
+## Fuentes permitidas
+
+1. **Metricool, competidores** (blogId `8748803`, zona `Europe/Madrid`), con `getAnalyticsDataByMetrics` de los últimos
+   7 días: canales `YTCO03, YTCO04, YTCO05, YTCO06, YTCO11` y sus vídeos `YTCV01, YTCV03, YTCV04, YTCV06, YTCV07,
+   YTCV08, YTCV09`. Si no devuelve filas, todavía no hay competidores añadidos en Metricool: dilo en la nota y sigue con
+   las otras fuentes. (Cuando Facebook e Instagram estén conectados, mira también sus conectores `competitors`,
+   `competitor posts` y `competitor reels` con `getAnalyticsAvailableMetrics`.)
+2. **WebSearch y WebFetch**: búsquedas en español (y alguna en inglés o portugués para formatos que aún no han llegado),
+   artículos, páginas públicas que carguen.
+3. **`competencia/buzon.md`**: enlaces o capturas que Cristian haya mandado (si existe).
+
+Límites: TikTok no deja leer su web de forma automática y YouTube tampoco deja leer sus feeds; si WebFetch rechaza una
+página, no la busques por otra vía (ni curl, ni cachés, ni espejos). No descargues vídeos ajenos.
+
+## Cada día
+
+1. Lee `IDEAS.md`, `competencia/cuentas.json` y las 3 últimas notas de `competencia/`.
+2. **Seguimiento** (si hay datos de Metricool): lista los vídeos nuevos de cada cuenta en 7 días con sus vistas, calcula
+   la mediana de cada cuenta y marca los que la superan ×3 (atípicos). De cada atípico apunta: título, enlace, vistas,
+   formato (pregunta única, escalera de N preguntas, visual con banderas/logos/emojis, reto «solo el 1 %», entrevista en
+   la calle, gameplay, otro), gancho (primeras palabras del título) y llamada a la acción si se ve.
+3. **Descubrimiento**, un foco por día de la semana:
+   - lunes: canales de Shorts de quiz en español;
+   - martes: juegos de trivia y cómo promocionan su app (Preguntados, Atriviate y otros que encuentres en Google Play);
+   - miércoles: formatos de quiz virales en otros idiomas que se puedan adaptar;
+   - jueves: páginas de Facebook e Instagram de trivia en español;
+   - viernes: qué recomiendan YouTube, TikTok y Metricool para vídeo corto (retención, duración, frecuencia);
+   - sábado: series, dinámicas de comentarios y retos que hacen volver al público;
+   - domingo: repaso de la semana y limpieza de `cuentas.json`.
+   Añade a `cuentas.json` solo cuentas reales, con URL comprobada y el motivo; máximo 20. Campos: `nombre`,
+   `plataforma`, `url`, `tipo` (`creador` | `juego`), `nota`, `estado` (`activa` | `por verificar` | `descartada`),
+   `en_metricool` (`true`/`false`).
+4. Escribe `competencia/AAAA-MM-DD.md` (máximo 40 líneas): qué has mirado, atípicos con cifras y enlace, de 1 a 3
+   aprendizajes y qué no se pudo ver.
+5. Actualiza `IDEAS.md` respetando su formato: máximo 10 ideas activas, ordenadas por evidencia y facilidad. Cada idea
+   lleva evidencia concreta (cuenta, enlace, cifras, fecha). Si hoy no hay evidencia nueva, deja la lista como está.
+   No cambies el estado de las ideas `en prueba` ni `probada`: eso lo lleva el Analista.
+6. `git pull --rebase`, commit y push a `social-clips`.
+7. Mensaje a Cristian solo si hay un hallazgo fuerte (un mismo formato con 3 o más atípicos en 2 o más cuentas): una
+   frase en rumano. Si no, termina sin mensaje.
+
+## Reglas
+
+- Hechos con fuente y fecha. Lo que sea inferencia, dilo. Ninguna cifra de memoria.
+- Adaptar, no copiar. No usar marcas, personajes, música ni textos literales de otros.
+- No publicar, no comentar, no seguir cuentas, no crear cuentas, no tocar Metricool más que para leer.
+- No modifiques `BRIEF.md`, `RUNBOOK.md`, `clips.csv` ni `metrics.csv`.

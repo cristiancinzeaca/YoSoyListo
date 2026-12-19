@@ -1,0 +1,56 @@
+[
+ {
+  "nombre": "Dosis de Cultura",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/c/DosisdeCultura",
+  "tipo": "creador",
+  "nota": "Canal en español de tests y trivia de cultura general con opciones (visto en búsqueda el 19-dic-2026).",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "HipoClips",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/c/HipoClips",
+  "tipo": "creador",
+  "nota": "Tests de 50 preguntas («¿cuánto recuerdas?»); comprobar si publica Shorts.",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Video Quiz Trivia",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCLB80ITwE4curRxFsdUMdgw",
+  "tipo": "creador",
+  "nota": "Quiz de historia, ciencia, cultura pop y videojuegos; también tiene TikTok (@video_quiz_trivia).",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Detormentis",
+  "plataforma": "youtube",
+  "url": "",
+  "tipo": "creador",
+  "nota": "Canal de trivia con más de 218.000 suscriptores según un artículo de Filmora; falta la URL y comprobar el idioma.",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Preguntados (etermax)",
+  "plataforma": "varias",
+  "url": "",
+  "tipo": "juego",
+  "nota": "Juego de trivia en español con app; interesa cómo llevan seguidores a la descarga. Falta localizar sus cuentas.",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Atriviate",
+  "plataforma": "varias",
+  "url": "",
+  "tipo": "juego",
+  "nota": "Juego de trivia online español; falta localizar sus cuentas y ver qué publican.",
+  "estado": "por verificar",
+  "en_metricool": false
+ }
+]

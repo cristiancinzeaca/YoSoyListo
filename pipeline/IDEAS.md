@@ -1,0 +1,27 @@
+# IDEAS · las mantiene el Explorador de competencia (máximo 10 activas)
+
+Cada idea: **título** · qué es · evidencia (cuenta, enlace, cifras, fecha) · cómo la adaptaríamos · esfuerzo
+(bajo | medio | alto) · estado: `por verificar` | `lista` (la fábrica puede hacerla hoy) | `necesita herramienta` |
+`en prueba` | `probada: resultado` | `descartada`.
+
+Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nueva no se añade nada.
+
+## Activas
+
+1. **Más gameplay con fallos** · segundo clip diario de partida real con fallos absurdos · evidencia propia: en YouTube
+   Shorts gameplay 1.170 / 1.199 / 1.171 / 246 vistas frente a mediana 71 de las preguntas (10–16 dic) · ya sabemos
+   hacerlo · esfuerzo bajo · estado: `en prueba` (P1 del BRIEF, 22-dic → 4-ene).
+2. **Pregunta corta** · acabar el clip de pregunta poco después de la respuesta (~13 s) en lugar de 10 s de promoción ·
+   evidencia propia: duración media vista 3–9 s en YouTube; la respuesta sale en el segundo 8 de 18,6 · esfuerzo medio ·
+   estado: `necesita herramienta`.
+3. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
+   el final y de comentar la puntuación · evidencia: ninguna medida todavía · esfuerzo alto · estado: `por verificar`.
+4. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
+   esfuerzo alto · estado: `por verificar`.
+5. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
+   cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
+
+## Probadas o descartadas
+
+- **Solo preguntas de «dato sorprendente»** · probada 16–17 dic (4 clips): 240, 236, 262 y 661 vistas en TikTok, igual
+  que las preguntas clásicas · resultado: sin efecto medible sobre el alcance.

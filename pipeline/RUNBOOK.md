@@ -4,6 +4,12 @@ Cristian lo pidió el 11-dic-2026 (y el 12-dic pidió seguir más allá del 6 de
 **10:00** clip de pregunta (trivia) · **14:00** clip de gameplay con comentario (fallos graciosos) · **18:30** clip de pregunta.
 Cada ejecución prepara el **día D+2** (fecha de hoy en Europe/Madrid + 2 días). Si en Metricool ya hay posts ese día a esas horas, no dupliques: haz solo lo que falte.
 
+**Antes de empezar lee `pipeline/SISTEMA.md` y `pipeline/BRIEF.md`** (y mira `pipeline/IDEAS.md`). El BRIEF lo reescribe cada noche el Analista
+con lo que dicen los datos y **manda sobre este RUNBOOK** en qué clips hacer: formato de cada franja, ganchos, temas y pruebas en curso
+(por ejemplo, que el clip de las 18:30 sea un segundo gameplay en ciertos días). Lo que el BRIEF no puede cambiar: la cadencia, las horas,
+las plataformas y las plantillas de texto de la sección 3. Si el BRIEF pide algo que tus herramientas no saben hacer, no improvises:
+haz el clip normal y dilo en el mensaje final.
+
 ## 0. Entorno
 `bash /home/claude/clipsrepo/pipeline/setup.sh` (o, si aún no existe, clona primero la rama:
 `git clone -q --single-branch -b social-clips https://github.com/cristiancinzeaca/YoSoyListo /home/claude/clipsrepo`).
@@ -14,7 +20,7 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
 3 Reto diario (`/reto`, plan con `"pre":["text=¡Empezar el reto!"]`), 4 Pareja +18 (`/pareja`, plan = `gp/x1plan.json` con `wrong_at` nuevos).
 1. Grabar: `cd /home/claude/gp && python3 rec.py <ruta> rec_D <segundos> '<plan>'` (Conquista/Pareja 170 s, Duelo 110 s, Blitz 75 s, Reto 110 s;
    plan p. ej. `{"wrong_at":[1,4,7],"slow_at":[3],"p_ok":0.75}`). El log muestra cada pregunta con `chose` y `correct`.
-2. Elegir 2–3 fallos de verdad graciosos. **Lo que funciona (datos 10–14 dic):** «¿Gagarin en el año 5883?» hizo 9.183 vistas; «¿12² = 122?» solo 624. Elige SOLO fallos absurdos que se entiendan en 1 segundo sin saber la respuesta: un número disparatado (años imposibles, cifras ×10), una respuesta de otro mundo (Nike→Adidas, semáforo verde = parar) sobre algo que todo el mundo conoce. Descarta fallos «pequeños» o técnicos (un número cercano, una opción plausible). Si la grabación no tiene ningún fallo así, vuelve a grabar con otros `wrong_at`. El gancho del vídeo es siempre el fallo más absurdo. En +18 evita lo explícito y cualquier pregunta sobre menores o la regla; prefiere mitos, cine, fechas.
+2. Elegir 2–3 fallos de verdad graciosos: absurdos y que se entiendan en 1 segundo sin saber la respuesta (un número disparatado, una respuesta de otro mundo sobre algo que todo el mundo conoce). Descarta fallos «pequeños» o técnicos. Si la grabación no tiene ninguno así, vuelve a grabar con otros `wrong_at`. El gancho del vídeo es siempre el fallo más absurdo. En +18 evita lo explícito y cualquier pregunta sobre menores o la regla; prefiere mitos, cine, fechas.
 3. Tiempos: `python3 scan.py rec_D` da `q~` (aparece la pregunta) y `reveal~`. En Conquista/Pareja/Duelo la solución sale varios segundos después de responder:
    busca el cambio grande con el script de diferencias (ver `fr.py` para hojas de contacto) y **mira los fotogramas** (`python3 fr.py rec_D /tmp/x.jpg t1 t2 …` + Read) antes de fijar `ans` (= momento en que se ve la solución) y `next` (cuando cambia de pantalla).
 4. Guion: 1 frase gancho + 1 frase por fallo (pregunta → «¡respuesta absurda!» → remate con la respuesta correcta) + CTA
@@ -27,13 +33,9 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
 7. Revisa 6 fotogramas (`fr_<id>/…`): la etiqueta y la solución deben aparecer cuando la voz dice la respuesta y no pisar la pregunta siguiente.
 
 ## 2. Dos clips de pregunta (10:00 y 18:30)
-1. Elige 2 preguntas de `yosoylisto/backend/db/questions/*.json` (formato `[pregunta, correcta, [3 incorrectas], dificultad, null]`) que no estén en
-   `clipsrepo/pipeline/used.json`, o escríbelas tú si en la base no hay buenas. **Lo que funciona (datos 10–14 dic):** «¿De qué color son las cajas negras?» hizo 20.462 vistas;
-   las preguntas clásicas (capitales, ríos, premios, cuántas letras…) se quedan en 300–650. Usa SOLO preguntas tipo «dato sorprendente»: la respuesta correcta parece
-   falsa o choca con lo que la gente cree (cajas negras naranjas, el ojo del avestruz más grande que su cerebro, Cleopatra más cerca de la Luna que de las pirámides,
-   el pulpo tiene 3 corazones, el plátano es una baya y la fresa no). Test: si alguien que no sabe la respuesta diría la opción equivocada con seguridad, vale.
-   Nada de capitales, fechas de premios o datos de memoria pura. En diciembre/enero puede ser de Navidad, Nochevieja o Reyes, pero también con dato sorprendente.
-   Comprueba que la respuesta es correcta (búscala si dudas).
+1. Elige las preguntas (2, o 1 si el BRIEF pide gameplay a las 18:30) de `yosoylisto/backend/db/questions/*.json` (formato `[pregunta, correcta, [3 incorrectas], dificultad, null]`) que no estén en
+   `clipsrepo/pipeline/used.json`, o escríbelas tú si en la base no hay buenas. Temas y estilo: los que diga el BRIEF. Por defecto, preguntas con trampa o respuesta sorprendente
+   que entienda cualquier hispanohablante; después del 6-ene, sin temas de Navidad. Comprueba siempre que la respuesta es correcta (búscala si dudas).
 2. Añade a `clipfab/clips.json` una entrada por clip (copia el formato de las existentes): `id` (p. ej. `20261221a`), `hook` (2 líneas con `<br>` y emoji),
    `q`, `opts` (correcta en posición variada), `good`, `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `dir` (`game_a`…`game_d`), `tags`, `gameTitle`.
 3. Voz (mismos ajustes): `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>` → `clipfab/voz/q<id>.mp3`.
@@ -43,6 +45,8 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
 1. Copia los 3 mp4 a `/home/claude/clipsrepo/`, y también una copia ligera en `clipsrepo/fb/`
    (`ffmpeg -i X -vf scale=720:1280 -c:v libx264 -preset veryfast -crf 27 -maxrate 1000k -bufsize 2000k -c:a aac -b:a 96k fb/X`).
    Añade las preguntas usadas a `pipeline/used.json`.
+   Añade una línea por clip a `pipeline/clips.csv` (`fecha,hora,id,tipo,modo,tema,gancho,dur_s,archivo,prueba`; tipo `pregunta` o `gameplay`;
+   en `prueba`, la etiqueta que indique el BRIEF para ese clip o vacío). El Analista usa ese archivo para saber qué es cada clip.
    Escribe también `pipeline/days/<D>.json` (D = AAAA-MM-DD) para la campaña de grupos de Facebook:
    `{"videos":[{"file":"<mp4>","text":"<texto>"}, …]}` con los 3 clips del día en orden 10:00, 14:00, 18:30,
    **quitando el de gameplay si es +18** (y en su lugar repite cualquier clip de gameplay no +18 anterior que ya esté en `fb/`).

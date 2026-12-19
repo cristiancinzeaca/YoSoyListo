@@ -1,0 +1,35 @@
+# Sistema de crecimiento · Yo Soy Listo (desde el 19-dic-2026)
+
+Decisión de Cristian (19-dic-2026): el objetivo es conseguir jugadores, da igual por qué vía, preferiblemente en la app de
+Android (https://play.google.com/store/apps/details?id=es.yosoylisto.app). Las páginas de redes no traen jugadores si no
+tienen seguidores ni alcance, así que primero hay que ganar alcance. Se mantiene el ritmo de publicación: 3 clips al día
+(como mucho se podría bajar a 2, y en TikTok se quedan 3).
+
+Plan de Cristian (documento, en rumano): https://claude.ai/artifact/UR5xmrQShqoMV3qMZ2AySu
+
+## Actividades (se hablan por archivos de esta carpeta)
+
+| Actividad | Cuándo (Madrid) | Lee | Escribe |
+|---|---|---|---|
+| Explorador de competencia | diario 12:43 | `competencia/EXPLORADOR.md`, `competencia/cuentas.json`, `IDEAS.md` | `competencia/AAAA-MM-DD.md`, `IDEAS.md`, `competencia/cuentas.json` |
+| Analista de rendimiento | diario 22:17 | `rendimiento/ANALISTA.md`, `clips.csv`, `metrics.csv`, `IDEAS.md`, Metricool, Railway | `rendimiento/AAAA-MM-DD.md`, `metrics.csv`, `BRIEF.md` |
+| Fábrica de clips | diario 02:13 | `RUNBOOK.md`, `BRIEF.md`, `IDEAS.md` | clips, `days/<D>.json`, `clips.csv`, `used.json`, posts en Metricool |
+| Grupos de Facebook | diario 16:37 | `GRUPOS.md`, `days/<hoy>.json` | publicaciones en grupos (como la página) |
+| Informe semanal | lunes 09:07 | `INFORME_SEMANAL.md`, todo lo anterior | mensaje a Cristian y cifras en el plan |
+
+El circuito: el Explorador trae ideas con evidencia → el Analista las cruza con nuestras cifras y reescribe el BRIEF →
+la Fábrica hace los clips según el BRIEF → las cifras de esos clips vuelven al Analista. Los lunes Cristian recibe una
+pantalla con las mismas cifras de siempre y decide; sus decisiones se apuntan en `BRIEF.md` («Decisiones de Cristian»).
+
+## Reglas comunes
+
+- Publicar solo como la marca Yo Soy Listo; nunca en nombre de Cristian. Sin datos personales.
+- Los textos públicos usan las plantillas aprobadas del RUNBOOK. Cambiar una plantilla (otra llamada a la acción, otro
+  enlace) necesita el visto bueno de Cristian: se propone, no se hace.
+- No se toca la cadencia, ni las plataformas, ni se pausa o crea ninguna tarea sin decisión de Cristian.
+- Las ideas de la competencia se adaptan, nunca se copian: nada de reutilizar sus vídeos, voces, música o textos literales.
+- Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana. Máximo 2 pruebas
+  a la vez, cada una con fecha fin y umbral.
+- Antes de hacer push: `git pull --rebase origin social-clips`. Autor de los commits: `Cristian`
+  `<cristiancinzeaca@users.noreply.github.com>`, con la línea `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Si falta un dato, se escribe «sin dato». Nunca se estima ni se inventa.
