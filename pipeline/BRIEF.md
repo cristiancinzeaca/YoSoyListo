@@ -10,18 +10,25 @@ Alcance → seguidores → jugadores, mejor en la app de Android. Umbrales del p
 mediana por clip y 400 seguidores; YouTube 500 de mediana por Short y 60 suscriptores. Para el 31-ene-2027: 10 jugadores
 al día y 5 usuarios activos al día en la app.
 
-## Lo que dicen los datos (10–18 dic; pocos clips: son indicios)
+## Lo que dicen los datos (10–18 dic; pocos clips: son indicios salvo donde se dice)
 
-- TikTok: 2 de 24 clips pasaron de 9.000 vistas (cajas negras 20.462; Gagarin 9.183). El resto, 187–743. Mediana: pregunta
-  420 (n=17), gameplay 624 (n=7). Sin diferencia clara entre formatos.
-- YouTube Shorts: gameplay 1.170 · 1.199 · 1.171 · 246 (n=4) frente a pregunta con mediana 71 (n=13, máximo 784). El clip
-  de «fallo absurdo en una partida» recibe más de 10 veces el alcance de la pregunta suelta.
+- TikTok: 2 de 24 clips pasaron de 9.000 vistas (cajas negras 20.497; Gagarin 9.184). El resto, 187–743. Mediana: pregunta
+  458 (n=17), gameplay 624 (n=7). Sin diferencia entre formatos. Ningún clip nuevo se ha disparado desde el 12-dic.
+- YouTube Shorts (datos hasta el 16-dic): gameplay 1.170 · 1.199 · 1.171 · 246 (n=4) frente a pregunta con mediana 71
+  (n=13, máximo 784). Diferencia válida (4 por grupo y más del doble): el «fallo absurdo en una partida» recibe más de 10
+  veces el alcance de la pregunta suelta.
+- Franja, solo preguntas: en YouTube la de las 18:30 tiene mediana 200 y la de las 10:00, 69 (n=5 y n=5; cumple la regla
+  por poco). En TikTok, 304 frente a 458 (n=7 y n=7; no llega al doble). No cambia nada todavía: las horas las decide
+  Cristian y la franja de las 18:30 es la de P1.
 - Tipo de pregunta: las de «dato sorprendente» (16–17 dic: 240, 236, 262 y 661 en TikTok) rindieron igual que las
-  clásicas. No hay prueba de que el tema cambie el alcance.
-- Retención: en YouTube la duración media vista es de 3–9 s en clips de 18–27 s. En el clip de pregunta la respuesta sale
-  en el segundo 8 y después quedan 10 s de promoción: quien aguanta hasta la respuesta ve como mucho el 43 % del clip.
-- Jugadores: 0–1 al día desde el 15-dic. App de Android: 0,4 usuarios activos al día (13–19 dic). Seguidores TikTok 219;
-  suscriptores YouTube 12.
+  clásicas. Las navideñas: 238, 740 y 449 (n=3, indicio). No hay prueba de que el tema cambie el alcance.
+- Retención: en YouTube se ve el 12–36 % del clip (3–9 s). En el clip de pregunta la respuesta sale en el segundo 8 y
+  después quedan 10 s de promoción: quien aguanta hasta la respuesta ve como mucho el 43 % del clip.
+- Comentarios: 0 en los 18 clips de TikTok del 13 al 18-dic, aunque todos piden «comenta tu respuesta».
+- Seguidores TikTok 219 (sin cambio desde el 13-dic); suscriptores YouTube 12 (sin cambio desde el 15-dic).
+- Jugadores: 0–2 al día desde el 15-dic (18-dic: 0). App de Android: 0,4 usuarios activos al día (13–19 dic). Visitas a
+  la web desde TikTok el 18 y el 19-dic: 0.
+- Facebook: sin conectar a Metricool, sin dato.
 
 ## Instrucciones para los próximos clips
 
@@ -32,6 +39,8 @@ al día y 5 usuarios activos al día en la app.
 4. Prueba P1 activa: mira abajo qué clip toca a las 18:30 según el día.
 5. Prueba P3 activa para los días 23-dic-2026 a 5-ene-2027: final «app de Android» (RUNBOOK, sección 2b) en todos los
    clips de esos días menos el gameplay +18. Los clips del 22-dic y anteriores llevan el final de siempre.
+6. En , rellena siempre la columna  (en los clips de pregunta del 21-dic está vacía): sin ella no se
+   puede comparar por gancho.
 
 ## Pruebas en curso (máximo 2)
 
@@ -74,7 +83,10 @@ al día y 5 usuarios activos al día en la app.
 
 ## Propuestas para Cristian
 
-(vacío)
+- 2026-12-19 · La frase «Comenta tu respuesta antes de que acabe el tiempo 👇» no consigue comentarios: 0 en los 18 clips
+  de TikTok del 13 al 18-dic. Propuesta: probar durante 14 días otra petición en el texto y en la voz de los clips de
+  pregunta, con opciones cerradas («¿A, B o C? Escribe solo la letra 👇»), y medir comentarios por clip. Es un cambio de
+  plantilla de texto público: necesita tu visto bueno y entraría como prueba cuando acabe P1 o P3.
 
 ## Decisiones de Cristian
 
