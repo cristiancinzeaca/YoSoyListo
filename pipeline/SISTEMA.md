@@ -31,5 +31,5 @@ pantalla con las mismas cifras de siempre y decide; sus decisiones se apuntan en
 - Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana. Máximo 2 pruebas
   a la vez, cada una con fecha fin y umbral.
 - Antes de hacer push: `git pull --rebase origin social-clips`. Autor de los commits: `Cristian`
-  `<cristiancinzeaca@users.noreply.github.com>`, con la línea `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+  `<cristiancinzeaca@users.noreply.github.com>`, con la línea de atribución `Co-Authored-By` que indique tu entorno.
 - Si falta un dato, se escribe «sin dato». Nunca se estima ni se inventa.
