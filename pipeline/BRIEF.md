@@ -39,7 +39,7 @@ al día y 5 usuarios activos al día en la app.
 4. Prueba P1 activa: mira abajo qué clip toca a las 18:30 según el día.
 5. Prueba P3 activa para los días 23-dic-2026 a 5-ene-2027: final «app de Android» (RUNBOOK, sección 2b) en todos los
    clips de esos días menos el gameplay +18. Los clips del 22-dic y anteriores llevan el final de siempre.
-6. En , rellena siempre la columna  (en los clips de pregunta del 21-dic está vacía): sin ella no se
+6. En `clips.csv`, rellena siempre la columna `gancho` (en los clips de pregunta del 21-dic está vacía): sin ella no se
    puede comparar por gancho.
 
 ## Pruebas en curso (máximo 2)
