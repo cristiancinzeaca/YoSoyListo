@@ -14,8 +14,9 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    Si no responde, dilo en una línea y sigue sin esos datos. No introduzcas contraseñas.
 3. Mensaje con `SendUserMessage`, unas 12 líneas como máximo:
    - Cifras, esta semana → la anterior: jugadores al día (media), usuarios de la app de Android al día, seguidores de
-     TikTok, mediana de vistas por clip en TikTok, suscriptores de YouTube, mediana de vistas por Short e instalaciones en
-     Google Play (si se pudieron leer).
+     TikTok, mediana de vistas por clip en TikTok, suscriptores de YouTube, mediana de vistas por Short, instalaciones en
+     Google Play (si se pudieron leer) y seguidores de la página de Facebook (de `metrics.csv` si está conectada a
+     Metricool, o leídos en la página; si no, «sin dato»).
    - Frente a los umbrales del plan (16-ene y 31-ene): por encima o por debajo.
    - Qué funcionó y qué no, en 2 o 3 líneas con cifras.
    - Pruebas: resultado de las terminadas y cuáles siguen.

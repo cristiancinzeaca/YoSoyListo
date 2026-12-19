@@ -20,5 +20,8 @@ cd /home/claude/clipfab
 for s in 36:a 58:b 84:c 100:d; do t=${s%:*}; n=${s#*:}; mkdir -p game_$n; [ -f game_$n/f096.jpg ] || ffmpeg -v error -y -ss $t -t 3.2 -i game_es.webm -vf "crop=720:760:180:500,scale=960:-2,fps=30" -q:v 3 game_$n/f%03d.jpg; done
 mkdir -p out voz && cd /home/claude/gp && mkdir -p voz out endf
 [ -f endf/0126.jpg ] || ffmpeg -v error -y -ss 14.4 -t 4.2 -i /home/claude/clipsrepo/ysl-trivia-01.mp4 -q:v 2 endf/%04d.jpg
+# final «app de Android»: fotogramas de la tarjeta final para los clips de gameplay (RUNBOOK, sección 2b)
+mkdir -p endf_android
+if [ -f end_android.mp4 ] && [ ! -f endf_android/0126.jpg ]; then ffmpeg -v error -y -i end_android.mp4 -q:v 2 endf_android/%04d.jpg; fi
 python3 -c "import playwright, cv2, PIL, numpy; print('python ok')"
 echo SETUP_OK

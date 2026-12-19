@@ -20,7 +20,8 @@ al día y 5 usuarios activos al día en la app.
   clásicas. No hay prueba de que el tema cambie el alcance.
 - Retención: en YouTube la duración media vista es de 3–9 s en clips de 18–27 s. En el clip de pregunta la respuesta sale
   en el segundo 8 y después quedan 10 s de promoción: quien aguanta hasta la respuesta ve como mucho el 43 % del clip.
-- Jugadores: 0–1 al día desde el 15-dic. Seguidores TikTok 219; suscriptores YouTube 12.
+- Jugadores: 0–1 al día desde el 15-dic. App de Android: 0,4 usuarios activos al día (13–19 dic). Seguidores TikTok 219;
+  suscriptores YouTube 12.
 
 ## Instrucciones para los próximos clips
 
@@ -29,6 +30,8 @@ al día y 5 usuarios activos al día en la app.
 3. Preguntas: temas que entienda cualquier hispanohablante, de España y de América (la mayoría de quien nos ve y juega
    está en América). Deja las que solo se saben en España para fechas señaladas (Navidad, Reyes).
 4. Prueba P1 activa: mira abajo qué clip toca a las 18:30 según el día.
+5. Prueba P3 activa para los días 23-dic-2026 a 5-ene-2027: final «app de Android» (RUNBOOK, sección 2b) en todos los
+   clips de esos días menos el gameplay +18. Los clips del 22-dic y anteriores llevan el final de siempre.
 
 ## Pruebas en curso (máximo 2)
 
@@ -44,13 +47,30 @@ al día y 5 usuarios activos al día en la app.
 - Umbral: gameplay ≥ 2× la mediana de pregunta en alguna de las dos plataformas, con al menos 5 clips por grupo.
 - Fin: 2027-01-06. Si se cumple, se propone a Cristian pasar a 2 gameplay + 1 pregunta al día. Si no, se queda como está.
 
+### P3 · ¿El final «app de Android» trae usuarios a la app?
+
+- Hipótesis: si la voz, la tarjeta final y el texto mandan a Google Play en vez de a la web, suben los usuarios activos de
+  la app de Android.
+- Cómo: en los clips de los días 23-dic-2026 a 5-ene-2027 (pregunta y gameplay, las tres franjas), final «app de Android»
+  tal como explica el RUNBOOK en la sección 2b: `"cta":"android"` en los clips de pregunta; `"end_frames":"endf_android"`
+  y la frase final fija en los de gameplay; plantillas de texto «final app de Android» de la sección 3. El gameplay +18
+  (días con `día % 5 == 4`) no cambia. En `clips.csv`, columna `prueba`: `P3-android`; en el clip de las 18:30, junto a la
+  etiqueta de P1 (`P1-gameplay+P3-android` o `P1-pregunta+P3-android`).
+- Medida: usuarios activos al día en la app de Android (columna `app_android` de `metrics.csv`), media de los días
+  23-dic → 5-ene frente a la base de 0,4 al día (13–19 dic). Secundarias: instalaciones en Google Play (las lee el informe
+  del lunes cuando el ordenador de Cristian responde) y jugadores al día en total.
+- Umbral: media de 2 o más usuarios activos al día en la app, o 10 o más instalaciones nuevas en el periodo.
+- Fin: 2027-01-07. Si se cumple, se propone a Cristian dejar el final de Android como final por defecto. Si no, se vuelve
+  al final web y se propone la siguiente idea para Android (que la página de entrada ofrezca primero la app a quien llega
+  desde un móvil Android).
+- Límite de la prueba: no hay grupo de control y coincide con Navidad. Es un antes/después: da un indicio, no una prueba
+  limpia.
+
 ## Próximas pruebas (cuando acabe una)
 
 - P2 · Pregunta corta: quitar la promoción del juego tras la respuesta y acabar con una tarjeta final de 3 s (clip de
   ~13 s en vez de 18,6 s) para subir el porcentaje visto. Estado: [necesita herramienta] (la variante `corta` de
   `clipfab` no existe todavía; la implementa Claude en el chat con Cristian).
-- P3 · Llamada a la acción a la app de Android (voz y tarjeta final «Descárgala gratis en Google Play») frente a la
-  actual (web). Estado: pendiente del visto bueno de Cristian porque cambia un texto público.
 
 ## Propuestas para Cristian
 
@@ -61,3 +81,10 @@ al día y 5 usuarios activos al día en la app.
 - 2026-12-19: objetivo = jugadores, preferiblemente en la app de Android; antes hay que ganar alcance y seguidores.
 - 2026-12-19: se mantiene el ritmo de publicación (3 clips al día; como mucho bajar a 2, y en TikTok se quedan 3).
 - 2026-12-19: quiere estudio diario de la competencia y análisis diario de nuestros clips que alimenten a la fábrica.
+- 2026-12-19: aprobado el final «app de Android» para probarlo en los clips. Voz y tarjeta final: «¿Te atreves con más?
+  Descarga gratis Yo Soy Listo en Google Play.» Texto de la publicación: «Descarga GRATIS la app Yo Soy Listo en Google
+  Play 📲».
+- 2026-12-19: aprobado añadir en Metricool los canales y páginas de la competencia (lo hace Claude en el chat, con el
+  ordenador de Cristian encendido).
+- 2026-12-19: Facebook debe tratarse igual que TikTok y YouTube (competencia, medición y los mismos clips). Pendiente de
+  que Cristian conecte la página de Facebook a Metricool.

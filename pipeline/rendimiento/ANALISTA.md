@@ -14,6 +14,10 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - TikTok cuenta: `TKEV07` (seguidores), `TKEV08`, `TKEV09`.
    - YouTube por vídeo, últimos 10 días: `YTVP02, YTVP17, YTVP06, YTVP08, YTVP09, YTVP11, YTVP12` (llegan con 2–3 días
      de retraso). Cuenta: `YTEV01` (suscriptores), `YTEV02` (vistas del día), `YTEV05`.
+   - Facebook (Cristian pidió el 19-dic-2026 tratarlo igual que TikTok y YouTube; la página aún puede no estar conectada):
+     página, últimos 7 días: `FBEV17` (seguidores), `FBEV21` (reels publicados), `FBEV22` (vistas de reels); por reel:
+     `FBRE02, FBRE05, FBRE06, FBRE08, FBRE10, FBRE11, FBRE13`. Si Metricool dice que la red no está conectada o no devuelve
+     filas, escribe «Facebook sin conectar a Metricool» en la nota y sigue; no lo cuentes como fallo.
    - `getScheduledPosts` de ayer y hoy: estado de cada publicación en cada red. Si algo falló o falta, va arriba del todo.
 2. **Railway** (proyecto `b5938217-6652-4b7f-b3c8-7c369d2d1c08`, herramienta `railql-query`, últimas 48 h,
    `stepSeconds` 86400). Cuenta IPs distintas por día y descarta las de Cristian (empiezan por `79.112.` a `79.117.`):
@@ -25,11 +29,12 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
 ## Cada noche
 
 1. Lee `BRIEF.md`, las 3 últimas notas de `rendimiento/` y `clips.csv`.
-2. Tabla de los clips de los últimos 7 días: fecha, hora, tipo, gancho, vistas en TikTok, vistas en YouTube, me gusta,
-   comentarios, compartidos y, en YouTube, porcentaje visto (duración media vista / duración). Une Metricool con
+2. Tabla de los clips de los últimos 7 días: fecha, hora, tipo, gancho, vistas en TikTok, vistas en YouTube (y en
+   Facebook cuando esté conectado), me gusta, comentarios, compartidos y, en YouTube, porcentaje visto (duración media
+   vista / duración). Une Metricool con
    `clips.csv` por fecha y hora (en invierno 10:00 ≈ 09:0x UTC, 14:00 ≈ 13:0x UTC, 18:30 ≈ 17:3x UTC).
 3. Añade a `metrics.csv` la fila de AYER (día completo): `fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,
-   app_android,notas`. Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
+   app_android,fb_seguidores,notas` (`fb_seguidores` vacío mientras Facebook no esté conectado). Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
    No reescribas filas anteriores salvo para completar datos de YouTube que llegaron tarde.
 4. Lectura estricta:
    - Compara por grupos (tipo, modo, franja, variante de prueba) con medianas, no con el mejor clip.

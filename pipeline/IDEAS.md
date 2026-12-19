@@ -20,6 +20,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    esfuerzo alto · estado: `por verificar`.
 5. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
    cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
+6. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
+   Cristian el 19-dic-2026) · evidencia: ninguna medida todavía; base de 0,4 usuarios activos al día en la app (13–19 dic) ·
+   esfuerzo bajo (la herramienta ya lo hace) · estado: `en prueba` (P3 del BRIEF, 23-dic → 5-ene).
 
 ## Probadas o descartadas
 

@@ -24,7 +24,7 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
 3. Tiempos: `python3 scan.py rec_D` da `q~` (aparece la pregunta) y `reveal~`. En Conquista/Pareja/Duelo la solución sale varios segundos después de responder:
    busca el cambio grande con el script de diferencias (ver `fr.py` para hojas de contacto) y **mira los fotogramas** (`python3 fr.py rec_D /tmp/x.jpg t1 t2 …` + Read) antes de fijar `ans` (= momento en que se ve la solución) y `next` (cuando cambia de pantalla).
 4. Guion: 1 frase gancho + 1 frase por fallo (pregunta → «¡respuesta absurda!» → remate con la respuesta correcta) + CTA
-   («¿…? Juega gratis en Yo Soy Listo.»). Tono de comentarista deportivo con humor, sin insultar. Números escritos con letras en la locución.
+   («¿…? Juega gratis en Yo Soy Listo.»; si toca el final «app de Android», la frase fija de la sección 2b). Tono de comentarista deportivo con humor, sin insultar. Números escritos con letras en la locución.
 5. Voz: ElevenLabs `creative_generate_speech`, flow `45dKKTUuCAIZnsxj2jq5`, voz Enzo `4L2A19qwD3pMcNlt484F`, modelo `eleven_v4`, `generations_count: 1`,
    frases separadas por `[long pause]`, con etiquetas `[excited]`, `[shocked]`, `[laughs]`, `[incredulous]`. Descarga el `preview_url` con curl a `gp/voz/gD.mp3`.
 6. Guion JSON como `gp/g06.json` (Conquista), `g07.json` (Duelo), `g08.json` (Blitz), `g02.json` (Reto), `g09.json` (+18): `id`, `src`, `voice`, `lines`
@@ -37,16 +37,28 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
    `clipsrepo/pipeline/used.json`, o escríbelas tú si en la base no hay buenas. Temas y estilo: los que diga el BRIEF. Por defecto, preguntas con trampa o respuesta sorprendente
    que entienda cualquier hispanohablante; después del 6-ene, sin temas de Navidad. Comprueba siempre que la respuesta es correcta (búscala si dudas).
 2. Añade a `clipfab/clips.json` una entrada por clip (copia el formato de las existentes): `id` (p. ej. `20261221a`), `hook` (2 líneas con `<br>` y emoji),
-   `q`, `opts` (correcta en posición variada), `good`, `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `dir` (`game_a`…`game_d`), `tags`, `gameTitle`.
+   `q`, `opts` (correcta en posición variada), `good`, `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `dir` (`game_a`…`game_d`), `tags`, `gameTitle`
+   (y `"cta":"android"` solo si toca el final «app de Android»: sección 2b).
 3. Voz (mismos ajustes): `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>` → `clipfab/voz/q<id>.mp3`.
 4. `cd /home/claude/clipfab && python3 batch.py <id1> <id2>` → `out/ysl-trivia-<id>.mp4`. Revisa un fotograma de la pregunta y uno de la respuesta.
+
+## 2b. Final «app de Android» (solo cuando lo pida el BRIEF)
+Cristian aprobó el 19-dic-2026 un final alternativo que lleva a la app de Android en vez de a la web. Úsalo únicamente en los clips y
+fechas que diga el BRIEF, y **nunca en el clip +18** (ese mantiene su final y su texto de siempre).
+- Clip de pregunta: añade `"cta":"android"` a su entrada de `clipfab/clips.json`. `batch.py` pone solo la tarjeta final
+  («¿Te atreves con más? · Descarga gratis Yo Soy Listo · en Google Play») y la voz `voz/cta_android.mp3`. No grabes esa frase otra vez.
+- Clip de gameplay: añade `"end_frames":"endf_android"` al guion JSON, y la última frase (en `lines` y en la locución) es
+  exactamente: «¿Te atreves con más? Descarga gratis Yo Soy Listo en Google Play.»
+- Texto de la publicación: las plantillas «final app de Android» de la sección 3.
+- Revisa un fotograma de la tarjeta final: debe leerse «en Google Play».
 
 ## 3. Subir y programar
 1. Copia los 3 mp4 a `/home/claude/clipsrepo/`, y también una copia ligera en `clipsrepo/fb/`
    (`ffmpeg -i X -vf scale=720:1280 -c:v libx264 -preset veryfast -crf 27 -maxrate 1000k -bufsize 2000k -c:a aac -b:a 96k fb/X`).
    Añade las preguntas usadas a `pipeline/used.json`.
    Añade una línea por clip a `pipeline/clips.csv` (`fecha,hora,id,tipo,modo,tema,gancho,dur_s,archivo,prueba`; tipo `pregunta` o `gameplay`;
-   en `prueba`, la etiqueta que indique el BRIEF para ese clip o vacío). El Analista usa ese archivo para saber qué es cada clip.
+   en `prueba`, la etiqueta que indique el BRIEF para ese clip o vacío; si son dos, únelas con `+`, p. ej. `P1-gameplay+P3-android`).
+   El Analista usa ese archivo para saber qué es cada clip.
    Escribe también `pipeline/days/<D>.json` (D = AAAA-MM-DD) para la campaña de grupos de Facebook:
    `{"videos":[{"file":"<mp4>","text":"<texto>"}, …]}` con los 3 clips del día en orden 10:00, 14:00, 18:30,
    **quitando el de gameplay si es +18** (y en su lugar repite cualquier clip de gameplay no +18 anterior que ya esté en `fb/`).
@@ -60,6 +72,9 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
    - Texto trivia (plantilla aprobada): `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Juega GRATIS contra 2 rivales en yosoylisto.es (link en el perfil) 🏰\n\n<tags> #yosoylisto`
    - Texto gameplay (plantilla aprobada): `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nJuega GRATIS en yosoylisto.es (link en el perfil) <emoji>\n\n#trivial #fail #humor … #yosoylisto`
      (+18: «Solo para mayores de 18 en yosoylisto.es (link en el perfil) 🔥», hashtags sin términos sexuales).
+   - Con final «app de Android» (plantillas aprobadas el 19-dic-2026; solo si el BRIEF lo pide y nunca en +18):
+     trivia → `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Descarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n<tags> #yosoylisto`
+     gameplay → `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nDescarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n#trivial #fail #humor … #yosoylisto`
 3. Al final, mensaje breve en rumano para Cristian: qué se programó para D (horas + títulos) y cualquier problema.
 
 ## Reglas

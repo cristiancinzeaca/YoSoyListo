@@ -5,6 +5,11 @@ Android (https://play.google.com/store/apps/details?id=es.yosoylisto.app). Las p
 tienen seguidores ni alcance, así que primero hay que ganar alcance. Se mantiene el ritmo de publicación: 3 clips al día
 (como mucho se podría bajar a 2, y en TikTok se quedan 3).
 
+Decisiones del 19-dic-2026 por la tarde: (1) Facebook se trata igual que TikTok y YouTube: competencia, medición y los
+mismos clips. La página de Facebook todavía no está conectada a Metricool (lo tiene que hacer Cristian); hasta entonces,
+en Facebook hay reels programados aparte en la página y vídeos en grupos. (2) Aprobado el final «app de Android» para los
+clips (RUNBOOK, sección 2b), que se usa cuando lo indica el BRIEF.
+
 Plan de Cristian (documento, en rumano): https://claude.ai/artifact/UR5xmrQShqoMV3qMZ2AySu
 
 ## Actividades (se hablan por archivos de esta carpeta)
