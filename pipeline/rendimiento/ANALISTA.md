@@ -29,7 +29,8 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    comentarios, compartidos y, en YouTube, porcentaje visto (duración media vista / duración). Une Metricool con
    `clips.csv` por fecha y hora (en invierno 10:00 ≈ 09:0x UTC, 14:00 ≈ 13:0x UTC, 18:30 ≈ 17:3x UTC).
 3. Añade a `metrics.csv` la fila de AYER (día completo): `fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,
-   app_android,notas`. No reescribas filas anteriores salvo para completar datos de YouTube que llegaron tarde.
+   app_android,notas`. Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
+   No reescribas filas anteriores salvo para completar datos de YouTube que llegaron tarde.
 4. Lectura estricta:
    - Compara por grupos (tipo, modo, franja, variante de prueba) con medianas, no con el mejor clip.
    - Una diferencia cuenta si hay al menos 4 clips por grupo y la mediana es al menos el doble. Con menos, es un indicio
