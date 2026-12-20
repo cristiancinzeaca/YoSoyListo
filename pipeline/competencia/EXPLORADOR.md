@@ -15,9 +15,8 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    `en_metricool: true`). Un canal recién añadido puede salir unos días con 0 vídeos: dilo y no lo metas en las medianas.
    Facebook: páginas `FBCO13, FBCO06, FBCO07, FBCO08, FBCO09, FBCO10` y sus publicaciones `FBCP01, FBCP04, FBCP06, FBCP07,
    FBCP08, FBCP09, FBCP11`. La página de Yo Soy Listo está conectada desde el 20-dic-2026 y hay 3 páginas añadidas
-   (Preguntados, PlayQuiz y Trivia Culturizando). Sale también una «Dosis de Cultura» de 11 seguidores que entró por
-   error: ignórala. Metricool no deja añadir algunas páginas (pasó con Mente Trivial): esas se estudian con las otras
-   fuentes. (Instagram, cuando se conecte: mira
+   (Preguntados, PlayQuiz y Trivia Culturizando). Metricool no deja añadir algunas páginas (pasó con Mente Trivial):
+   esas se estudian con las otras fuentes. (Instagram, cuando se conecte: mira
    sus conectores `competitors`, `competitor posts` y `competitor reels` con `getAnalyticsAvailableMetrics`.)
 2. **WebSearch y WebFetch**: búsquedas en español (y alguna en inglés o portugués para formatos que aún no han llegado),
    artículos, páginas públicas que carguen.
