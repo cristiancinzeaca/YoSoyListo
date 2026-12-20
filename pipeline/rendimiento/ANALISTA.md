@@ -43,6 +43,10 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - Un clip que se dispara (5 veces la mediana de los últimos 14 días) se apunta como atípico: describe qué tenía
      distinto, sin sacar reglas de un solo caso.
    - Pruebas del BRIEF: ¿hay datos suficientes?, ¿ha llegado la fecha fin? Si una ha terminado, escribe el resultado.
+   - Caída de canal: si las vistas del día de YouTube (`YTEV02`, mira el último día que tenga dato: tarda 2–3 días) o las
+     vistas de los clips de TikTok de los 2 últimos días caen más de un 90 % frente a la media de los 7 días anteriores,
+     es un aviso: va arriba del todo de la nota y del BRIEF, con las fechas y lo último que se publicó antes de la caída.
+     No lo apuntes como «retraso de datos». Un aviso sigue abierto hasta que las vistas vuelvan o Cristian decida.
 5. Escribe `rendimiento/AAAA-MM-DD.md` (máximo 45 líneas): avisos, cifras de cuenta (seguidores, suscriptores, jugadores,
    app), la tabla, qué funciona, qué no, qué no se sabe todavía y el estado de las pruebas.
 6. Reescribe `BRIEF.md` con la misma estructura (Objetivo · Lo que dicen los datos · Instrucciones para los próximos
@@ -55,8 +59,9 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - Conserva intacta la sección «Decisiones de Cristian».
    - Si no hay nada nuevo que cambiar, actualiza solo la fecha y los datos.
 7. `git pull --rebase`, commit y push a `social-clips`.
-8. Mensaje a Cristian solo si una publicación falló, si un clip pasó de 5.000 vistas en sus primeras 24 h o si hubo 10
-   jugadores o más en el día: una o dos frases en rumano. Si no, termina sin mensaje.
+8. Mensaje a Cristian solo si una publicación falló, si un clip pasó de 5.000 vistas en sus primeras 24 h, si hubo 10
+   jugadores o más en el día o si hay un aviso nuevo de caída de canal: una o dos frases en rumano. Si no, termina sin
+   mensaje.
 
 ## Reglas
 

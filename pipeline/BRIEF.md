@@ -12,6 +12,12 @@ al día y 5 usuarios activos al día en la app.
 
 ## Lo que dicen los datos (10–18 dic; pocos clips: son indicios salvo donde se dice)
 
+- **AVISO · caída de YouTube (visto el 20-dic en Metricool y en la página pública del canal):** las vistas diarias del
+  canal pasaron de 1.199–2.204 (12–15 dic) a 389 el 16-dic y 3 el 17-dic. De los 13 Shorts publicados desde el 16-dic,
+  12 tienen entre 0 y 9 vistas (la excepción, 361, es del 16-dic a las 18:30). El 97 % de las vistas del canal venían del
+  feed de Shorts. TikTok sigue normal. Causa sin confirmar (solo se ve en YouTube Studio); lo último distinto antes de
+  la caída fue el primer clip +18 en YouTube (16-dic, 14:00). Mientras dure, P1 solo se puede medir en TikTok. Detalle
+  en `rendimiento/2026-12-20-aviso-youtube.md`.
 - TikTok: 2 de 24 clips pasaron de 9.000 vistas (cajas negras 20.497; Gagarin 9.184). El resto, 187–743. Mediana: pregunta
   458 (n=17), gameplay 624 (n=7). Sin diferencia entre formatos. Ningún clip nuevo se ha disparado desde el 12-dic.
 - YouTube Shorts (datos hasta el 16-dic): gameplay 1.170 · 1.199 · 1.171 · 246 (n=4) frente a pregunta con mediana 71
@@ -74,6 +80,8 @@ al día y 5 usuarios activos al día en la app.
   desde un móvil Android).
 - Límite de la prueba: no hay grupo de control y coincide con Navidad. Es un antes/después: da un indicio, no una prueba
   limpia.
+- Base de instalaciones (Play Console, leído el 20-dic): 8 adquisiciones de dispositivos, 9 primeras aperturas y 7
+  dispositivos activos al mes en los últimos 28 días.
 
 ## Próximas pruebas (cuando acabe una)
 
@@ -87,6 +95,10 @@ al día y 5 usuarios activos al día en la app.
   de TikTok del 13 al 18-dic. Propuesta: probar durante 14 días otra petición en el texto y en la voz de los clips de
   pregunta, con opciones cerradas («¿A, B o C? Escribe solo la letra 👇»), y medir comentarios por clip. Es un cambio de
   plantilla de texto público: necesita tu visto bueno y entraría como prueba cuando acabe P1 o P3.
+
+- 2026-12-20 · Clips +18 en YouTube, por el aviso de caída de arriba. Opciones: (a) seguir igual; (b) +18 solo en TikTok
+  y en YouTube otro gameplay ese día; (c) quitar el +18. Claude se lo ha preguntado en el chat; hasta que responda, no
+  se cambia nada. El próximo clip +18 toca el 24-dic.
 
 ## Decisiones de Cristian
 

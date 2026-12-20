@@ -18,7 +18,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
    «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
    mediana de 93,3 mil en sus 10 últimos vídeos; los de un solo tema, 12,8–28,8 mil
-   (https://vidanalyze.com/channel/dosisdecultura/videos, visto el 20-dic-2026); en Shorts, ninguna medida todavía ·
+   (https://vidanalyze.com/channel/dosisdecultura/videos, visto el 20-dic-2026). Evidencia propia en Shorts (página
+   pública de nuestro canal, 20-dic): los 6 Shorts antiguos de 3 preguntas («PREGUNTAS artísticas», «ERES ESPAÑOL?»,
+   «PREGUNTAS TRAMPA» ×2, «TRUCO O TRATO», «SOLO EL 5% ACIERTA LAS 3») tienen 1,2 mil, 1,2 mil, 1,2 mil, 195, 49 y 340
+   vistas (mediana 770) frente a 71 de mediana en las preguntas sueltas del 10–15 dic; son anteriores al 10-dic, así que
+   llevan más días acumulando. La página de Facebook publica esa misma serie 2 veces al día hasta el 5-ene ·
    esfuerzo alto · estado: `por verificar`.
 4. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
    esfuerzo alto · estado: `por verificar`.
