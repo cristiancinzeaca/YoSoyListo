@@ -15,7 +15,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    evidencia propia: duración media vista 3–9 s en YouTube; la respuesta sale en el segundo 8 de 18,6 · esfuerzo medio ·
    estado: `necesita herramienta`.
 3. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
-   el final y de comentar la puntuación · evidencia: ninguna medida todavía · esfuerzo alto · estado: `por verificar`.
+   el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
+   «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
+   mediana de 93,3 mil en sus 10 últimos vídeos; los de un solo tema, 12,8–28,8 mil
+   (https://vidanalyze.com/channel/dosisdecultura/videos, visto el 20-dic-2026); en Shorts, ninguna medida todavía ·
+   esfuerzo alto · estado: `por verificar`.
 4. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
    esfuerzo alto · estado: `por verificar`.
 5. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la

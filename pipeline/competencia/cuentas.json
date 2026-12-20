@@ -4,8 +4,8 @@
   "plataforma": "youtube",
   "url": "https://www.youtube.com/c/DosisdeCultura",
   "tipo": "creador",
-  "nota": "Canal en español de tests y trivia de cultura general con opciones (visto en búsqueda el 19-dic-2026).",
-  "estado": "por verificar",
+  "nota": "Canal en español (país del canal: Venezuela) de tests de cultura general en vídeo largo (50–100 preguntas). 1,43 M de suscriptores, 404 vídeos y 4,7 M de vistas en 28 días (vidIQ, dato del 5-nov-2026). Vidanalyze no detecta Shorts públicos. La URL no se pudo abrir (YouTube no deja leer); el identificador @dosisdecultura sale de vidIQ. Revisado el 20-dic-2026.",
+  "estado": "activa",
   "en_metricool": false
  },
  {
@@ -29,27 +29,54 @@
  {
   "nombre": "Detormentis",
   "plataforma": "youtube",
-  "url": "",
+  "url": "https://www.youtube.com/channel/UCL5MgQS6VbE9DOwi-R5Vh6w",
   "tipo": "creador",
-  "nota": "Canal de trivia con más de 218.000 suscriptores según un artículo de Filmora; falta la URL y comprobar el idioma.",
+  "nota": "Más de 218.000 suscriptores según un artículo de Filmora (sin fecha): acertijos de emojis, adivinanzas, «¿qué prefieres?» y «el raro». URL tomada de ese artículo el 20-dic-2026, sin abrir; idioma sin confirmar (el resto de la lista de Filmora es en inglés).",
   "estado": "por verificar",
   "en_metricool": false
  },
  {
   "nombre": "Preguntados (etermax)",
-  "plataforma": "varias",
-  "url": "",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/Preguntados/",
   "tipo": "juego",
-  "nota": "Juego de trivia en español con app; interesa cómo llevan seguidores a la descarga. Falta localizar sus cuentas.",
+  "nota": "Juego de trivia con app. Página de Facebook devuelta por la búsqueda el 20-dic-2026 (Facebook no deja abrirla: seguidores sin dato). Cuentas corporativas enlazadas en etermax.com: facebook.com/etermax, instagram.com/etermax, youtube.com/etermax. Candidata para añadir a Metricool como página de Facebook.",
   "estado": "por verificar",
   "en_metricool": false
  },
  {
   "nombre": "Atriviate",
-  "plataforma": "varias",
-  "url": "",
+  "plataforma": "google play",
+  "url": "https://play.google.com/store/apps/details?id=aul.irm.triviados",
   "tipo": "juego",
-  "nota": "Juego de trivia online español; falta localizar sus cuentas y ver qué publican.",
+  "nota": "Juego de trivia español de Pandereta Estudio (web https://www.panderetaestudio.com, lanzado en 2013; dosier de DeVuego). Ni la ficha de App Store ni el dosier enlazan redes sociales: cuentas sin localizar el 20-dic-2026. La app sigue actualizándose (versión 8.2 en App Store).",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Mente Trivial",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/mentetrivial/",
+  "tipo": "creador",
+  "nota": "Página de Facebook de trivia en español. URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "Trivia Culturizando",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/triviaculturizando/",
+  "tipo": "creador",
+  "nota": "Página de trivias de Culturizando (medio en español que también manda sus trivias por Substack). URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
+  "estado": "por verificar",
+  "en_metricool": false
+ },
+ {
+  "nombre": "PlayQuiz",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/TriviaPlayquiz/",
+  "tipo": "creador",
+  "nota": "Página de Facebook de trivia; idioma sin confirmar. URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
   "estado": "por verificar",
   "en_metricool": false
  }
