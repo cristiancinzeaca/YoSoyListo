@@ -59,9 +59,10 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - Conserva intacta la sección «Decisiones de Cristian».
    - Si no hay nada nuevo que cambiar, actualiza solo la fecha y los datos.
 7. `git pull --rebase`, commit y push a `social-clips`.
-8. Mensaje a Cristian solo si una publicación falló, si un clip pasó de 5.000 vistas en sus primeras 24 h, si hubo 10
-   jugadores o más en el día o si hay un aviso nuevo de caída de canal: una o dos frases en rumano. Si no, termina sin
-   mensaje.
+8. Sin mensaje a Cristian (él pidió el 20-dic que los informes lleguen a Claude, que decide en su ronda diaria de las
+   13:30). Deja los avisos (publicación fallida, caída de canal, clip con más de 5.000 vistas en 24 h, 10 jugadores o más
+   en un día) en la primera línea de la nota y arriba del todo de «Lo que dicen los datos» del BRIEF, empezando por
+   «AVISO». Única excepción: si una publicación de hoy falló, una frase en rumano para Cristian.
 
 ## Reglas
 

@@ -51,8 +51,9 @@ página, no la busques por otra vía (ni curl, ni cachés, ni espejos). No desca
    lleva evidencia concreta (cuenta, enlace, cifras, fecha). Si hoy no hay evidencia nueva, deja la lista como está.
    No cambies el estado de las ideas `en prueba` ni `probada`: eso lo lleva el Analista.
 6. `git pull --rebase`, commit y push a `social-clips`.
-7. Mensaje a Cristian solo si hay un hallazgo fuerte (un mismo formato con 3 o más atípicos en 2 o más cuentas): una
-   frase en rumano. Si no, termina sin mensaje.
+7. Sin mensaje a Cristian (él pidió el 20-dic que los informes lleguen a Claude, que decide en su ronda diaria de las
+   13:30). Si hay un hallazgo fuerte (un mismo formato con 3 o más atípicos en 2 o más cuentas), ponlo en la primera línea
+   de la nota, empezando por «HALLAZGO».
 
 ## Reglas
 

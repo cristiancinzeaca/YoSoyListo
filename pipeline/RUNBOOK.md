@@ -72,6 +72,9 @@ fechas que diga el BRIEF, y **nunca en el clip +18** (ese mantiene su final y su
    - Texto trivia (plantilla aprobada): `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Juega GRATIS contra 2 rivales en yosoylisto.es (link en el perfil) 🏰\n\n<tags> #yosoylisto`
    - Texto gameplay (plantilla aprobada): `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nJuega GRATIS en yosoylisto.es (link en el perfil) <emoji>\n\n#trivial #fail #humor … #yosoylisto`
      (+18: «Solo para mayores de 18 en yosoylisto.es (link en el perfil) 🔥», hashtags sin términos sexuales).
+   - **El clip +18 se programa solo en TikTok** (`providers: [{"network":"tiktok"}]`, sin `youtubeData`), desde el 20-dic-2026 y
+     hasta nuevo aviso: el canal de YouTube dejó de recibir vistas al día siguiente del primer clip +18. Ese día YouTube
+     lleva 2 clips (10:00 y 18:30). No lo sustituyas por otro clip.
    - Con final «app de Android» (plantillas aprobadas el 19-dic-2026; solo si el BRIEF lo pide y nunca en +18):
      trivia → `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Descarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n<tags> #yosoylisto`
      gameplay → `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nDescarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n#trivial #fail #humor … #yosoylisto`

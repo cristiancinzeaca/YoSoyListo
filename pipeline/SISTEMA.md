@@ -10,6 +10,13 @@ mismos clips. La página de Facebook todavía no está conectada a Metricool (lo
 en Facebook hay reels programados aparte en la página y vídeos en grupos. (2) Aprobado el final «app de Android» para los
 clips (RUNBOOK, sección 2b), que se usa cuando lo indica el BRIEF.
 
+Decisión de Cristian del 20-dic-2026: las actividades informan a Claude en el chat y **Claude toma las decisiones
+operativas para que haya progreso** (qué clips, qué formato, qué prueba, en qué red va cada clip, arreglos). Claude hace
+una ronda diaria en el chat (13:30): lee las notas del Analista y del Explorador, decide, lo deja escrito en `BRIEF.md`
+(«Decisiones») y le cuenta a Cristian en dos o tres líneas qué ha decidido. A Cristian solo se le pide lo que solo él
+puede hacer: iniciar sesión, conectar cuentas, dar acceso. Siguen en pie sus límites: publicar solo como la marca, nunca
+contraseñas, entre 2 y 3 clips al día, y los textos públicos nuevos se le enseñan antes de usarlos.
+
 Plan de Cristian (documento, en rumano): https://claude.ai/artifact/UR5xmrQShqoMV3qMZ2AySu
 
 ## Actividades (se hablan por archivos de esta carpeta)
@@ -31,7 +38,9 @@ pantalla con las mismas cifras de siempre y decide; sus decisiones se apuntan en
 - Publicar solo como la marca Yo Soy Listo; nunca en nombre de Cristian. Sin datos personales.
 - Los textos públicos usan las plantillas aprobadas del RUNBOOK. Cambiar una plantilla (otra llamada a la acción, otro
   enlace) necesita el visto bueno de Cristian: se propone, no se hace.
-- No se toca la cadencia, ni las plataformas, ni se pausa o crea ninguna tarea sin decisión de Cristian.
+- Las tareas programadas (Explorador, Analista, Fábrica, Grupos, Informe) no tocan la cadencia, ni las plataformas, ni
+  pausan o crean tareas: eso lo decide Claude en su ronda diaria, dentro de los límites de Cristian, y queda escrito en
+  el BRIEF o en el RUNBOOK.
 - Las ideas de la competencia se adaptan, nunca se copian: nada de reutilizar sus vídeos, voces, música o textos literales.
 - Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana. Máximo 2 pruebas
   a la vez, cada una con fecha fin y umbral.

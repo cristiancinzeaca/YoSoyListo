@@ -20,8 +20,9 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - Frente a los umbrales del plan (16-ene y 31-ene): por encima o por debajo.
    - Qué funcionó y qué no, en 2 o 3 líneas con cifras.
    - Pruebas: resultado de las terminadas y cuáles siguen.
-   - De 1 a 3 propuestas para decidir con un sí o un no: las «Propuestas para Cristian» del BRIEF y la mejor idea del
-     Explorador.
+   - Qué ha decidido Claude esta semana (sección «Decisiones» del BRIEF), en 2 o 3 líneas. Cristian delegó el 20-dic las
+     decisiones operativas en Claude: no le pidas que decida formatos ni pruebas. Solo si hace falta algo que solo él
+     puede hacer (iniciar sesión, conectar una cuenta, dar acceso), pídeselo en una línea.
 4. Documento del plan (conector Claude Docs; llama antes a `guide` con `topic.index` y lee el documento
    `https://claude.ai/artifact/UR5xmrQShqoMV3qMZ2AySu`): añade una fila nueva, arriba, a la tabla de la sección
    «Cifre săptămânale» con las cifras de la semana. No reescribas nada más. Si la edición falla, déjalo y dilo.

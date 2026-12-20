@@ -34,7 +34,9 @@ al día y 5 usuarios activos al día en la app.
 - Seguidores TikTok 219 (sin cambio desde el 13-dic); suscriptores YouTube 12 (sin cambio desde el 15-dic).
 - Jugadores: 0–2 al día desde el 15-dic (18-dic: 0). App de Android: 0,4 usuarios activos al día (13–19 dic). Visitas a
   la web desde TikTok el 18 y el 19-dic: 0.
-- Facebook: sin conectar a Metricool, sin dato.
+- Facebook (leído por Claude en Meta Business Suite el 20-dic; la página sigue sin conectar a Metricool): 1.900
+  seguidores. Los reels de la serie de 3 preguntas del 16 al 20-dic tienen 94–215 visualizaciones (mediana 171, n=8),
+  2–4 s de visionado medio en reels de 24–26 s, 0 seguidores nuevos y 0 clics en el enlace.
 
 ## Instrucciones para los próximos clips
 
@@ -96,10 +98,6 @@ al día y 5 usuarios activos al día en la app.
   pregunta, con opciones cerradas («¿A, B o C? Escribe solo la letra 👇»), y medir comentarios por clip. Es un cambio de
   plantilla de texto público: necesita tu visto bueno y entraría como prueba cuando acabe P1 o P3.
 
-- 2026-12-20 · Clips +18 en YouTube, por el aviso de caída de arriba. Opciones: (a) seguir igual; (b) +18 solo en TikTok
-  y en YouTube otro gameplay ese día; (c) quitar el +18. Claude se lo ha preguntado en el chat; hasta que responda, no
-  se cambia nada. El próximo clip +18 toca el 24-dic.
-
 ## Decisiones de Cristian
 
 - 2026-12-19: objetivo = jugadores, preferiblemente en la app de Android; antes hay que ganar alcance y seguidores.
@@ -112,3 +110,7 @@ al día y 5 usuarios activos al día en la app.
   ordenador de Cristian encendido).
 - 2026-12-19: Facebook debe tratarse igual que TikTok y YouTube (competencia, medición y los mismos clips). Pendiente de
   que Cristian conecte la página de Facebook a Metricool.
+- 2026-12-20: Cristian delega en Claude las decisiones operativas («tú tomas las decisiones de forma que haya
+  progreso») y quiere que los informes lleguen a Claude en el chat. Claude decide en su ronda diaria y lo apunta aquí.
+- 2026-12-20 (decisión de Claude): los clips +18 se publican solo en TikTok hasta saber por qué cayó YouTube (RUNBOOK,
+  sección 3). El del 20-dic a las 14:00 ya salió solo en TikTok. Los días +18, YouTube lleva 2 clips.
