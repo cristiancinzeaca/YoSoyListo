@@ -14,10 +14,16 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - TikTok cuenta: `TKEV07` (seguidores), `TKEV08`, `TKEV09`.
    - YouTube por vídeo, últimos 10 días: `YTVP02, YTVP17, YTVP06, YTVP08, YTVP09, YTVP11, YTVP12` (llegan con 2–3 días
      de retraso). Cuenta: `YTEV01` (suscriptores), `YTEV02` (vistas del día), `YTEV05`.
-   - Facebook (Cristian pidió el 19-dic-2026 tratarlo igual que TikTok y YouTube; la página aún puede no estar conectada):
-     página, últimos 7 días: `FBEV17` (seguidores), `FBEV21` (reels publicados), `FBEV22` (vistas de reels); por reel:
-     `FBRE02, FBRE05, FBRE06, FBRE08, FBRE10, FBRE11, FBRE13`. Si Metricool dice que la red no está conectada o no devuelve
-     filas, escribe «Facebook sin conectar a Metricool» en la nota y sigue; no lo cuentes como fallo.
+   - Facebook (Cristian pidió el 19-dic-2026 tratarlo igual que TikTok y YouTube; la página está conectada a Metricool
+     desde el 20-dic-2026): página, últimos 7 días: `FBEV17` (seguidores), `FBEV21` (reels publicados), `FBEV22` (vistas
+     de reels); por reel, últimos 10 días: `FBRE02` (fecha y hora, en UTC), `FBRE05` (texto), `FBRE06` (enlace), `FBRE08`
+     (me gusta), `FBRE10` (vistas) y `FBRE13` (segundos vistos de media). `FBRE11` (alcance) llega siempre a 0: no lo uses.
+     En la página hay dos clases de reel y se leen por separado: la **serie de 3 preguntas** (10:30 y 20:30 de Madrid =
+     09:30 y 19:30 UTC; programada aparte en Meta Business Suite hasta el 5-ene-2027; su texto lleva «🎮 Juega gratis:
+     yosoylisto.es») y el **clip de la fábrica** (uno al día a las 14:00 de Madrid desde el 21-dic-2026, más uno suelto
+     el 20-dic a las 18:58; es uno de los clips de `clips.csv` de ese día: reconócelo por el texto). Base de la serie
+     (6–20 dic, n=29): mediana 201 vistas por reel (48–274) y 2 s vistos de media. Si no devuelve filas, escribe
+     «Facebook sin dato» y sigue.
    - `getScheduledPosts` de ayer y hoy: estado de cada publicación en cada red. Si algo falló o falta, va arriba del todo.
 2. **Railway** (proyecto `b5938217-6652-4b7f-b3c8-7c369d2d1c08`, herramienta `railql-query`, últimas 48 h,
    `stepSeconds` 86400). Cuenta IPs distintas por día y descarta las de Cristian (empiezan por `79.112.` a `79.117.`):
@@ -30,11 +36,13 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
 
 1. Lee `BRIEF.md`, las 3 últimas notas de `rendimiento/` y `clips.csv`.
 2. Tabla de los clips de los últimos 7 días: fecha, hora, tipo, gancho, vistas en TikTok, vistas en YouTube (y en
-   Facebook cuando esté conectado), me gusta, comentarios, compartidos y, en YouTube, porcentaje visto (duración media
+   Facebook, si ese clip fue a la página, con sus segundos vistos), me gusta, comentarios, compartidos y, en YouTube, porcentaje visto (duración media
    vista / duración). Une Metricool con
    `clips.csv` por fecha y hora (en invierno 10:00 ≈ 09:0x UTC, 14:00 ≈ 13:0x UTC, 18:30 ≈ 17:3x UTC).
+   Debajo de la tabla, una línea de Facebook: mediana de vistas y de segundos vistos de los reels de la serie y de los
+   clips de la fábrica de los últimos 7 días, cada una con su n. Con eso decide Claude qué va a la página desde el 6-ene.
 3. Añade a `metrics.csv` la fila de AYER (día completo): `fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,
-   app_android,fb_seguidores,notas` (`fb_seguidores` vacío mientras Facebook no esté conectado). Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
+   app_android,fb_seguidores,notas` (`fb_seguidores` = `FBEV17` de ese día). Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
    No reescribas filas anteriores salvo para completar datos de YouTube que llegaron tarde.
 4. Lectura estricta:
    - Compara por grupos (tipo, modo, franja, variante de prueba) con medianas, no con el mejor clip.

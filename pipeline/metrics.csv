@@ -1,10 +1,10 @@
 fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,app_android,fb_seguidores,notas
-2026-12-10,207,7,,,,,primer clip de prueba (cajas negras)
-2026-12-11,207,7,,,,,
-2026-12-12,216,7,,,,,clip Gagarin 9.183 vistas en TikTok
-2026-12-13,219,10,,12,0,,post de Cristian en el grupo Claude Code en Español
-2026-12-14,219,11,1199,10,1,,
-2026-12-15,219,12,1415,1,0,,
-2026-12-16,219,12,389,0,0,,
-2026-12-17,219,12,,2,1,,
-2026-12-18,219,12,,0,0,,yt_vistas_dia sin dato (retraso de YouTube); Facebook sin conectar a Metricool
+2026-12-10,207,7,,,,1994,primer clip de prueba (cajas negras)
+2026-12-11,207,7,,,,1994,
+2026-12-12,216,7,,,,1994,clip Gagarin 9.183 vistas en TikTok
+2026-12-13,219,10,,12,0,1995,post de Cristian en el grupo Claude Code en Español
+2026-12-14,219,11,1199,10,1,1995,
+2026-12-15,219,12,1415,1,0,1995,
+2026-12-16,219,12,389,0,0,1995,
+2026-12-17,219,12,3,2,1,1995,yt_vistas_dia leído el 20-dic (caída del canal)
+2026-12-18,219,12,,0,0,1995,"yt_vistas_dia sin dato el 20-dic (caída del canal desde el 17-dic, ver rendimiento/2026-12-20-aviso-youtube.md)"

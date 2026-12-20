@@ -11,11 +11,13 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
 
 1. **Metricool, competidores** (blogId `8748803`, zona `Europe/Madrid`), con `getAnalyticsDataByMetrics` de los últimos
    7 días: canales `YTCO03, YTCO04, YTCO05, YTCO06, YTCO11` y sus vídeos `YTCV01, YTCV03, YTCV04, YTCV06, YTCV07,
-   YTCV08, YTCV09`. Si no devuelve filas, todavía no hay competidores añadidos en Metricool: dilo en la nota y sigue con
-   las otras fuentes.
+   YTCV08, YTCV09`. Desde el 20-dic-2026 hay 8 canales añadidos (los de `cuentas.json` con
+   `en_metricool: true`). Un canal recién añadido puede salir unos días con 0 vídeos: dilo y no lo metas en las medianas.
    Facebook: páginas `FBCO13, FBCO06, FBCO07, FBCO08, FBCO09, FBCO10` y sus publicaciones `FBCP01, FBCP04, FBCP06, FBCP07,
-   FBCP08, FBCP09, FBCP11`. Si no devuelve filas, la página de Facebook de Yo Soy Listo aún no está conectada a Metricool o
-   no hay páginas añadidas: dilo en la nota y estudia Facebook con las otras fuentes. (Instagram, cuando se conecte: mira
+   FBCP08, FBCP09, FBCP11`. La página de Yo Soy Listo está conectada desde el 20-dic-2026 y hay 3 páginas añadidas
+   (Preguntados, PlayQuiz y Trivia Culturizando). Sale también una «Dosis de Cultura» de 11 seguidores que entró por
+   error: ignórala. Metricool no deja añadir algunas páginas (pasó con Mente Trivial): esas se estudian con las otras
+   fuentes. (Instagram, cuando se conecte: mira
    sus conectores `competitors`, `competitor posts` y `competitor reels` con `getAnalyticsAvailableMetrics`.)
 2. **WebSearch y WebFetch**: búsquedas en español (y alguna en inglés o portugués para formatos que aún no han llegado),
    artículos, páginas públicas que carguen.
@@ -40,11 +42,12 @@ página, no la busques por otra vía (ni curl, ni cachés, ni espejos). No desca
    - sábado: series, dinámicas de comentarios y retos que hacen volver al público;
    - domingo: repaso de la semana y limpieza de `cuentas.json`.
    Además, cada día: busca la página de Facebook de una de las cuentas de `cuentas.json` que aún no la tenga, hasta
-   tener al menos 5 páginas de Facebook de trivia en español con URL comprobada (Claude las añade a Metricool en el chat
-   con Cristian; tú no puedes).
+   tener al menos 5 páginas de Facebook de trivia en español con URL comprobada (Claude las añade a Metricool en su ronda
+   diaria; tú no puedes: déjalas con `en_metricool: false`). Metricool admite 10 competidores por red.
    Añade a `cuentas.json` solo cuentas reales, con URL comprobada y el motivo; máximo 20. Campos: `nombre`,
    `plataforma`, `url`, `tipo` (`creador` | `juego`), `nota`, `estado` (`activa` | `por verificar` | `descartada`),
-   `en_metricool` (`true`/`false`).
+   `en_metricool` (`true`/`false`) e `id` (opcional: id del canal o de la página). No cambies `id` ni `en_metricool`:
+   los pone Claude cuando añade la cuenta a Metricool.
 4. Escribe `competencia/AAAA-MM-DD.md` (máximo 40 líneas): qué has mirado, atípicos con cifras y enlace, de 1 a 3
    aprendizajes y qué no se pudo ver.
 5. Actualiza `IDEAS.md` respetando su formato: máximo 10 ideas activas, ordenadas por evidencia y facilidad. Cada idea

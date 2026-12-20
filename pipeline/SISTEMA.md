@@ -6,8 +6,9 @@ tienen seguidores ni alcance, así que primero hay que ganar alcance. Se mantien
 (como mucho se podría bajar a 2, y en TikTok se quedan 3).
 
 Decisiones del 19-dic-2026 por la tarde: (1) Facebook se trata igual que TikTok y YouTube: competencia, medición y los
-mismos clips. La página de Facebook todavía no está conectada a Metricool (lo tiene que hacer Cristian); hasta entonces,
-en Facebook hay reels programados aparte en la página y vídeos en grupos. (2) Aprobado el final «app de Android» para los
+mismos clips. La página de Facebook está conectada a Metricool desde el 20-dic-2026: lleva 2 reels diarios programados
+aparte (serie de 3 preguntas, hasta el 5-ene-2027) más un clip de la fábrica al día (RUNBOOK, sección 3, paso 3), y
+siguen los vídeos en grupos. (2) Aprobado el final «app de Android» para los
 clips (RUNBOOK, sección 2b), que se usa cuando lo indica el BRIEF.
 
 Decisión de Cristian del 20-dic-2026: las actividades informan a Claude en el chat y **Claude toma las decisiones
@@ -41,6 +42,10 @@ pantalla con las mismas cifras de siempre y decide; sus decisiones se apuntan en
 - Las tareas programadas (Explorador, Analista, Fábrica, Grupos, Informe) no tocan la cadencia, ni las plataformas, ni
   pausan o crean tareas: eso lo decide Claude en su ronda diaria, dentro de los límites de Cristian, y queda escrito en
   el BRIEF o en el RUNBOOK.
+- En el Chrome de Cristian, Facebook tiene que estar en la página Yo Soy Listo, no en su perfil personal. Conectar una
+  app a Facebook lo deja en el perfil personal (pasó el 20-dic-2026 al conectar Metricool) y entonces las tareas de
+  grupos y del enlace bajo los reels no publican nada: es su salvaguarda y no hay que quitarla. Claude lo comprueba en
+  su ronda diaria y lo devuelve a la página. Los reels que salen por Metricool no dependen de eso.
 - Las ideas de la competencia se adaptan, nunca se copian: nada de reutilizar sus vídeos, voces, música o textos literales.
 - Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana. Máximo 2 pruebas
   a la vez, cada una con fecha fin y umbral.

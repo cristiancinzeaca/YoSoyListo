@@ -34,13 +34,16 @@ al día y 5 usuarios activos al día en la app.
 - Seguidores TikTok 219 (sin cambio desde el 13-dic); suscriptores YouTube 12 (sin cambio desde el 15-dic).
 - Jugadores: 0–2 al día desde el 15-dic (18-dic: 0). App de Android: 0,4 usuarios activos al día (13–19 dic). Visitas a
   la web desde TikTok el 18 y el 19-dic: 0.
-- Facebook (leído por Claude en Meta Business Suite el 20-dic; la página sigue sin conectar a Metricool): 1.900
-  seguidores. Los reels de la serie de 3 preguntas del 16 al 20-dic tienen 94–215 visualizaciones (mediana 171, n=8),
-  2–4 s de visionado medio en reels de 24–26 s, 0 seguidores nuevos y 0 clics en el enlace.
+- Facebook (página conectada a Metricool desde el 20-dic): 1.995 seguidores, sin cambio desde el 8-dic (1.994). Reels de
+  la serie de 3 preguntas, 6–20 dic: mediana 201 vistas por reel (48–274, n=29) y 2 s vistos de media en reels de
+  24–26 s; 0 seguidores nuevos y 0 clics en el enlace (16–20 dic, Meta Business Suite). Con 2 s de media, casi todo el
+  mundo se va en el arranque (inferencia). Desde el 20-dic la página recibe además un clip de la fábrica al día.
 
 ## Instrucciones para los próximos clips
 
-1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube.
+1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube. Además, desde el día 23-dic, un reel al día
+   en la página de Facebook a las 14:00 con el clip de gameplay (o con la pregunta de las 10:00 si el gameplay es +18):
+   RUNBOOK, sección 3, paso 3. Los de los días 21 y 22-dic ya los programó Claude.
 2. Gameplay: como dice el RUNBOOK. El gancho es el fallo más absurdo, visible y dicho en los 2 primeros segundos.
 3. Preguntas: temas que entienda cualquier hispanohablante, de España y de América (la mayoría de quien nos ve y juega
    está en América). Deja las que solo se saben en España para fechas señaladas (Navidad, Reyes).
@@ -108,9 +111,23 @@ al día y 5 usuarios activos al día en la app.
   Play 📲».
 - 2026-12-19: aprobado añadir en Metricool los canales y páginas de la competencia (lo hace Claude en el chat, con el
   ordenador de Cristian encendido).
-- 2026-12-19: Facebook debe tratarse igual que TikTok y YouTube (competencia, medición y los mismos clips). Pendiente de
-  que Cristian conecte la página de Facebook a Metricool.
+- 2026-12-19: Facebook debe tratarse igual que TikTok y YouTube (competencia, medición y los mismos clips). Cristian conectó
+  la página a Metricool el 20-dic.
 - 2026-12-20: Cristian delega en Claude las decisiones operativas («tú tomas las decisiones de forma que haya
   progreso») y quiere que los informes lleguen a Claude en el chat. Claude decide en su ronda diaria y lo apunta aquí.
 - 2026-12-20 (decisión de Claude): los clips +18 se publican solo en TikTok hasta saber por qué cayó YouTube (RUNBOOK,
   sección 3). El del 20-dic a las 14:00 ya salió solo en TikTok. Los días +18, YouTube lleva 2 clips.
+- 2026-12-20: Cristian inició sesión en Metricool en Chrome y conectó la página de Facebook. Claude añadió en Metricool
+  8 canales de YouTube y 3 páginas de Facebook de la competencia (lista en `competencia/cuentas.json`). YouTube Studio
+  del canal sigue sin poder abrirse (la cuenta de Google del canal no está abierta en Chrome): la causa de la caída de
+  YouTube sigue sin verse.
+- 2026-12-20 (decisión de Claude): la página de Facebook recibe un clip de la fábrica al día a las 14:00 (el gameplay;
+  la pregunta de las 10:00 si el gameplay es +18), además de sus 2 reels diarios de la serie de 3 preguntas, que
+  acaban el 5-ene-2027. Total: 3 al día. No es una prueba nueva (siguen siendo dos, P1 y P3): es reparto. El Analista
+  apunta cada noche vistas y segundos vistos de las dos clases de reel y con eso Claude decide, antes del 5-ene, qué
+  va a la página desde el 6-ene. Primer clip de la fábrica en la página: 20-dic, 18:58 (pregunta de San Ildefonso).
+  Los reels de Facebook del 21 y del 22-dic (14:00, gameplay Blitz y Duelo) los programó Claude. En la ronda del 21-dic
+  Claude comprueba que la fábrica haya programado el del 23-dic y que Facebook en Chrome siga en la página.
+- 2026-12-20: al conectar Metricool, Facebook en Chrome se quedó en el perfil personal de Cristian; con eso las tareas
+  de grupos y del enlace bajo los reels no habrían publicado nada (su salvaguarda). Claude lo devolvió a la página Yo
+  Soy Listo a las 19:02 y lo comprobó («Adaugă un comentariu ca Yo Soy Listo»). Ninguna tarea publicó como Cristian.

@@ -1,29 +1,112 @@
 [
  {
+  "nombre": "PlayQuiz - Trivia",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCagq0wMel4-6qMMtS_FWGiA",
+  "id": "UCagq0wMel4-6qMMtS_FWGiA",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 1,5 M de suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 28 vídeos, media de 36.887 vistas por vídeo.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
   "nombre": "Dosis de Cultura",
   "plataforma": "youtube",
-  "url": "https://www.youtube.com/c/DosisdeCultura",
+  "url": "https://www.youtube.com/channel/UChLybzlyiAu59hPFd2xHeTg",
+  "id": "UChLybzlyiAu59hPFd2xHeTg",
   "tipo": "creador",
-  "nota": "Canal en español (país del canal: Venezuela) de tests de cultura general en vídeo largo (50–100 preguntas). 1,43 M de suscriptores, 404 vídeos y 4,7 M de vistas en 28 días (vidIQ, dato del 5-nov-2026). Vidanalyze no detecta Shorts públicos. La URL no se pudo abrir (YouTube no deja leer); el identificador @dosisdecultura sale de vidIQ. Revisado el 20-dic-2026.",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 1,43 M de suscriptores, 407 vídeos. Tests de cultura general en vídeo largo (50–100 preguntas). Metricool, 20-nov a 19-dic: 3 vídeos, media de 146.655 vistas por vídeo.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Hipo Clips - Test Divertidos",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCw06TSoCQDHSkskuWm0U-Cg",
+  "id": "UCw06TSoCQDHSkskuWm0U-Cg",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 662 K suscriptores. Tests de 50 preguntas («¿cuánto recuerdas?»). Metricool, 20-nov a 19-dic: 4 vídeos, media de 2.441 vistas.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Preguntas Fáciles por Tomi Munaretto",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCA8iSctSdbN7KLxGWw347rg",
+  "id": "UCA8iSctSdbN7KLxGWw347rg",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 377 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 71 vídeos, media de 18.666 vistas: el que más publica.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Saber es Poder - Educación y entretenimiento",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCj0tziG9FXpk3O_M_Jk1ZUg",
+  "id": "UCj0tziG9FXpk3O_M_Jk1ZUg",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 45,8 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 3 vídeos, media de 13.710 vistas.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "SUPER TRIVIA",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UClmhcq1m-WZSf8Hhlv00Lqg",
+  "id": "UClmhcq1m-WZSf8Hhlv00Lqg",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 36 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato).",
+  "estado": "por verificar",
+  "en_metricool": true
+ },
+ {
+  "nombre": "FULL QUIZ - TRIVIA",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCZxKmzafOPC5ba6ROKOmmcg",
+  "id": "UCZxKmzafOPC5ba6ROKOmmcg",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 2,23 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato).",
+  "estado": "por verificar",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Quiz Diario Cultura General",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UChKLE5v7euT2mMXrsXX7WnA",
+  "id": "UChKLE5v7euT2mMXrsXX7WnA",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 249 suscriptores, 180 vídeos, solo Shorts. Metricool, 20-nov a 19-dic: 31 vídeos, media de 286 vistas. Canal pequeño y diario, de tamaño parecido al nuestro: sirve para comparar con alguien de nuestra talla.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Trivia TV",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCAj6Ct1w733r9nGc1wjwyLQ",
+  "id": "UCAj6Ct1w733r9nGc1wjwyLQ",
+  "tipo": "creador",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 78,6 K suscriptores, sin pestaña de Shorts: no se añadió a Metricool.",
   "estado": "activa",
   "en_metricool": false
  },
  {
-  "nombre": "HipoClips",
+  "nombre": "MeQuiz",
   "plataforma": "youtube",
-  "url": "https://www.youtube.com/c/HipoClips",
+  "url": "https://www.youtube.com/channel/UCgFFlGyBpwJavkiI6Dqj5bQ",
+  "id": "UCgFFlGyBpwJavkiI6Dqj5bQ",
   "tipo": "creador",
-  "nota": "Tests de 50 preguntas («¿cuánto recuerdas?»); comprobar si publica Shorts.",
-  "estado": "por verificar",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 6,97 K suscriptores, sin pestaña de Shorts: no se añadió a Metricool.",
+  "estado": "activa",
   "en_metricool": false
  },
  {
   "nombre": "Video Quiz Trivia",
   "plataforma": "youtube",
   "url": "https://www.youtube.com/channel/UCLB80ITwE4curRxFsdUMdgw",
+  "id": "UCLB80ITwE4curRxFsdUMdgw",
   "tipo": "creador",
-  "nota": "Quiz de historia, ciencia, cultura pop y videojuegos; también tiene TikTok (@video_quiz_trivia).",
-  "estado": "por verificar",
+  "nota": "Comprobado en YouTube el 20-dic-2026. Solo 27 suscriptores: no sirve de referencia.",
+  "estado": "descartada",
   "en_metricool": false
  },
  {
@@ -40,9 +123,47 @@
   "plataforma": "facebook",
   "url": "https://www.facebook.com/Preguntados/",
   "tipo": "juego",
-  "nota": "Juego de trivia con app. Página de Facebook devuelta por la búsqueda el 20-dic-2026 (Facebook no deja abrirla: seguidores sin dato). Cuentas corporativas enlazadas en etermax.com: facebook.com/etermax, instagram.com/etermax, youtube.com/etermax. Candidata para añadir a Metricool como página de Facebook.",
+  "nota": "Juego de trivia con app. 7,36 M de seguidores. Metricool, 20-nov a 19-dic: 2 publicaciones, 81 reacciones y 32 comentarios de media. Añadida a Metricool el 20-dic-2026.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "PlayQuiz",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/TriviaPlayquiz/",
+  "tipo": "creador",
+  "nota": "Comprobada en Facebook el 20-dic-2026: 4,68 K seguidores, «Trivias divertidas de Cultura General y Juegos para ejercitar la mente». Metricool, 20-nov a 19-dic: 5 publicaciones, 2,4 reacciones de media. Añadida a Metricool el 20-dic-2026.",
+  "estado": "activa",
+  "en_metricool": true
+ },
+ {
+  "nombre": "Trivia Culturizando",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/triviaculturizando/",
+  "tipo": "creador",
+  "nota": "Comprobada en Facebook el 20-dic-2026: 5,24 K seguidores; la publicación más reciente que se veía era del 17 de agosto. Metricool aún no muestra publicaciones (recién añadida el 20-dic-2026). Poca actividad.",
   "estado": "por verificar",
-  "en_metricool": false
+  "en_metricool": true,
+  "id": "101471834665892"
+ },
+ {
+  "nombre": "Mente Trivial",
+  "plataforma": "facebook",
+  "url": "https://www.facebook.com/mentetrivial/",
+  "tipo": "creador",
+  "nota": "Comprobada en Facebook el 20-dic-2026: 2,5 mil seguidores, creador digital, «Página enfocada en trivias, acertijos y preguntas interesantes de cultura general», con pestaña de Reels. Metricool no deja añadirla (error de permisos al monitorizar esta página; las otras sí entraron).",
+  "estado": "activa",
+  "en_metricool": false,
+  "id": "122099174444006869"
+ },
+ {
+  "nombre": "Dosis de Cultura (página homónima)",
+  "plataforma": "facebook",
+  "url": "",
+  "tipo": "creador",
+  "nota": "Página de Facebook de 11 seguidores con el mismo nombre y logo que el canal de YouTube. Claude la añadió a Metricool por error el 20-dic-2026. No cuenta para nada: ignórala. Falta que Cristian autorice borrarla.",
+  "estado": "descartada",
+  "en_metricool": true
  },
  {
   "nombre": "Atriviate",
@@ -50,33 +171,6 @@
   "url": "https://play.google.com/store/apps/details?id=aul.irm.triviados",
   "tipo": "juego",
   "nota": "Juego de trivia español de Pandereta Estudio (web https://www.panderetaestudio.com, lanzado en 2013; dosier de DeVuego). Ni la ficha de App Store ni el dosier enlazan redes sociales: cuentas sin localizar el 20-dic-2026. La app sigue actualizándose (versión 8.2 en App Store).",
-  "estado": "por verificar",
-  "en_metricool": false
- },
- {
-  "nombre": "Mente Trivial",
-  "plataforma": "facebook",
-  "url": "https://www.facebook.com/mentetrivial/",
-  "tipo": "creador",
-  "nota": "Página de Facebook de trivia en español. URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
-  "estado": "por verificar",
-  "en_metricool": false
- },
- {
-  "nombre": "Trivia Culturizando",
-  "plataforma": "facebook",
-  "url": "https://www.facebook.com/triviaculturizando/",
-  "tipo": "creador",
-  "nota": "Página de trivias de Culturizando (medio en español que también manda sus trivias por Substack). URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
-  "estado": "por verificar",
-  "en_metricool": false
- },
- {
-  "nombre": "PlayQuiz",
-  "plataforma": "facebook",
-  "url": "https://www.facebook.com/TriviaPlayquiz/",
-  "tipo": "creador",
-  "nota": "Página de Facebook de trivia; idioma sin confirmar. URL devuelta por la búsqueda el 20-dic-2026; Facebook no deja abrirla, así que seguidores y actividad están sin dato. Candidata para Metricool si Cristian confirma que está activa.",
   "estado": "por verificar",
   "en_metricool": false
  }
