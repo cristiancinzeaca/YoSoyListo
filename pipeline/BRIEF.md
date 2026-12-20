@@ -13,11 +13,19 @@ al día y 5 usuarios activos al día en la app.
 ## Lo que dicen los datos (10–18 dic; pocos clips: son indicios salvo donde se dice)
 
 - **AVISO · caída de YouTube (visto el 20-dic en Metricool y en la página pública del canal):** las vistas diarias del
-  canal pasaron de 1.199–2.204 (12–15 dic) a 389 el 16-dic y 3 el 17-dic. De los 13 Shorts publicados desde el 16-dic,
-  12 tienen entre 0 y 9 vistas (la excepción, 361, es del 16-dic a las 18:30). El 97 % de las vistas del canal venían del
-  feed de Shorts. TikTok sigue normal. Causa sin confirmar (solo se ve en YouTube Studio); lo último distinto antes de
-  la caída fue el primer clip +18 en YouTube (16-dic, 14:00). Mientras dure, P1 solo se puede medir en TikTok. Detalle
-  en `rendimiento/2026-12-20-aviso-youtube.md`.
+  canal pasaron de 1.199–2.204 (12–15 dic) a 389 el 16-dic y 3 el 17-dic. De los 14 Shorts publicados desde el 16-dic,
+  13 tienen entre 0 y 12 vistas (la excepción, 361, es del 16-dic a las 18:30). El 97 % de las vistas del canal venían del
+  feed de Shorts. TikTok sigue normal. Mientras dure, P1 solo se puede medir en TikTok. Detalle en
+  `rendimiento/2026-12-20-aviso-youtube.md`.
+  **Lectura de YouTube Studio (Claude, 20-dic a las 21:35, ya como gestor del canal):** no es una sanción. No hay avisos
+  ni restricciones en el canal ni en ningún vídeo (tampoco en el +18) y las funciones estándar están activas. Lo que
+  pasa es que el feed de Shorts dejó de probar nuestros clips: los publicados desde el 17-dic no tienen ninguna vista
+  desde el feed (las pocas que hay llegan de la búsqueda). Mientras nos probó, el 62,7 % de la gente deslizó y solo el
+  37,3 % se quedó a ver (28 días; el mejor gameplay, 45,9 %). Ningún Short pasó nunca de su tanda de prueba: 1.171,
+  1.199 y 1.169 son el tamaño de esa tanda, no un éxito. Y las tandas ya encogían antes del clip +18: gameplay de las
+  14:00 → 1.171 · 1.199 · 1.169 (12–14 dic) · 245 (15-dic) · 0 (16 y 17-dic). Inferencia: YouTube dejó de repartirnos
+  por la respuesta del público, no por el clip +18. Lo que hay que subir es cuánta gente se queda en los 2 primeros
+  segundos.
 - TikTok: 2 de 24 clips pasaron de 9.000 vistas (cajas negras 20.497; Gagarin 9.184). El resto, 187–743. Mediana: pregunta
   458 (n=17), gameplay 624 (n=7). Sin diferencia entre formatos. Ningún clip nuevo se ha disparado desde el 12-dic.
 - YouTube Shorts (datos hasta el 16-dic): gameplay 1.170 · 1.199 · 1.171 · 246 (n=4) frente a pregunta con mediana 71
@@ -131,3 +139,8 @@ al día y 5 usuarios activos al día en la app.
 - 2026-12-20: al conectar Metricool, Facebook en Chrome se quedó en el perfil personal de Cristian; con eso las tareas
   de grupos y del enlace bajo los reels no habrían publicado nada (su salvaguarda). Claude lo devolvió a la página Yo
   Soy Listo a las 19:02 y lo comprobó («Adaugă un comentariu ca Yo Soy Listo»). Ninguna tarea publicó como Cristian.
+- 2026-12-20 (noche): Cristian dio a su cuenta principal el papel de gestor del canal de YouTube y Claude ya puede leer
+  YouTube Studio desde Chrome (resultado: arriba, en el aviso). Decisiones de Claude: (1) los clips +18 siguen solo en
+  TikTok, ya no por sospecha de sanción sino porque en YouTube no aportan nada; (2) lo siguiente que cambia en los
+  clips es el arranque, los 2 primeros segundos, y Claude lo mide en Studio con el dato «se quedaron a ver» de cada
+  Short nuevo (el Analista no puede: no está en Metricool); (3) la cadencia no cambia.
