@@ -52,7 +52,7 @@ test('sitemap con lastmod e incluye los tests', async () => {
 test('racimo «trivial»: Nochevieja y Reyes con título, enlace a la portada, 20+ preguntas, sitemap y enlaces en /preguntas', async () => {
   const xml = await (await fetch(`${base}/sitemap.xml`)).text();
   const index = await (await fetch(`${base}/preguntas`)).text();
-  for (const [slug, title] of [['trivial-de-nochevieja', 'Trivial de Nochevieja'], ['trivial-de-reyes-magos', 'Trivial de Reyes Magos']]) {
+  for (const [slug, title] of [['trivial-de-nochevieja', 'Trivial de Nochevieja'], ['trivial-de-reyes-magos', 'Trivial de Reyes Magos'], ['trivial-de-peliculas-de-navidad', 'Trivial de películas de Navidad'], ['trivial-de-navidad-en-el-mundo', 'Trivial de Navidad en el mundo']]) {
     const res = await fetch(`${base}/preguntas/${slug}`);
     assert.equal(res.status, 200);
     const html = await res.text();

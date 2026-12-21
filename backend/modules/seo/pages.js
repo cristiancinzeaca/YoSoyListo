@@ -213,6 +213,22 @@ const THEMES = {
     // La pregunta del roscón está repetida con otras palabras en general.json: se muestra solo una.
     filter: (q) => (q.tag === 'reyes' || /reyes magos|roscon|cabalgata/.test(norm(`${q.text} ${q.correct}`))) && q.text !== '¿Qué se esconde tradicionalmente dentro del roscón de Reyes?',
   },
+  'trivial-de-peliculas-de-navidad': {
+    name: 'Trivial de películas de Navidad',
+    title: 'Trivial de películas de Navidad con respuestas',
+    desc: 'Trivial de películas de Navidad con respuestas: Solo en casa, ¡Qué bello es vivir!, Elf, El Grinch, Love Actually, Klaus y clásicos españoles como Plácido.',
+    intro:
+      'Un trivial de películas de Navidad con respuestas para la sobremesa o para elegir qué ver esta noche: de «¡Qué bello es vivir!» y «Solo en casa» a «Elf», «Love Actually», «Klaus» y clásicos españoles como «Plácido» o «La gran familia». Hay preguntas fáciles para los peques y otras solo para cinéfilos. Cuando acabéis, echad una partida a nuestro [[trivial online gratis]] con preguntas de todas las categorías.',
+    filter: (q) => q.tag === 'cine-navidad',
+  },
+  'trivial-de-navidad-en-el-mundo': {
+    name: 'Trivial de Navidad en el mundo',
+    title: 'Trivial de Navidad en el mundo con respuestas',
+    desc: 'Trivial de Navidad en el mundo con respuestas: KFC en Japón, Krampus, Sinterklaas, la Wigilia polaca, las posadas mexicanas y dulces navideños de cada país.',
+    intro:
+      'Un trivial de Navidad en el mundo con respuestas para descubrir cómo se celebra fuera de España: el pollo frito de Japón, el Krampus de Austria, Sinterklaas en los Países Bajos, la Wigilia polaca, las posadas de México o la Navidad en la playa de Australia. Leed las preguntas en voz alta y a ver quién ha viajado más sin salir de casa. Y si queréis seguir, jugad a nuestro [[trivial online gratis]] contra otros jugadores.',
+    filter: (q) => q.tag === 'navidad-mundo',
+  },
   mitologia: {
     name: 'Mitología',
     title: 'Preguntas de mitología con respuestas',
