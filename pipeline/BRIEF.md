@@ -112,6 +112,10 @@ al día y 5 usuarios activos al día en la app.
 - Fin: 2027-01-07. Si no se cumple, Claude decide con la retención (segundos vistos, «se quedaron a ver») qué estilo queda.
 - Fuera de la prueba (arreglo, sin grupo de control): desde el 24-dic todos los clips de gameplay arrancan sin el
   fotograma en blanco.
+- Cambio del 21-dic por la tarde: Cristian confirmó que las miniaturas del perfil de TikTok salen blancas (TikTok usa
+  el primer fotograma como portada). Por eso desde el 24-dic también el estilo clásico arranca sin destello, con el
+  cartel de gancho en el primer fotograma. P2 compara entonces «cartel de gancho primero» (clásico, 18,6 s) con
+  «pregunta primero y clip corto» (directo); la portada blanca desaparece en los dos grupos.
 
 ### P3 · ¿El final «app de Android» trae usuarios a la app?
 

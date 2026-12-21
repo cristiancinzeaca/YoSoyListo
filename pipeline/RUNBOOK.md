@@ -41,6 +41,8 @@ Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BR
   primer fotograma. No hay destello, ni cartel de gancho, ni tramo de juego; la voz empieza por la pregunta y el clip acaba unos 4 s
   después de la respuesta (12–16 s en total). `batch.py` saca los tiempos de la duración real de la voz.
 - **Clásico** (sin el campo `estilo`): el de siempre, 18,6 s (cartel de gancho → pregunta → respuesta en el segundo 8 → juego → final).
+  Desde el 21-dic-2026 el cartel de gancho ya está en pantalla en el primer fotograma, sin destello blanco: TikTok usa el primer
+  fotograma como portada y con el destello todas las miniaturas del perfil salían blancas. No añadas `"flash"` a la entrada.
 1. Elige las preguntas (2, o 1 si el BRIEF pide gameplay a las 18:30) de `yosoylisto/backend/db/questions/*.json` (formato `[pregunta, correcta, [3 incorrectas], dificultad, null]`) que no estén en
    `clipsrepo/pipeline/used.json`, o escríbelas tú si en la base no hay buenas. Temas y estilo: los que diga el BRIEF. Por defecto, preguntas con trampa o respuesta sorprendente
    que entienda cualquier hispanohablante; después del 6-ene, sin temas de Navidad. Comprueba siempre que la respuesta es correcta (búscala si dudas).
@@ -59,8 +61,9 @@ Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BR
    clip: es la que va a `dur_s` en `clips.csv` (un clip directo no dura 18,6 s). Si en un clip directo sale «aviso: voz larga», acorta el
    texto y genera la voz otra vez, una sola vez; si sigue saliendo, deja el clip como está (no se rompe, solo queda más largo) y dilo en el
    mensaje final. Si sale «aviso: la voz no parece bien partida», genera la voz otra vez (una sola vez) con el `[long pause]` entre pregunta y respuesta.
-   Revisa los fotogramas (`fr_<id>/0000.jpg` es el primero): en un clip directo, el primero ya tiene que mostrar la pregunta entera y las
-   4 opciones, nunca una pantalla en blanco. En los dos estilos, mira además uno de la respuesta y uno de la tarjeta final.
+   Revisa los fotogramas (`fr_<id>/0000.jpg` es el primero, y es la portada del clip en TikTok): nunca puede ser una pantalla en blanco.
+   En un clip directo tiene que mostrar ya la pregunta entera y las 4 opciones; en uno clásico, el cartel de gancho con el logo.
+   En los dos estilos, mira además uno de la respuesta y uno de la tarjeta final.
 
 ## 2b. Final «app de Android» (solo cuando lo pida el BRIEF)
 Cristian aprobó el 19-dic-2026 un final alternativo que lleva a la app de Android en vez de a la web. Úsalo únicamente en los clips y
