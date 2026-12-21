@@ -14,7 +14,15 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
 2. **Pregunta corta** · acabar el clip de pregunta poco después de la respuesta (~13 s) en lugar de 10 s de promoción ·
    evidencia propia: duración media vista 3–9 s en YouTube; la respuesta sale en el segundo 8 de 18,6 · esfuerzo medio ·
    estado: `necesita herramienta`.
-3. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
+3. **La pregunta como título** · el título del clip es la propia pregunta, en concreto («¿CUÁNTOS OCÉANOS HAY?»), en
+   vez de un título genérico · evidencia (Metricool, 14–20 dic, leído el 21-dic-2026; una cuenta): en Preguntas Fáciles
+   por Tomi Munaretto (https://www.youtube.com/channel/UCA8iSctSdbN7KLxGWw347rg) los 7 vídeos cuyo título dice el tema
+   de la pregunta tienen mediana 11.262 vistas (27.785 · 27.231 · 16.368 · 11.262 · 10.185 · 8.310 · 5.713) frente a
+   3.318 de los 5 titulados «¿CUÁL es LA RESPUESTA?» / «¿CUÁL es EL RESULTADO?» (39.216 · 10.432 · 3.318 · 2.941 ·
+   2.227): 3,4 veces. Aviso: vistas acumuladas de vídeos de 1 a 7 días, y que la causa sea el título es inferencia ·
+   adaptación: probar en YouTube el título con la pregunta del clip; el título es texto público, así que la plantilla
+   nueva hay que enseñársela antes a Cristian · esfuerzo bajo · estado: `por verificar`.
+4. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
    «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
    mediana de 93,3 mil en sus 10 últimos vídeos; los de un solo tema, 12,8–28,8 mil
@@ -22,13 +30,23 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    pública de nuestro canal, 20-dic): los 6 Shorts antiguos de 3 preguntas («PREGUNTAS artísticas», «ERES ESPAÑOL?»,
    «PREGUNTAS TRAMPA» ×2, «TRUCO O TRATO», «SOLO EL 5% ACIERTA LAS 3») tienen 1,2 mil, 1,2 mil, 1,2 mil, 195, 49 y 340
    vistas (mediana 770) frente a 71 de mediana en las preguntas sueltas del 10–15 dic; son anteriores al 10-dic, así que
-   llevan más días acumulando. La página de Facebook publica esa misma serie 2 veces al día hasta el 5-ene ·
+   llevan más días acumulando. La página de Facebook publica esa misma serie 2 veces al día hasta el 5-ene.
+   Metricool, 14–20 dic (leído el 21-dic-2026): en PlayQuiz - Trivia «¿Cuánto sabes de CULTURA GENERAL? 50 preguntas mixtas» (17-dic) lleva 40.438 vistas y «100
+   PREGUNTAS de CULTURA GENERAL» (19-dic) 24.134 en 2 días, frente a una mediana de 13.342 en sus 7 vídeos de la semana
+   (https://www.youtube.com/watch?v=-yDMdj-Tiro); también vídeo largo · esfuerzo alto · estado: `por verificar`.
+5. **Pregunta sin respuesta correcta** («¿pensamos igual?», «¿y tú?») para que el público conteste en comentarios ·
+   evidencia (dos cuentas, 21-dic-2026): en PlayQuiz - Trivia «Di una CANCIÓN con la PALABRA... ¿Pensamos Igual?»
+   (16-dic) es su vídeo más visto de la semana, 44.753 vistas frente a mediana 13.342
+   (https://www.youtube.com/watch?v=wYOUNlI3we8, Metricool); en Quiz Curiosa (19,3 K suscriptores) «¿Cuántas horas de
+   sueño tienes?» (25-oct-2026) lleva 5,68 M y «¿Qué hora te duermes?» (23-nov) 1,61 M
+   (https://vidiq.com/youtube-stats/channel/@quizcuriosa/). Sin dato de si son Shorts · adaptación: un clip a la semana
+   con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
+   estado: `por verificar`.
+6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
    esfuerzo alto · estado: `por verificar`.
-4. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
-   esfuerzo alto · estado: `por verificar`.
-5. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
+7. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
    cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
-6. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
+8. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
    Cristian el 19-dic-2026) · evidencia: ninguna medida todavía; base de 0,4 usuarios activos al día en la app (13–19 dic) ·
    esfuerzo bajo (la herramienta ya lo hace) · estado: `en prueba` (P3 del BRIEF, 23-dic → 5-ene).
 

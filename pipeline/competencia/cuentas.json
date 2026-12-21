@@ -164,5 +164,14 @@
   "nota": "Juego de trivia español de Pandereta Estudio (web https://www.panderetaestudio.com, lanzado en 2013; dosier de DeVuego). Ni la ficha de App Store ni el dosier enlazan redes sociales: cuentas sin localizar el 20-dic-2026. La app sigue actualizándose (versión 8.2 en App Store).",
   "estado": "por verificar",
   "en_metricool": false
+ },
+ {
+  "nombre": "Quiz Curiosa",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCyfjg-0iYSkPAQvoEjqObJQ",
+  "tipo": "creador",
+  "nota": "Localizada el 21-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@quizcuriosa/, datos del 21-dic-2026): 19,3 K suscriptores, 135 vídeos, 12,2 M de vistas totales, media de 272.656 vistas diarias en 28 días, país Bolivia. Preguntas de identificarse, sin respuesta correcta («¿Cuántas horas de sueño tienes?», 25-oct-2026, 5,68 M). El id del canal sale del enlace de vidIQ; la página de YouTube no se ha abierto. Candidata a Metricool (quedan 2 huecos en YouTube).",
+  "estado": "por verificar",
+  "en_metricool": false
  }
 ]
