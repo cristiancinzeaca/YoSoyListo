@@ -7,5 +7,6 @@ fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,app_android,fb_segui
 2026-12-15,219,12,1415,1,0,1995,
 2026-12-16,219,12,389,0,0,1995,
 2026-12-17,219,12,3,2,1,1995,yt_vistas_dia leído el 20-dic (caída del canal)
-2026-12-18,219,12,,0,0,1995,"yt_vistas_dia sin dato el 20-dic (caída del canal desde el 17-dic, ver rendimiento/2026-12-20-aviso-youtube.md)"
-2026-12-19,219,12,,1,1,1995,yt_vistas_dia sin dato el 20-dic (caída del canal)
+2026-12-18,219,12,16,0,0,1995,"yt_vistas_dia leído el 21-dic (caída del canal desde el 17-dic, ver rendimiento/2026-12-20-aviso-youtube.md)"
+2026-12-19,219,12,,1,1,1995,yt_vistas_dia sin dato el 21-dic (caída del canal)
+2026-12-20,259,12,,0,0,1995,"+40 seguidores en TikTok en un día (clip de las campanadas del 19-dic: 1.279 vistas, 28 me gusta); yt_vistas_dia sin dato el 21-dic"

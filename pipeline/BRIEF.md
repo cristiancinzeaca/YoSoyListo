@@ -1,6 +1,6 @@
 # BRIEF para la fábrica
 
-Vigente desde: 2026-12-21 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
+Vigente desde: 2026-12-22 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
 BRIEF manda sobre el RUNBOOK en formatos, ganchos, temas y pruebas. No cambia la cadencia ni las plantillas de texto
 público: eso solo lo decide Cristian.
 
@@ -10,13 +10,14 @@ Alcance → seguidores → jugadores, mejor en la app de Android. Umbrales del p
 mediana por clip y 400 seguidores; YouTube 500 de mediana por Short y 60 suscriptores. Para el 31-ene-2027: 10 jugadores
 al día y 5 usuarios activos al día en la app.
 
-## Lo que dicen los datos (10–20 dic, leído el 20-dic a las 22:30; pocos clips: son indicios salvo donde se dice)
+## Lo que dicen los datos (11–21 dic, leído el 21-dic a las 22:30; pocos clips: son indicios salvo donde se dice)
 
-- **AVISO · caída de YouTube, sigue abierta (visto el 20-dic en Metricool y en la página pública del canal):** las
-  vistas diarias del canal pasaron de 1.199–2.204 (12–15 dic) a 389 el 16-dic y 3 el 17-dic; 18, 19 y 20-dic siguen sin
-  dato en Metricool. Los Shorts del 17 y el 18-dic tienen 1–6 vistas (Metricool, 20-dic por la noche); la última
-  excepción, 361, es del 16-dic a las 18:30. El 97 % de las vistas del canal venían del feed de Shorts. TikTok sigue
-  normal. Mientras dure, P1 solo se puede medir en TikTok. Detalle en `rendimiento/2026-12-20-aviso-youtube.md`.
+- **AVISO · caída de YouTube, sigue abierta (Metricool, 21-dic por la noche):** las vistas diarias del canal pasaron de
+  1.199–2.204 (12–15 dic) a 389 el 16-dic, 3 el 17-dic y 16 el 18-dic (media de los 7 días anteriores: 955); 19, 20 y
+  21-dic siguen sin dato en Metricool. Los Shorts del 17 y el 18-dic tienen 1–6 vistas; la última excepción, 361, es del
+  16-dic a las 18:30. Lectura de Studio de Claude del 21-dic por la tarde: 19-dic 22 · 5 · 6; 20-dic 6 y 1; 21-dic
+  0 · 0 · 0. TikTok sigue normal. Mientras dure, P1 solo se puede medir en TikTok. Detalle en
+  `rendimiento/2026-12-20-aviso-youtube.md`.
   **Lectura de YouTube Studio (Claude, 20-dic a las 21:35, ya como gestor del canal):** no es una sanción. No hay avisos
   ni restricciones en el canal ni en ningún vídeo (tampoco en el +18) y las funciones estándar están activas. Lo que
   pasa es que el feed de Shorts dejó de probar nuestros clips: los publicados desde el 17-dic no tienen ninguna vista
@@ -26,31 +27,37 @@ al día y 5 usuarios activos al día en la app.
   14:00 → 1.171 · 1.199 · 1.169 (12–14 dic) · 245 (15-dic) · 0 (16 y 17-dic). Inferencia: YouTube dejó de repartirnos
   por la respuesta del público, no por el clip +18. Lo que hay que subir es cuánta gente se queda en los 2 primeros
   segundos.
-- TikTok (27 clips, 10–19 dic): 2 pasaron de 9.000 vistas (cajas negras 20.504; Gagarin 9.184). El resto, 195–792.
-  Mediana: pregunta 524 (n=19), gameplay 660 (n=8). Sin diferencia entre formatos. Ningún clip nuevo se ha disparado
-  desde el 12-dic. Los clips del 20-dic aún no están en la analítica (llega con un día de retraso).
-- Indicio en TikTok, sin causa conocida: los clips del 17-dic por la tarde al 19-dic tienen 675–792 vistas (6 de 7; el
-  otro, 403, tenía un día al leerlo), frente a 195–247 en los 8 anteriores (15-dic → 17-dic a las 14:00). Sube igual en
-  pregunta y en gameplay. No cambia instrucciones.
+- **Novedad · seguidores de TikTok: 259 el 20-dic, +40 en un día** (llevaba en 219 desde el 13-dic). Coincide con el
+  clip de las campanadas de Nochevieja (19-dic 18:30), que pasó de 403 vistas con un día a 1.279 con dos y tiene 28 me
+  gusta; ningún otro clip desde el 13-dic pasa de 5. Que los seguidores vengan de ese clip es inferencia (Metricool no
+  dice de qué vídeo llega cada seguidor). Es un solo clip y no llega a atípico (haría falta 2.675): no cambia
+  instrucciones. Esos seguidores no se han convertido en partidas: 0 jugadores y 0 visitas desde TikTok el 20 y el 21-dic.
+- TikTok (29 clips, 11–20 dic): mediana pregunta 530 (n=20), gameplay 624 (n=9). Sin diferencia entre formatos. Aparte
+  de Gagarin (9.184, 12-dic), el más visto es el de las campanadas (1.279). Los clips del 21-dic aún no están en la
+  analítica (llega con un día de retraso).
+- Tramos en TikTok, sin causa conocida: 195–279 en los 8 clips del 15-dic al 17-dic a las 14:00; 685–792 en 7 de los 8
+  siguientes (17-dic 18:30 → 20-dic 10:00; el octavo es el de las campanadas, 1.279). Los del 20-dic a las 14:00 y a las
+  18:30 tienen 398 y 393 con un día, pero el de las campanadas tenía 403 con un día: todavía no se sabe si el tramo ha
+  terminado. Por eso las pruebas se leen a las dos noches.
 - YouTube Shorts antes de la caída (10–16 dic): gameplay 1.171 · 1.199 · 1.169 · 245 (n=4) frente a pregunta con mediana
   71 (n=13, máximo 777). Diferencia válida (4 por grupo y más del doble), pero ver arriba: 1.170–1.199 era el tamaño de
   la tanda de prueba.
-- Franja, solo preguntas: en TikTok, 10:00 → 491 y 18:30 → 354 (n=8 y n=8; no llega al doble). En YouTube antes de la
-  caída, 18:30 → 200 y 10:00 → 69 (n=5 y n=5). No cambia nada: la franja de las 18:30 es la de P1.
-- Tipo de pregunta: las de «dato sorprendente» (16–17 dic: 240, 236, 262 y 675 en TikTok) rindieron igual que las
-  clásicas. Las navideñas: 239, 740, 792, 745 y 403 (n=5), pero las cuatro últimas coinciden con la subida general del
-  17–19 dic (el gameplay también subió). No hay prueba de que el tema cambie el alcance.
+- Franja, solo preguntas: en TikTok (12–20 dic), 10:00 → 524 y 18:30 → 393 (n=9 y n=9; no llega al doble). En YouTube
+  antes de la caída, 18:30 → 200 y 10:00 → 69 (n=5 y n=5). No cambia nada: la franja de las 18:30 es la de P1.
+- Tipo de pregunta: las de «dato sorprendente» (16–17 dic: 240, 236, 262 y 685 en TikTok) rindieron igual que las
+  clásicas. Las navideñas: 239, 740, 792, 747, 1.279, 743 y 393 (n=7), pero casi todas caen en el tramo alto del
+  17–20 dic, en el que el gameplay también subió. No hay prueba de que el tema cambie el alcance.
 - Retención: en YouTube se ve el 12–36 % del clip (3–9 s). En el clip de pregunta la respuesta sale en el segundo 8 y
   después quedan 10 s de promoción: quien aguanta hasta la respuesta ve como mucho el 43 % del clip.
-- Comentarios: 1 en los 21 clips de TikTok del 13 al 19-dic, aunque todos piden «comenta tu respuesta».
-- Seguidores TikTok 219 (sin cambio desde el 13-dic); suscriptores YouTube 12 (sin cambio desde el 15-dic).
-- Jugadores: 0–2 al día desde el 15-dic (19-dic: 1; 20-dic: 0 hasta las 22:30). App de Android: 19-dic 1, 20-dic 0
-  (base 0,4 usuarios activos al día, 13–19 dic). Visitas a la web desde TikTok el 19 y el 20-dic: 0.
-- Facebook: 1.995 seguidores, sin cambio desde el 13-dic. Reels de la serie de 3 preguntas, 14–20 dic: mediana 164
-  vistas y 2 s vistos (n=13); base 6–20 dic: 201 vistas (48–274, n=29) y 2 s en reels de 24–26 s; 0 seguidores nuevos y
-  0 clics en el enlace (16–20 dic, Meta Business Suite). Con 2 s de media, casi todo el mundo se va en el arranque
-  (inferencia). Clip de la fábrica en la página: 1 hasta ahora (20-dic 18:58, San Ildefonso), 0 vistas a las 3,5 h:
-  todavía no dice nada. Desde el 21-dic va uno al día a las 14:00.
+- Comentarios: 1 en los 24 clips de TikTok del 13 al 20-dic, aunque todos piden «comenta tu respuesta».
+- Suscriptores YouTube 12 (sin cambio desde el 15-dic).
+- Jugadores: 20-dic 0; 21-dic 0 hasta las 22:25 (0–2 al día desde el 15-dic). App de Android: 20 y 21-dic 0 (base 0,4
+  usuarios activos al día, 13–19 dic). Visitas a la web desde TikTok el 20 y el 21-dic: 0.
+- Facebook: 1.995 seguidores, sin cambio desde el 13-dic. Reels de la serie de 3 preguntas, 15–20 dic: mediana 175
+  vistas y 2 s vistos (n=12); base 6–20 dic: 201 vistas (48–274, n=29) y 2 s en reels de 24–26 s. Clip de la fábrica en
+  la página: 8 vistas y 7 s vistos (n=1, San Ildefonso, 20-dic 18:58); el del 21-dic a las 14:00 (Blitz) salió
+  publicado y aún no tiene dato. Con un solo clip no se compara todavía.
+- Publicaciones del 20 y el 21-dic: las 8 salieron (6 en TikTok, 5 en YouTube, 2 reels de la fábrica en Facebook).
 
 ## Instrucciones para los próximos clips
 
