@@ -228,3 +228,9 @@ al día y 5 usuarios activos al día en la app.
   Cristian y pendientes de su sí.
   (9) La portada no se puede arreglar por la API: `videoCoverMilliseconds` de Metricool solo vale en cuentas de TikTok
   Business y la nuestra no devuelve ni retención (`TKPO13`, `TKPO15`, `TKPO16` vacíos). Se arregla con el primer fotograma.
+  (10) A las 20:09 Cristian dijo sí a las dos cosas. Lanzada a mano la tarea de los grupos de Facebook (20:11), con
+  copias `-v2` de los 3 clips de hoy en `fb/`, sin el fotograma en blanco. Textos nuevos puestos: biografía de la
+  página de Facebook, «🧠 El trivial online gratis en español. Juega en yosoylisto.es o en la app de Android 📲»; y
+  descripción del canal de YouTube, «🧠 ¿Eres tan listo como crees? Preguntas con trampa y los fallos más absurdos del
+  trivial, cada día 🇪🇸 / 🎮 Juega gratis, sin registro 👉 https://www.yosoylisto.es / 📲 App gratis para Android 👉
+  enlace de Google Play». Visto de paso en Studio: el canal no tiene imagen de banner; queda por proponer una.
