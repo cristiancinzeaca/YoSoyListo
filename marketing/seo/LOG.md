@@ -30,3 +30,9 @@
   Páginas: ningún cambio de título, descripción ni intro, por no tener consultas recientes en las que basarlo.
   Pendiente: inspeccionar y, si hace falta, solicitar indexación de la portada, /preguntas/trivial-de-nochevieja y
   /preguntas/trivial-de-reyes-magos (urgen por fecha), y repetir la lectura de consultas y páginas.
+
+- 2026-12-21 (tarea semanal, racimo «trivial», prioridad Navidad): 2 páginas nuevas con título «Trivial de…», intro que enlaza
+  a la portada con el ancla «trivial online gratis», en el sitemap y en los enlaces de /preguntas:
+  https://www.yosoylisto.es/preguntas/trivial-de-peliculas-de-navidad (25 preguntas nuevas, etiqueta «cine-navidad», en arte.json) y
+  https://www.yosoylisto.es/preguntas/trivial-de-navidad-en-el-mundo (23 preguntas nuevas, etiqueta «navidad-mundo», en general.json).
+  seed.sql regenerado. Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).
