@@ -187,7 +187,10 @@ al día y 5 usuarios activos al día en la app.
   la pregunta hasta el segundo 1,4–1,8. Es lo primero que ve quien va deslizando.
   (2) Herramienta nueva, ya en `pipeline.tgz`: estilo `directo` para el clip de pregunta (pregunta y opciones desde el
   primer fotograma, sin tramo de juego, 12–16 s) y arranque sin destello en el gameplay. El estilo clásico no cambia:
-  mismo resultado fotograma a fotograma (558 de 558, comprobado en dos clips).
+  mismo resultado fotograma a fotograma (558 de 558, comprobado en dos clips). De paso, arreglado el título de dos
+  líneas del gameplay: si la primera línea llevaba una mayúscula con tilde y la segunda no, la segunda le pisaba la
+  parte de abajo (pasó en «¿EL SEMÁFORO EN / VERDE ES PARA PARAR?», 19-dic, y en «¿INSTINTO BÁSICO / EN EL 2065?»,
+  20-dic); los títulos sin ese caso salen igual que antes (comprobado en dos clips, todos los fotogramas idénticos).
   (3) El arranque nuevo se prueba con grupo de control (P2) en vez de cambiarlo todo de golpe, porque en TikTok las
   vistas se mueven por tramos de varios días y un antes/después no se podría leer: días impares directo, días pares
   clásico, del 24-dic al 5-ene. El primer clip directo es el del 25-dic a las 10:00; Claude lo revisa en la ronda del
