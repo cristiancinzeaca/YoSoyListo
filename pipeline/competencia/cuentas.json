@@ -170,8 +170,9 @@
   "plataforma": "youtube",
   "url": "https://www.youtube.com/channel/UCyfjg-0iYSkPAQvoEjqObJQ",
   "tipo": "creador",
-  "nota": "Localizada el 21-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@quizcuriosa/, datos del 21-dic-2026): 19,3 K suscriptores, 135 vídeos, 12,2 M de vistas totales, media de 272.656 vistas diarias en 28 días, país Bolivia. Preguntas de identificarse, sin respuesta correcta («¿Cuántas horas de sueño tienes?», 25-oct-2026, 5,68 M). El id del canal sale del enlace de vidIQ; la página de YouTube no se ha abierto. Candidata a Metricool (quedan 2 huecos en YouTube).",
-  "estado": "por verificar",
-  "en_metricool": false
+  "nota": "Localizada el 21-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@quizcuriosa/, datos del 21-dic-2026): 19,3 K suscriptores, 135 vídeos, 12,2 M de vistas totales, media de 272.656 vistas diarias en 28 días, país Bolivia. Preguntas de identificarse, sin respuesta correcta («¿Cuántas horas de sueño tienes?», 25-oct-2026, 5,68 M). Comprobado en YouTube el 21-dic-2026 (Claude): @quizcuriosa, 19,4 K suscriptores, 135 vídeos; se describe como «Trivia, quizzes y cultura general», pero sus Shorts recientes son de signos del zodiaco (10 K, 28 K, 42 K y 170 K vistas). Añadida a Metricool el 21-dic-2026 (9 de 10 canales).",
+  "estado": "activa",
+  "en_metricool": true,
+  "id": "UCyfjg-0iYSkPAQvoEjqObJQ"
  }
 ]

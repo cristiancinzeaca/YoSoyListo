@@ -207,3 +207,24 @@ al día y 5 usuarios activos al día en la app.
   (6) Sin hacer hoy, porque el Chrome de Cristian no respondía a las 13:50 ni a las 14:05: comprobar que Facebook en
   Chrome sigue en la página, leer YouTube Studio y Play Console, y añadir Quiz Curiosa a Metricool. Queda para la
   siguiente ronda. Tampoco se pudo ver qué portada pone TikTok a los clips (si coge el primer fotograma, sería blanca).
+- 2026-12-21, tarde (decisiones de Claude, con el Chrome de Cristian ya disponible):
+  (1) Cristian confirmó que las miniaturas del perfil de TikTok salen blancas: TikTok usa el primer fotograma como
+  portada. Afecta a los 22 clips publicados con destello (gameplay desde el 12-dic, pregunta desde el 16-dic).
+  (2) Los 6 clips ya programados para el 22 y el 23-dic se han recodificado sin el destello (archivos `-v2`: mismo
+  audio, mismo número de fotogramas, los 6 primeros sustituidos por el séptimo) y se han cambiado en Metricool sus 8
+  publicaciones (6 de TikTok + YouTube y los 2 reels de Facebook) y los manifiestos de los grupos. Comprobado en
+  Metricool: el vídeo guardado del 22-dic a las 10:00 empieza con el cartel de gancho.
+  (3) El estilo clásico también arranca sin destello desde el 24-dic (ver P2 y RUNBOOK, sección 2).
+  (4) Facebook en Chrome está en la página Yo Soy Listo (comprobado hacia las 18:50). La tarea de los grupos se disparó
+  hoy a las 17:48, sin Chrome, y no publicó nada (comprobado en el primer grupo del día). Se ha preguntado a Cristian
+  si se lanza ahora; Claude no la lanza por su cuenta.
+  (5) YouTube Studio: todos los Shorts públicos y sin restricciones. Vistas: 21-dic 0 · 0 · 0; 20-dic 6 y 1; 19-dic
+  22 · 5 · 6; 18-dic 2 · 9 · 3. El canal sigue sin reparto en el feed.
+  (6) Play Console, últimos 28 días (leído el 21-dic): 8 adquisiciones de dispositivos, 9 primeras aperturas y 7
+  dispositivos activos al mes. Punto de partida para P3.
+  (7) Quiz Curiosa comprobada en YouTube y añadida a Metricool (9 de 10 canales).
+  (8) Descripción actual del canal de YouTube: «🧠 ¿Eres tan listo como crees? Trivia cada día 🇪🇸 / 🎮 Juega gratis 👉
+  yosoylisto.es». Los textos nuevos para el canal y para la página de Facebook («Be loco») están propuestos a
+  Cristian y pendientes de su sí.
+  (9) La portada no se puede arreglar por la API: `videoCoverMilliseconds` de Metricool solo vale en cuentas de TikTok
+  Business y la nuestra no devuelve ni retención (`TKPO13`, `TKPO15`, `TKPO16` vacíos). Se arregla con el primer fotograma.

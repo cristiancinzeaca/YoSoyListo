@@ -11,7 +11,7 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
 
 1. **Metricool, competidores** (blogId `8748803`, zona `Europe/Madrid`), con `getAnalyticsDataByMetrics` de los últimos
    7 días: canales `YTCO03, YTCO04, YTCO05, YTCO06, YTCO11` y sus vídeos `YTCV01, YTCV03, YTCV04, YTCV06, YTCV07,
-   YTCV08, YTCV09`. Desde el 20-dic-2026 hay 8 canales añadidos (los de `cuentas.json` con
+   YTCV08, YTCV09`. Desde el 21-dic-2026 hay 9 canales añadidos (los de `cuentas.json` con
    `en_metricool: true`). Un canal recién añadido puede salir unos días con 0 vídeos: dilo y no lo metas en las medianas.
    Facebook: páginas `FBCO13, FBCO06, FBCO07, FBCO08, FBCO09, FBCO10` y sus publicaciones `FBCP01, FBCP04, FBCP06, FBCP07,
    FBCP08, FBCP09, FBCP11`. La página de Yo Soy Listo está conectada desde el 20-dic-2026 y hay 3 páginas añadidas
