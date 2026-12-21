@@ -1,0 +1,34 @@
+{
+  "slug": "solsticio-de-invierno-2026-dia-mas-corto",
+  "date": "2026-12-21",
+  "category": "ciencia",
+  "title": "Solsticio de invierno 2026: test sobre el día más corto del año",
+  "h1": "Solsticio de invierno 2026: el invierno empieza el 21 de diciembre a las 21:50. ¿Cuánto sabes del día más corto?",
+  "description": "El invierno empieza el 21 de diciembre de 2026 a las 21:50. Pon a prueba lo que sabes del solsticio, las estaciones, Newgrange y las Saturnales en 15 preguntas.",
+  "news": "El invierno astronómico de 2026 comienza el lunes 21 de diciembre a las 21:50, hora peninsular (20:50 en Canarias), según el Observatorio Astronómico Nacional. Durará unos 88 días y 23 horas, hasta el equinoccio del 20 de marzo de 2027. En Madrid, el día del solsticio tiene apenas 9 horas y 17 minutos de sol, casi seis horas menos que en el solsticio de verano.",
+  "intro": [
+    "Esta noche el Sol alcanza su punto más bajo en el cielo del hemisferio norte y, con él, arranca oficialmente el invierno. Desde mañana los días irán ganando unos pocos segundos de luz, primero de forma casi imperceptible y luego cada vez más rápido, hasta la primavera. Curiosamente, la Tierra está ahora más cerca del Sol que en verano: lo que manda en las estaciones no es la distancia, sino la inclinación del eje del planeta.",
+    "El solsticio de diciembre lleva miles de años marcando calendarios, monumentos y fiestas, desde las tumbas neolíticas de Irlanda hasta las celebraciones de la antigua Roma. Te proponemos un repaso de astronomía, geografía e historia alrededor del día más corto del año. Responde y despliega cada solución para comprobar si aciertas."
+  ],
+  "sources": [
+    { "title": "Instituto Geográfico Nacional (Observatorio Astronómico): el invierno", "url": "https://astronomia.ign.es/es/inicio-estaciones/invierno" },
+    { "title": "Artículo 14: solsticio de invierno 2026, hora exacta y qué significa", "url": "https://www.articulo14.es/sociedad/solsticio-de-invierno-2026-hora-exacta-y-que-significa-20261214.html" }
+  ],
+  "questions": [
+    ["¿A qué hora peninsular empieza el invierno astronómico de 2026, el 21 de diciembre?", "21:50", ["10:50", "05:03", "17:21"], 2, "En Canarias, una hora menos: a las 20:50."],
+    ["¿Qué significa la palabra «solsticio» por su origen latino?", "Sol quieto", ["Sol nuevo", "Sol frío", "Sol escondido"], 2, "Viene de sol y sistere (detenerse): el Sol parece frenar su avance hacia el sur antes de dar la vuelta."],
+    ["¿Qué es lo que causa las estaciones del año en la Tierra?", "La inclinación del eje terrestre", ["La distancia entre la Tierra y el Sol", "Las fases de la Luna", "La actividad de las manchas solares"], 1, "Por eso, cuando es invierno en el hemisferio norte, es verano en el sur."],
+    ["¿Cuántos grados, aproximadamente, está inclinado el eje de la Tierra?", "23,4 grados", ["10,5 grados", "45 grados", "33,3 grados"], 2, null],
+    ["¿Sobre qué paralelo se encuentra el Sol en el cenit a mediodía en el solsticio de diciembre?", "El trópico de Capricornio", ["El trópico de Cáncer", "El ecuador", "El círculo polar antártico"], 2, "En el solsticio de junio ocurre lo mismo sobre el trópico de Cáncer."],
+    ["¿Qué estación empieza en el hemisferio sur con el solsticio de diciembre?", "El verano", ["El invierno", "La primavera", "El otoño"], 1, null],
+    ["¿Cuántas horas de sol tiene Madrid el día del solsticio de invierno?", "Unas 9 horas y 17 minutos", ["Unas 7 horas y 30 minutos", "Unas 11 horas", "Unas 12 horas exactas"], 2, "En el solsticio de verano son unas 15 horas y 3 minutos."],
+    ["¿Cómo se llama el punto de la órbita en el que la Tierra está más cerca del Sol?", "Perihelio", ["Afelio", "Perigeo", "Cenit"], 1, "El más lejano es el afelio; perigeo y apogeo se usan para la Luna."],
+    ["¿En qué mes pasa la Tierra por el perihelio, su punto más cercano al Sol?", "Enero", ["Julio", "Marzo", "Septiembre"], 2, "En 2027 será el 3 de enero, a poco más de 147 millones de kilómetros."],
+    ["¿Cómo se llama el periodo en que el Sol no llega a salir durante 24 horas o más en las regiones polares?", "Noche polar", ["Sol de medianoche", "Aurora boreal", "Ocaso austral"], 1, "Al norte del círculo polar ártico ocurre en torno al solsticio de diciembre."],
+    ["¿Cuál es la estación astronómica más corta en el hemisferio norte?", "El invierno", ["La primavera", "El verano", "El otoño"], 3, "Dura menos de 89 días porque la Tierra se mueve más rápido cerca del perihelio."],
+    ["¿Qué monumento neolítico de Irlanda ilumina su cámara interior con el amanecer del solsticio de invierno?", "Newgrange", ["Stonehenge", "Carnac", "Skara Brae"], 2, "La luz entra por una abertura sobre la puerta, llamada roof-box."],
+    ["¿Qué fiestas romanas dedicadas a Saturno se celebraban a partir del 17 de diciembre?", "Las Saturnales", ["Las Lupercales", "Las Florales", "Las Vestales"], 2, "Eran días de banquetes, regalos e inversión de papeles entre amos y esclavos."],
+    ["¿Qué lluvia de meteoros alcanza su máximo hacia el 22 de diciembre?", "Las úrsidas", ["Las perseidas", "Las leónidas", "Las líridas"], 3, "Su nombre viene de la Osa Menor, la constelación de la que parecen salir."],
+    ["¿Con qué fenómeno astronómico terminará el invierno, el 20 de marzo de 2027?", "El equinoccio de primavera", ["El solsticio de verano", "Un eclipse total de Sol", "El afelio"], 1, "En los equinoccios el día y la noche duran casi lo mismo en todo el planeta."]
+  ]
+}
