@@ -47,8 +47,9 @@ pantalla con las mismas cifras de siempre y decide; sus decisiones se apuntan en
   grupos y del enlace bajo los reels no publican nada: es su salvaguarda y no hay que quitarla. Claude lo comprueba en
   su ronda diaria y lo devuelve a la página. Los reels que salen por Metricool no dependen de eso.
 - Las ideas de la competencia se adaptan, nunca se copian: nada de reutilizar sus vídeos, voces, música o textos literales.
-- Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana. Máximo 2 pruebas
-  a la vez, cada una con fecha fin y umbral.
+- Sin datos no se concluye: una diferencia cuenta con al menos 4 clips por grupo y el doble de mediana (o el umbral
+  propio que fije una prueba). Máximo 3 pruebas a la vez (eran 2 hasta el 21-dic-2026), cada una con fecha fin y
+  umbral, y solo si cada una se lee con una medida o en una franja distinta.
 - Antes de hacer push: `git pull --rebase origin social-clips`. Autor de los commits: `Cristian`
   `<cristiancinzeaca@users.noreply.github.com>`, con la línea de atribución `Co-Authored-By` que indique tu entorno.
 - Si falta un dato, se escribe «sin dato». Nunca se estima ni se inventa.

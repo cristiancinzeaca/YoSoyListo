@@ -1,6 +1,6 @@
 # BRIEF para la fábrica
 
-Vigente desde: 2026-12-20 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
+Vigente desde: 2026-12-21 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
 BRIEF manda sobre el RUNBOOK en formatos, ganchos, temas y pruebas. No cambia la cadencia ni las plantillas de texto
 público: eso solo lo decide Cristian.
 
@@ -65,8 +65,13 @@ al día y 5 usuarios activos al día en la app.
    clips de esos días menos el gameplay +18. Los clips del 22-dic y anteriores llevan el final de siempre.
 6. En `clips.csv`, rellena siempre la columna `gancho` (en los clips de pregunta del 21-dic está vacía): sin ella no se
    puede comparar por gancho.
+7. Prueba P2 activa para los días 24-dic-2026 a 5-ene-2027: en los días IMPARES del mes, todos los clips de pregunta del
+   día van en estilo `directo`; en los días PARES, el clip de pregunta va en estilo clásico (RUNBOOK, sección 2; las
+   etiquetas de `clips.csv`, abajo en P2).
+8. Gameplay: desde el clip del 24-dic arranca sin el destello blanco (la herramienta lo hace sola). Comprueba que el
+   primer fotograma es el fallo con su título.
 
-## Pruebas en curso (máximo 2)
+## Pruebas en curso (máximo 3: cada una se lee con una medida o en una franja distinta)
 
 ### P1 · ¿Un segundo gameplay rinde más que una pregunta?
 
@@ -79,6 +84,34 @@ al día y 5 usuarios activos al día en la app.
 - Medida: mediana de vistas del clip de las 18:30 leídas dos noches después de publicarse, por grupo, en YouTube y TikTok.
 - Umbral: gameplay ≥ 2× la mediana de pregunta en alguna de las dos plataformas, con al menos 5 clips por grupo.
 - Fin: 2027-01-06. Si se cumple, se propone a Cristian pasar a 2 gameplay + 1 pregunta al día. Si no, se queda como está.
+- Nota de Claude (21-dic, antes de que empiece la prueba): desde el 25-dic el clip de pregunta de las 18:30 va en estilo
+  directo (P2). El grupo «pregunta» de P1 se lee con los clips del 25-dic en adelante (25, 27, 29 y 31-dic, 1 y 3-ene);
+  el del 23-dic, que es clásico, se apunta aparte.
+
+### P2 · ¿Arrancar con la pregunta ya en pantalla da más alcance?
+
+- Por qué (Claude, 21-dic): todos los clips de pregunta desde el 16-dic empiezan con un fotograma en blanco (el destello)
+  y un cartel de gancho; la pregunta no se lee hasta el segundo 1,4–1,8 y las opciones hasta el 2,0–2,9. En YouTube,
+  mientras el feed nos probó, el 62,7 % deslizó sin quedarse; en Facebook la serie se ve 2 s de media.
+- Hipótesis: si la pregunta, las opciones y el contador están en pantalla desde el primer fotograma y el clip acaba poco
+  después de la respuesta (12–16 s en vez de 18,6 s), el clip de pregunta recibe más vistas.
+- Cómo: clips de los días 24-dic-2026 a 5-ene-2027. Días IMPARES del mes: todos los clips de pregunta del día (10:00 y
+  18:30) en estilo `directo` (RUNBOOK, sección 2). Días PARES: el clip de pregunta (10:00) en estilo clásico, que hace de
+  control. En `clips.csv`, columna `prueba`: `P2-directo` o `P2-clasico` en cada clip de pregunta, unida con `+` a las
+  demás (p. ej. `P2-clasico+P3-android`, `P1-pregunta+P2-directo+P3-android`); columna `dur_s`: la duración real.
+- Medida: vistas en TikTok del clip de las 10:00, leídas dos noches después de publicarse: días impares (directo) frente
+  a días pares (clásico), por mediana y además cada clip directo frente a los clásicos más cercanos (el anterior y el
+  siguiente). Motivo: en esa franja las vistas van por tramos de varios días (12–14 dic ≈ 500; 15–17 dic ≈ 230;
+  18–20 dic ≈ 745) y dentro de un tramo casi no varían (740 · 747 · 743). Secundarias: vistas en YouTube; en Facebook,
+  vistas y segundos vistos los días en que la pregunta de las 10:00 va a la página (24-dic clásico, 29-dic directo,
+  4-ene clásico); y en YouTube Studio el dato «se quedaron a ver» de cada Short, que lee Claude en su ronda. Metricool
+  no da la retención de TikTok (`TKPO13`, `TKPO15` y `TKPO16` llegan vacíos; comprobado el 21-dic).
+- Umbral: con al menos 4 clips por grupo, mediana del directo ≥ 1,5× la del clásico, o directo por encima de sus
+  clásicos más cercanos en al menos 5 de los 7 días. Si se cumple antes del fin, Claude pasa todos los clips de pregunta
+  a directo en su ronda diaria.
+- Fin: 2027-01-07. Si no se cumple, Claude decide con la retención (segundos vistos, «se quedaron a ver») qué estilo queda.
+- Fuera de la prueba (arreglo, sin grupo de control): desde el 24-dic todos los clips de gameplay arrancan sin el
+  fotograma en blanco.
 
 ### P3 · ¿El final «app de Android» trae usuarios a la app?
 
@@ -103,9 +136,8 @@ al día y 5 usuarios activos al día en la app.
 
 ## Próximas pruebas (cuando acabe una)
 
-- P2 · Pregunta corta: quitar la promoción del juego tras la respuesta y acabar con una tarjeta final de 3 s (clip de
-  ~13 s en vez de 18,6 s) para subir el porcentaje visto. Estado: [necesita herramienta] (la variante `corta` de
-  `clipfab` no existe todavía; la implementa Claude en el chat con Cristian).
+- Ninguna en cola. La siguiente sale de `IDEAS.md` (ideas con estado `lista`). La «pregunta corta» ya está en curso:
+  es parte de P2.
 
 ## Propuestas para Cristian
 
@@ -149,3 +181,22 @@ al día y 5 usuarios activos al día en la app.
   TikTok, ya no por sospecha de sanción sino porque en YouTube no aportan nada; (2) lo siguiente que cambia en los
   clips es el arranque, los 2 primeros segundos, y Claude lo mide en Studio con el dato «se quedaron a ver» de cada
   Short nuevo (el Analista no puede: no está en Metricool); (3) la cadencia no cambia.
+- 2026-12-21 (decisiones de Claude, ronda de las 13:30):
+  (1) Hallazgo al mirar nuestros clips fotograma a fotograma: todos los de gameplay desde el 12-dic y todos los de
+  pregunta desde el 16-dic empiezan con un fotograma en blanco (el destello del gancho), y en los de pregunta no se lee
+  la pregunta hasta el segundo 1,4–1,8. Es lo primero que ve quien va deslizando.
+  (2) Herramienta nueva, ya en `pipeline.tgz`: estilo `directo` para el clip de pregunta (pregunta y opciones desde el
+  primer fotograma, sin tramo de juego, 12–16 s) y arranque sin destello en el gameplay. El estilo clásico no cambia:
+  mismo resultado fotograma a fotograma (558 de 558, comprobado en dos clips).
+  (3) El arranque nuevo se prueba con grupo de control (P2) en vez de cambiarlo todo de golpe, porque en TikTok las
+  vistas se mueven por tramos de varios días y un antes/después no se podría leer: días impares directo, días pares
+  clásico, del 24-dic al 5-ene. El primer clip directo es el del 25-dic a las 10:00; Claude lo revisa en la ronda del
+  24-dic, antes de que salga. El arreglo del gameplay va en todos los clips desde el 24-dic.
+  (4) Pasan a ser 3 pruebas a la vez en lugar de 2: P1 se lee en la franja de las 18:30, P2 en la de las 10:00 y P3 con
+  los usuarios de la app. Cambiado en `SISTEMA.md` y en `ANALISTA.md`.
+  (5) Facebook: el primer clip de la fábrica en la página (20-dic, 18:58) lleva 8 vistas y 7 s vistos de media, frente
+  a 195–199 vistas y 2–3 s de los reels de la serie de esos días. Es un solo dato: no cambia nada todavía. El reel del
+  21-dic (14:00, gameplay Blitz) salió publicado y la fábrica programó sola el del 23-dic.
+  (6) Sin hacer hoy, porque el Chrome de Cristian no respondía a las 13:50 ni a las 14:05: comprobar que Facebook en
+  Chrome sigue en la página, leer YouTube Studio y Play Console, y añadir Quiz Curiosa a Metricool. Queda para la
+  siguiente ronda. Tampoco se pudo ver qué portada pone TikTok a los clips (si coge el primer fotograma, sería blanca).

@@ -51,6 +51,8 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    - Un clip que se dispara (5 veces la mediana de los últimos 14 días) se apunta como atípico: describe qué tenía
      distinto, sin sacar reglas de un solo caso.
    - Pruebas del BRIEF: ¿hay datos suficientes?, ¿ha llegado la fecha fin? Si una ha terminado, escribe el resultado.
+     En la tabla de clips añade la etiqueta de `prueba` y la duración (`dur_s`) de cada clip: desde el 24-dic hay clips
+     de pregunta de dos estilos (`P2-directo`, de 12–16 s, y `P2-clasico`, de 18,6 s) y se leen por separado.
    - Caída de canal: si las vistas del día de YouTube (`YTEV02`, mira el último día que tenga dato: tarda 2–3 días) o las
      vistas de los clips de TikTok de los 2 últimos días caen más de un 90 % frente a la media de los 7 días anteriores,
      es un aviso: va arriba del todo de la nota y del BRIEF, con las fechas y lo último que se publicó antes de la caída.
@@ -59,7 +61,9 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    app), la tabla, qué funciona, qué no, qué no se sabe todavía y el estado de las pruebas.
 6. Reescribe `BRIEF.md` con la misma estructura (Objetivo · Lo que dicen los datos · Instrucciones para los próximos
    clips · Pruebas en curso · Próximas pruebas · Propuestas para Cristian · Decisiones de Cristian):
-   - Máximo 2 pruebas a la vez, cada una con hipótesis, cómo, medida, umbral y fecha fin. No cambies una prueba a mitad.
+   - Máximo 3 pruebas a la vez (decisión de Claude del 21-dic-2026; antes eran 2), cada una con hipótesis, cómo, medida,
+     umbral y fecha fin, y leída con una medida o en una franja distinta. No cambies una prueba a mitad, ni quites una
+     que haya puesto Claude: cada prueba se lee con su propio umbral, el que diga el BRIEF.
    - Cuando termine una, elige la siguiente entre «Próximas pruebas» y las ideas de `IDEAS.md` con estado `lista`, y
      actualiza el estado de esa idea (`en prueba`, luego `probada: resultado`). No actives ideas `necesita herramienta`.
    - No toques cadencia, plataformas ni plantillas de texto público: si crees que hay que cambiarlas, escríbelo en

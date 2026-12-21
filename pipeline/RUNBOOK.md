@@ -32,16 +32,35 @@ Modo según el día del mes de D: `día % 5` → 0 Conquista (`/conquista`), 1 B
    (mismo texto que la locución, números en cifras), `hook` (fotograma del fallo, zoom, título corto en mayúsculas con «¿…?», `stamp`), `bloopers`
    (`q`, `ans`, `next`, `punch` = fracción de la frase donde se dice la respuesta, `label`, `z`). `python3 build.py gD.json` → `out/ysl-gameplay-<id>.mp4`.
 7. Revisa 6 fotogramas (`fr_<id>/…`): la etiqueta y la solución deben aparecer cuando la voz dice la respuesta y no pisar la pregunta siguiente.
+   Mira también el primero de todos: tiene que ser ya el fallo con el título del gancho, nunca una pantalla en blanco. Desde el 21-dic-2026
+   el clip arranca sin el destello blanco (lo hace `compose.py` solo); no añadas `"flash"` al `hook` del guion.
 
-## 2. Dos clips de pregunta (10:00 y 18:30)
+## 2. Clips de pregunta (10:00 y, cuando toque, 18:30)
+Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BRIEF no dice nada, estilo clásico.
+- **Directo** (`"estilo":"directo"`, existe desde el 21-dic-2026): la pregunta, las 4 opciones y el contador están en pantalla desde el
+  primer fotograma. No hay destello, ni cartel de gancho, ni tramo de juego; la voz empieza por la pregunta y el clip acaba unos 4 s
+  después de la respuesta (12–16 s en total). `batch.py` saca los tiempos de la duración real de la voz.
+- **Clásico** (sin el campo `estilo`): el de siempre, 18,6 s (cartel de gancho → pregunta → respuesta en el segundo 8 → juego → final).
 1. Elige las preguntas (2, o 1 si el BRIEF pide gameplay a las 18:30) de `yosoylisto/backend/db/questions/*.json` (formato `[pregunta, correcta, [3 incorrectas], dificultad, null]`) que no estén en
    `clipsrepo/pipeline/used.json`, o escríbelas tú si en la base no hay buenas. Temas y estilo: los que diga el BRIEF. Por defecto, preguntas con trampa o respuesta sorprendente
    que entienda cualquier hispanohablante; después del 6-ene, sin temas de Navidad. Comprueba siempre que la respuesta es correcta (búscala si dudas).
-2. Añade a `clipfab/clips.json` una entrada por clip (copia el formato de las existentes): `id` (p. ej. `20261221a`), `hook` (2 líneas con `<br>` y emoji),
-   `q`, `opts` (correcta en posición variada), `good`, `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `dir` (`game_a`…`game_d`), `tags`, `gameTitle`
-   (y `"cta":"android"` solo si toca el final «app de Android»: sección 2b).
-3. Voz (mismos ajustes): `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>` → `clipfab/voz/q<id>.mp3`.
-4. `cd /home/claude/clipfab && python3 batch.py <id1> <id2>` → `out/ysl-trivia-<id>.mp4`. Revisa un fotograma de la pregunta y uno de la respuesta.
+   Para el estilo directo, además: pregunta de 90 caracteres como mucho (tiene que decirse en 4,5 s) y opciones de 24 caracteres como mucho.
+2. Añade a `clipfab/clips.json` una entrada por clip: `id` (p. ej. `20261221a`), `hook`, `q`, `opts` (correcta en posición variada), `good`,
+   `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `tags` (y `"cta":"android"` solo si toca el final «app de Android»: sección 2b).
+   - Clásico: `hook` de 2 líneas con `<br>` y emoji, y además `dir` (`game_a`…`game_d`) y `gameTitle`. Copia el formato de las entradas existentes.
+   - Directo: añade `"estilo":"directo"`. Aquí `hook` es una pegatina de UNA línea (sin `<br>`), de 22 caracteres como mucho más un emoji, que
+     dice el tema o lanza un reto: «¡PREGUNTA TRAMPA! 🦈», «GEOGRAFÍA 🌍», «¿LO SABÍAS? 🤔». Nunca una cifra ni una estadística inventada
+     («el 95 % falla», «casi nadie lo acierta»). `dir` y `gameTitle` no hacen falta.
+3. Voz (mismos ajustes que en la sección 1, paso 5) → `clipfab/voz/q<id>.mp3`:
+   - Clásico: `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>`.
+   - Directo: `[excited] <pregunta> [long pause] [excited] <respuesta corta + dato>`. Sin gancho hablado: lo primero que se oye es la
+     pregunta. La pregunta debe durar 4,5 s como mucho y la respuesta 3,5 s como mucho (una frase de unas 10 palabras).
+4. `cd /home/claude/clipfab && python3 batch.py <id1> <id2>` → `out/ysl-trivia-<id>.mp4`. La línea `ok <id> <segundos> …` da la duración real del
+   clip: es la que va a `dur_s` en `clips.csv` (un clip directo no dura 18,6 s). Si en un clip directo sale «aviso: voz larga», acorta el
+   texto y genera la voz otra vez, una sola vez; si sigue saliendo, deja el clip como está (no se rompe, solo queda más largo) y dilo en el
+   mensaje final. Si sale «aviso: la voz no parece bien partida», genera la voz otra vez (una sola vez) con el `[long pause]` entre pregunta y respuesta.
+   Revisa los fotogramas (`fr_<id>/0000.jpg` es el primero): en un clip directo, el primero ya tiene que mostrar la pregunta entera y las
+   4 opciones, nunca una pantalla en blanco. En los dos estilos, mira además uno de la respuesta y uno de la tarjeta final.
 
 ## 2b. Final «app de Android» (solo cuando lo pida el BRIEF)
 Cristian aprobó el 19-dic-2026 un final alternativo que lleva a la app de Android en vez de a la web. Úsalo únicamente en los clips y
