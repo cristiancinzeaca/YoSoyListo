@@ -35,3 +35,6 @@ fecha,hora,id,tipo,modo,tema,gancho,dur_s,archivo,prueba
 2026-12-22,10:00,20261222a,pregunta,-,¿De qué país es originario el taekwondo?,¡CASI TODOS FALLAN ESTA! 🥋,18.6,ysl-trivia-20261222a.mp4,
 2026-12-22,14:00,20261222,gameplay,duelo,fallos en partida,¿Leche manchega y no es manchego?,29.9,ysl-gameplay-20261222.mp4,
 2026-12-22,18:30,20261222b,gameplay,reto,fallos en partida,¿Peter Parker es el Capitán América?,28.9,ysl-gameplay-20261222b.mp4,P1-gameplay
+2026-12-23,10:00,20261223a,pregunta,-,¿Qué animal tiene huellas dactilares casi idénticas a las humanas?,¡CASI NADIE LO ACIERTA! 🔍,18.6,ysl-trivia-20261223a.mp4,P3-android
+2026-12-23,14:00,20261223,gameplay,reto,fallos en partida,¿Susto o muerte para pedir caramelos?,29.5,ysl-gameplay-20261223.mp4,P3-android
+2026-12-23,18:30,20261223b,pregunta,-,¿Qué país tiene más husos horarios?,¡PREGUNTA TRAMPA! 🌍,18.6,ysl-trivia-20261223b.mp4,P1-pregunta+P3-android
