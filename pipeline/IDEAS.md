@@ -23,7 +23,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    3.318 de los 5 titulados «¿CUÁL es LA RESPUESTA?» / «¿CUÁL es EL RESULTADO?» (39.216 · 10.432 · 3.318 · 2.941 ·
    2.227): 3,4 veces. Aviso: vistas acumuladas de vídeos de 1 a 7 días, y que la causa sea el título es inferencia ·
    adaptación: probar en YouTube el título con la pregunta del clip; el título es texto público, así que la plantilla
-   nueva hay que enseñársela antes a Cristian · esfuerzo bajo · estado: `por verificar`.
+   nueva hay que enseñársela antes a Cristian. Actualización (Metricool, 15–21 dic, leído el 22-dic-2026): la ventaja
+   baja a 1,5 veces (9 títulos concretos, mediana 10.345, frente a 4 genéricos, 7.120; 1,8 veces sin los 3 vídeos del
+   21-dic, con menos de un día): ya no llega al doble · esfuerzo bajo · estado: `por verificar`.
 4. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
    «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
@@ -35,13 +37,18 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    llevan más días acumulando. La página de Facebook publica esa misma serie 2 veces al día hasta el 5-ene.
    Metricool, 14–20 dic (leído el 21-dic-2026): en PlayQuiz - Trivia «¿Cuánto sabes de CULTURA GENERAL? 50 preguntas mixtas» (17-dic) lleva 40.438 vistas y «100
    PREGUNTAS de CULTURA GENERAL» (19-dic) 24.134 en 2 días, frente a una mediana de 13.342 en sus 7 vídeos de la semana
-   (https://www.youtube.com/watch?v=-yDMdj-Tiro); también vídeo largo · esfuerzo alto · estado: `por verificar`.
+   (https://www.youtube.com/watch?v=-yDMdj-Tiro); también vídeo largo. Metricool, 15–21 dic (leído el 22-dic-2026): los
+   dos son ya atípicos ×3 en PlayQuiz, 43.746 y 46.678 vistas (https://www.youtube.com/watch?v=ruwfFWXGKRk) frente a
+   mediana 12.017 en 8 vídeos · esfuerzo alto · estado: `por verificar`.
 5. **Pregunta sin respuesta correcta** («¿pensamos igual?», «¿y tú?») para que el público conteste en comentarios ·
    evidencia (dos cuentas, 21-dic-2026): en PlayQuiz - Trivia «Di una CANCIÓN con la PALABRA... ¿Pensamos Igual?»
    (16-dic) es su vídeo más visto de la semana, 44.753 vistas frente a mediana 13.342
    (https://www.youtube.com/watch?v=wYOUNlI3we8, Metricool); en Quiz Curiosa (19,3 K suscriptores) «¿Cuántas horas de
    sueño tienes?» (25-oct-2026) lleva 5,68 M y «¿Qué hora te duermes?» (23-nov) 1,61 M
-   (https://vidiq.com/youtube-stats/channel/@quizcuriosa/). Sin dato de si son Shorts · adaptación: un clip a la semana
+   (https://vidiq.com/youtube-stats/channel/@quizcuriosa/). Sin dato de si son Shorts. Metricool, 15–21 dic (leído el 22-dic-2026): el reto musical de PlayQuiz sube a 63.367
+   (mediana 12.017); en Quiz Curiosa, «¿Que signo es más mentiroso?» (17-dic) lleva 348.140 vistas y 440 comentarios y
+   «Cuánto tarda cada signo en superar a su ex» (18-dic) 173.134, frente a mediana 46.003 en 6 vídeos; aviso: son
+   rankings de signos del zodiaco, no preguntas de trivia · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
 6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
