@@ -252,7 +252,7 @@ al día y 5 usuarios activos al día en la app.
 - 2026-12-22 (decisiones de Claude, ronda de las 13:30):
   (1) El clip de las campanadas de Nochevieja (19-dic 18:30) es el único que ha salido del tramo desde el 12-dic: 1.822
   vistas y 81 me gusta en TikTok el 22-dic (403 vistas con un día, 1.279 con dos); ningún otro clip desde el 13-dic pasa
-  de 4 me gusta. Coincidió con el primer salto de seguidores en TikTok desde el 13-dic (+40 el 20-dic, 219 → 259). Es
+  de 5 me gusta. Coincidió con el primer salto de seguidores en TikTok desde el 13-dic (+40 el 20-dic, 219 → 259). Es
   un solo clip, pero la ventana de estas fiestas se acaba el 6-ene: hasta el 5-ene el clip de las 10:00 va de una
   tradición de fin de año que casi todos conocen, con pregunta fácil (instrucción 9). Va en la franja de las 10:00 y en
   los dos estilos para no desequilibrar P2; la pregunta de las 18:30 no cambia para no tocar P1. No es una prueba: el
