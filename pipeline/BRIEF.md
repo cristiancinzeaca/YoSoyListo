@@ -77,6 +77,14 @@ al día y 5 usuarios activos al día en la app.
    etiquetas de `clips.csv`, abajo en P2).
 8. Gameplay: desde el clip del 24-dic arranca sin el destello blanco (la herramienta lo hace sola). Comprueba que el
    primer fotograma es el fallo con su título.
+9. Tema del clip de pregunta de las 10:00 para los días 25-dic-2026 a 5-ene-2027, en los dos estilos: una tradición de
+   estas fiestas que casi todo el mundo conoce o ha vivido, mejor si se vive en España y también en América (las doce
+   uvas, los Reyes Magos, el roscón o rosca de Reyes, el Día de los Inocentes, los villancicos) y, en su propio día,
+   alguna solo española (campanadas de la Puerta del Sol, San Silvestre, lotería del Niño, cabalgata). Si se puede,
+   ligada al día en que sale el clip (28-dic Inocentes; 31-dic uvas; 1-ene Año Nuevo; 5-ene Reyes). Pregunta fácil, de
+   las que la gente contesta con seguridad, no una trampa. No repitas las ya usadas (campanadas, 19-dic; Noche de paz,
+   24-dic). En `clips.csv` añade `tema-fiestas` a la columna `prueba` de esos clips, unida con `+`. El clip de pregunta
+   de las 18:30 (días impares) sigue con los temas de siempre. Motivo, abajo en «Decisiones», 22-dic.
 
 ## Pruebas en curso (máximo 3: cada una se lee con una medida o en una franja distinta)
 
@@ -241,3 +249,24 @@ al día y 5 usuarios activos al día en la app.
   descripción del canal de YouTube, «🧠 ¿Eres tan listo como crees? Preguntas con trampa y los fallos más absurdos del
   trivial, cada día 🇪🇸 / 🎮 Juega gratis, sin registro 👉 https://www.yosoylisto.es / 📲 App gratis para Android 👉
   enlace de Google Play». Visto de paso en Studio: el canal no tiene imagen de banner; queda por proponer una.
+- 2026-12-22 (decisiones de Claude, ronda de las 13:30):
+  (1) El clip de las campanadas de Nochevieja (19-dic 18:30) es el único que ha salido del tramo desde el 12-dic: 1.822
+  vistas y 81 me gusta en TikTok el 22-dic (403 vistas con un día, 1.279 con dos); ningún otro clip desde el 13-dic pasa
+  de 4 me gusta. Coincidió con el primer salto de seguidores en TikTok desde el 13-dic (+40 el 20-dic, 219 → 259). Es
+  un solo clip, pero la ventana de estas fiestas se acaba el 6-ene: hasta el 5-ene el clip de las 10:00 va de una
+  tradición de fin de año que casi todos conocen, con pregunta fácil (instrucción 9). Va en la franja de las 10:00 y en
+  los dos estilos para no desequilibrar P2; la pregunta de las 18:30 no cambia para no tocar P1. No es una prueba: el
+  Analista compara los clips `tema-fiestas` con el resto y lo cuenta como indicio.
+  (2) Clips del 24-dic hechos por la fábrica con el paquete nuevo, revisados: los tres empiezan con un primer fotograma
+  útil (cartel de gancho en la pregunta clásica; fallo con título en los dos gameplay), el título de dos líneas no se
+  pisa y el final de Android está donde toca (no en el +18). El de hoy a las 10:00 salió con el archivo `-v2`.
+  (3) Facebook: el segundo reel de la fábrica (21-dic 14:00, Blitz) lleva 156 vistas y 2 s vistos, parecido a la serie
+  (17–208 vistas esos días); las 8 vistas del primero fueron un caso aparte. Sigue sin haber diferencia; no cambia nada.
+  (4) YouTube sigue sin reparto (19-dic: 23 vistas; 20 a 22-dic sin dato en Metricool). No se toca la cadencia: los
+  clips con el primer fotograma arreglado salen desde hoy y los de estilo directo desde el 25-dic.
+  (5) TikTok, a vigilar: los 3 clips del 21-dic llevan 258, 255 y 221 vistas con un día, menos que los del 20-dic a la
+  misma edad (398 y 393). Puede ser un cambio de tramo; se verá con la lectura de dos noches.
+  (6) Sin Chrome ni ordenador de Cristian a las 13:35: no se ha podido comprobar si ayer salieron las publicaciones de
+  los grupos (lanzadas a mano a las 20:11) ni los comentarios de las 21:13, ni leer Studio y Play Console.
+  (7) Aviso para la ronda del 23-dic: los primeros clips de estilo directo (25-dic, 10:00 y 18:30) los hace la fábrica
+  esta noche; hay que revisarlos mañana, antes de que salgan.
