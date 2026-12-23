@@ -16,18 +16,7 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    (12–16 s) en lugar de 10 s de promoción · evidencia propia: duración media vista 3–9 s en YouTube; la respuesta sale
    en el segundo 8 de 18,6; en el feed de Shorts el 62,7 % deslizó · la herramienta existe desde el 21-dic-2026
    (`"estilo":"directo"`, RUNBOOK sección 2) · estado: `en prueba` (P2 del BRIEF, 24-dic → 5-ene).
-3. **La pregunta como título** · el título del clip es la propia pregunta, en concreto («¿CUÁNTOS OCÉANOS HAY?»), en
-   vez de un título genérico · evidencia (Metricool, 14–20 dic, leído el 21-dic-2026; una cuenta): en Preguntas Fáciles
-   por Tomi Munaretto (https://www.youtube.com/channel/UCA8iSctSdbN7KLxGWw347rg) los 7 vídeos cuyo título dice el tema
-   de la pregunta tienen mediana 11.262 vistas (27.785 · 27.231 · 16.368 · 11.262 · 10.185 · 8.310 · 5.713) frente a
-   3.318 de los 5 titulados «¿CUÁL es LA RESPUESTA?» / «¿CUÁL es EL RESULTADO?» (39.216 · 10.432 · 3.318 · 2.941 ·
-   2.227): 3,4 veces. Aviso: vistas acumuladas de vídeos de 1 a 7 días, y que la causa sea el título es inferencia ·
-   adaptación: probar en YouTube el título con la pregunta del clip; el título es texto público, así que la plantilla
-   nueva hay que enseñársela antes a Cristian. Actualización (Metricool, 15–21 dic, leído el 22-dic-2026): la ventaja
-   baja a 1,5 veces (9 títulos concretos, mediana 10.345, frente a 4 genéricos, 7.120; 1,8 veces sin los 3 vídeos del
-   21-dic, con menos de un día): ya no llega al doble. Metricool, 16–22 dic (leído el 23-dic-2026): sin ventaja, 10
-   títulos concretos con mediana 7.177 frente a 4 genéricos con 7.194 (1,0 veces); candidata a descartar · esfuerzo
-   bajo · estado: `por verificar`.
+3. (descartada el 23-dic-2026: «La pregunta como título», abajo en «Probadas o descartadas»).
 4. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
    «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
@@ -81,5 +70,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
 
 ## Probadas o descartadas
 
+- **La pregunta como título** (era la idea 3) · descartada por Claude el 23-dic-2026 sin probarla: la ventaja medida en
+  Preguntas Fáciles por Tomi Munaretto bajó de 3,4 a 1,5 y a 1,0 veces en tres lecturas seguidas de Metricool (21, 22 y
+  23-dic; la última, 10 títulos concretos con mediana 7.177 frente a 4 genéricos con 7.194), y nuestros títulos de
+  YouTube ya son la pregunta del clip.
 - **Solo preguntas de «dato sorprendente»** · probada 16–17 dic (4 clips): 240, 236, 262 y 661 vistas en TikTok, igual
   que las preguntas clásicas · resultado: sin efecto medible sobre el alcance.

@@ -119,7 +119,11 @@ fechas que diga el BRIEF, y **nunca en el clip +18** (ese mantiene su final y su
    Si falla, reinténtalo una sola vez y dilo en el mensaje final. Este paso no choca con la norma de «no cambiar las
    plataformas»: esa norma impide que las cambie el BRIEF, y este paso es parte del RUNBOOK. Nunca un clip +18 en la página. Hasta el 5-ene-2027 la página lleva además 2 reels diarios de la serie
    de 3 preguntas (10:30 y 20:30, programados en Meta Business Suite): no los toques. Con este reel la página queda en
-   3 al día, el máximo que admite Cristian. Qué va a la página desde el 6-ene lo escribirá Claude aquí.
+   3 al día, el máximo que admite Cristian.
+   **Desde los clips del 6-ene-2027** (decisión de Claude del 23-dic-2026): la serie de 3 preguntas se acaba el 5-ene y la página pasa a
+   llevar los clips de la fábrica: **tres reels al día, a las 10:30, 14:00 y 20:30**, con los clips de las 10:00, las 14:00 y las 18:30 de
+   ese día, cada uno como post aparte solo de Facebook, con la forma de arriba y el `text` de su post de TikTok. El día que el gameplay
+   de las 14:00 sea +18, ese reel no se programa y la página lleva dos (10:30 y 20:30). Para D anterior al 6-ene no cambia nada.
 4. Al final, mensaje breve en rumano para Cristian: qué se programó para D (horas + títulos) y cualquier problema.
 
 ## Reglas

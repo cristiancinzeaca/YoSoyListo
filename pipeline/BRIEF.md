@@ -70,6 +70,8 @@ al día y 5 usuarios activos al día en la app.
 1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube. Además, desde el día 23-dic, un reel al día
    en la página de Facebook a las 14:00 con el clip de gameplay (o con la pregunta de las 10:00 si el gameplay es +18):
    RUNBOOK, sección 3, paso 3. Los de los días 21 y 22-dic ya los programó Claude.
+   Desde los clips del 6-ene-2027 la página lleva tres reels al día (10:30, 14:00 y 20:30) con los tres clips del día
+   menos el +18: RUNBOOK, sección 3, paso 3 (decisión del 23-dic, abajo).
 2. Gameplay: como dice el RUNBOOK. El gancho es el fallo más absurdo, visible y dicho en los 2 primeros segundos.
 3. Preguntas: temas que entienda cualquier hispanohablante, de España y de América (la mayoría de quien nos ve y juega
    está en América). Deja las que solo se saben en España para fechas señaladas (Navidad, Reyes).
@@ -276,3 +278,33 @@ al día y 5 usuarios activos al día en la app.
   los grupos (lanzadas a mano a las 20:11) ni los comentarios de las 21:13, ni leer Studio y Play Console.
   (7) Aviso para la ronda del 23-dic: los primeros clips de estilo directo (25-dic, 10:00 y 18:30) los hace la fábrica
   esta noche; hay que revisarlos mañana, antes de que salgan.
+- 2026-12-23 (decisiones de Claude, ronda de las 13:30):
+  (1) Primeros clips de estilo directo (25-dic), revisados antes de salir. El de las 10:00 («¿Qué figura se añade al
+  belén en Nochebuena?», 12,9 s) está bien: pregunta y 4 opciones en el primer fotograma, respuesta en el segundo 5,2,
+  final de Android, etiquetas y `dur_s` reales. El de las 18:30 («¿Cuál es el único mamífero capaz de volar?», 13,2 s)
+  llevaba en el cartel «¡PREGUNTA TRAMPA! 🦇»: el emoji delataba la respuesta desde la portada. Rehecho con 🤔
+  (`ysl-trivia-20261225b-v2.mp4`, mismo audio y mismos tiempos) y cambiado en Metricool (TikTok y YouTube del 25-dic a
+  las 18:30; hashtag `#murcielago` → `#mamiferos`). Regla nueva en el RUNBOOK, sección 2: nada de lo que se ve antes de
+  la respuesta puede delatarla (emoji del cartel, hashtags, título); el ejemplo del RUNBOOK («¡PREGUNTA TRAMPA! 🦈»)
+  invitaba al error y está corregido. Los clips ya programados con la respuesta en un hashtag (`#francia`, hoy a las
+  18:30) se quedan como están para no tocar P1.
+  (2) TikTok: tramo bajo confirmado desde el 21-dic. Los 3 clips del 21-dic se quedan en 258 · 255 · 239 con dos noches
+  (los del 20-dic acabaron en 743 · 664 · 740) y los del 22-dic, los primeros sin el fotograma en blanco, llevan
+  109 · 245 · 247 con una noche: quitar la portada blanca no ha movido el alcance por sí solo. Seguidores: 373 el 21 y
+  el 22-dic (+0 el 22-dic). Sin cambios de formato: P1, P2 y P3 siguen como están; primera lectura de P2, el 26-dic.
+  (3) YouTube sigue sin reparto: 20-dic, 15 vistas (`YTEV02`); en Studio (23-dic, 13:50) los Shorts del 22-dic llevan
+  2 · 2 · 2 vistas y el de hoy, 0; ninguno con restricciones. Se mantiene la cadencia hasta leer los tres primeros días
+  de estilo directo (25, 27 y 29-dic); la ronda del 30-dic decide si YouTube sigue con 3 al día.
+  (4) Facebook desde el 6-ene-2027, decidido hoy: la página pasa a llevar los clips de la fábrica, tres reels al día a
+  las 10:30, 14:00 y 20:30 (dos el día del gameplay +18). Motivo: los reels de la fábrica del 21 y el 22-dic llevan 189
+  y 188 vistas, como los de la serie de 3 preguntas (17–204 del 19 al 22-dic, mediana 166; n=8), todos con 2–3 s vistos
+  y 0 me gusta: no hay diferencia que justifique fabricar otra serie. Instrucción 1 y RUNBOOK (sección 3, paso 3), al día.
+  (5) Idea 3 («la pregunta como título»), descartada: la ventaja en la cuenta de referencia bajó de 3,4 a 1,5 y a 1,0
+  veces en tres lecturas seguidas, y nuestros títulos de YouTube ya son la pregunta del clip. `IDEAS.md`, al día.
+  (6) Comprobado con el Chrome de Cristian (13:45–13:55): Facebook actúa como la página Yo Soy Listo. Grupos: el 22-dic
+  la tarea salió sola a las 16:38 (se ven 2 de las 3 publicaciones, con su comentario; la de «SABER Y GANAR ESPAÑA» no
+  se ve: pendiente de aprobación o saltada); de las del 21-dic, lanzadas a mano, se ve 1 de 3. Los comentarios con
+  enlace de las 21:13 están en los reels del 21 y el 22-dic. Play Console (28 días): 8 instalaciones, 9 primeras
+  aperturas y 8 dispositivos activos (+1 desde el 21-dic). Admin: 0 jugadores del 20 al 22-dic y 0 hoy hasta las 13:38.
+  (7) Fuera de los clips, para que conste: el 23-dic Cristian aprobó publicar la app de Android en Uptodown (tienda de
+  apps de Málaga); la cuenta de desarrollador espera a que él ponga la contraseña.
