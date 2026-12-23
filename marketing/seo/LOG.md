@@ -53,5 +53,11 @@
   Decisiones (sí de Cristian, 23-dic): «actualidad» pasa de 3 páginas por semana a 1 (de 14 páginas, 2 con impresiones y ninguna con
   clics); descripción de la portada de 183 a 148 caracteres; datos `Organization` en la portada (logo y perfiles de TikTok, YouTube,
   Facebook y Google Play). Lo que frena es la autoridad del dominio: el esfuerzo pasa a los enlaces (punto 3 del plan).
-  Sin inspeccionar: /preguntas/trivial-de-nochevieja y /preguntas/trivial-de-reyes-magos siguen pendientes de inspección y de solicitud
-  de indexación.
+  Indexación pedida el 23-dic (08:45) en Search Console: /preguntas/trivial-de-nochevieja (estaba como «Google no conoce la URL») y
+  /preguntas/trivial-de-reyes-magos (estaba como «descubierta, sin indexar»); las dos con «Indexación solicitada». Sitemap reenviado:
+  pasa de 59 a 62 páginas descubiertas (última lectura anterior: 18-dic).
+  Enlaces: lista de sitios gratuitos (tiendas de apps Android, bases de datos de juegos y portales) con su estado, en el documento del
+  plan de Cristian, sección «Linkuri și magazine de aplicații»; pendientes de su «sí»: Uptodown, Softonic e IGDB. No volver a proponer
+  CrazyGames (rechazó el juego), Kongregate (sin envíos abiertos) ni AlternativeTo (solo apps en inglés, enlaces nofollow).
+  Correos de diciembre a webs españolas: 20 enviados (4 listas de «trivial gratis», 9 blogs de familia y de profes, 7 redacciones);
+  2 respuestas (Aprendiendo con Julia ofrece colaboración de pago, 40–90 €; otro blog está inactivo) y 1 devuelto.
