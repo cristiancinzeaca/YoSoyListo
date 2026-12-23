@@ -36,3 +36,22 @@
   https://www.yosoylisto.es/preguntas/trivial-de-peliculas-de-navidad (25 preguntas nuevas, etiqueta «cine-navidad», en arte.json) y
   https://www.yosoylisto.es/preguntas/trivial-de-navidad-en-el-mundo (23 preguntas nuevas, etiqueta «navidad-mundo», en general.json).
   seed.sql regenerado. Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).
+
+- 2026-12-23 (revisión a petición de Cristian: «Google ha cambiado sus políticas, ¿hay que actualizar el SEO?»): Search Console 28 d
+  (24-nov → 21-dic): **110 impresiones, 2 clics** (CTR 1,8 %, pos. media 56). Palabras objetivo: sin datos. Cercanas: «jugar trivial online»
+  4 impr. · «jugar al trivial pursuit online» 4 · «preguntas trivial» 3. Otras: «yo soy listo» 1 clic · «100 preguntas cultura general» 6 impr. ·
+  «preguntas y respuestas» 4 · «10 preguntas con respuesta» 3 · «preguntas con opciones» 3.
+  Páginas: portada 49 impr. (2 clics) · /preguntas/general 22 · /preguntas/100-preguntas-de-cultura-general 21 · /preguntas 8 ·
+  /actualidad/bodegas-ysios-… 8 · /preguntas/navidad 1 · /actualidad/guia-michelin-… 1.
+  Indexación (dato del 18-dic): 38 indexadas y 25 no: noindex 7, robots.txt 2, redirección 1, «rastreada, sin indexar» 2 y «descubierta,
+  sin indexar» 13 (entre ellas /preguntas/ciencia, /preguntas/animales, /preguntas/cuerpo-humano, /preguntas/para-ninos, /mundo y dos
+  tests). Acciones manuales: ninguna. Enlaces externos: 6 (google.com 3, devuego.es 1, itch.io 1, tiktok.com 1). Informe de funciones de
+  IA generativa (beta): 1 impresión, 0 clics.
+  Cambios de Google en 2026 revisados (políticas de spam aplicadas también a las respuestas de IA desde el 15-may; actualizaciones de spam
+  de agosto, septiembre y 8–9 de diciembre; core de diciembre terminado el 18-dic y otro anunciado para enero): no nos afectan. En el
+  código no hay secuestro del botón Atrás ni contenido distinto para robots.
+  Decisiones (sí de Cristian, 23-dic): «actualidad» pasa de 3 páginas por semana a 1 (de 14 páginas, 2 con impresiones y ninguna con
+  clics); descripción de la portada de 183 a 148 caracteres; datos `Organization` en la portada (logo y perfiles de TikTok, YouTube,
+  Facebook y Google Play). Lo que frena es la autoridad del dominio: el esfuerzo pasa a los enlaces (punto 3 del plan).
+  Sin inspeccionar: /preguntas/trivial-de-nochevieja y /preguntas/trivial-de-reyes-magos siguen pendientes de inspección y de solicitud
+  de indexación.
