@@ -25,7 +25,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    adaptación: probar en YouTube el título con la pregunta del clip; el título es texto público, así que la plantilla
    nueva hay que enseñársela antes a Cristian. Actualización (Metricool, 15–21 dic, leído el 22-dic-2026): la ventaja
    baja a 1,5 veces (9 títulos concretos, mediana 10.345, frente a 4 genéricos, 7.120; 1,8 veces sin los 3 vídeos del
-   21-dic, con menos de un día): ya no llega al doble · esfuerzo bajo · estado: `por verificar`.
+   21-dic, con menos de un día): ya no llega al doble. Metricool, 16–22 dic (leído el 23-dic-2026): sin ventaja, 10
+   títulos concretos con mediana 7.177 frente a 4 genéricos con 7.194 (1,0 veces); candidata a descartar · esfuerzo
+   bajo · estado: `por verificar`.
 4. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
    «¿Cuánto sabes de cultura general? 100 preguntas» llevan 664,3 mil (13-jul) y 386,5 mil vistas (4-ago) frente a una
@@ -39,7 +41,13 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    PREGUNTAS de CULTURA GENERAL» (19-dic) 24.134 en 2 días, frente a una mediana de 13.342 en sus 7 vídeos de la semana
    (https://www.youtube.com/watch?v=-yDMdj-Tiro); también vídeo largo. Metricool, 15–21 dic (leído el 22-dic-2026): los
    dos son ya atípicos ×3 en PlayQuiz, 43.746 y 46.678 vistas (https://www.youtube.com/watch?v=ruwfFWXGKRk) frente a
-   mediana 12.017 en 8 vídeos · esfuerzo alto · estado: `por verificar`.
+   mediana 12.017 en 8 vídeos. Metricool, 16–22 dic (leído el 23-dic-2026): 66.215 y 47.725 frente a mediana 10.507
+   en 7 vídeos. Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
+   1.852.760 vistas en 28 días con 26 vídeos y sus Shorts más vistos son escaleras de 10 con la dificultad en el
+   título: «Can You Guess These 10 Football Players by Picture?» (5-oct-2026, 462,94 K), «Can You Guess All 10
+   Football Legends?» (7-nov, 341,92 K), «Guess 10 Flags From EASY to IMPOSSIBLE» (28-oct, 255,75 K)
+   (https://vidiq.com/youtube-stats/channel/@playquizoraquiz/, datos del 21-nov-2026; son sus mejores vídeos, no una
+   mediana, y son de imágenes, no de texto) · esfuerzo alto · estado: `por verificar`.
 5. **Pregunta sin respuesta correcta** («¿pensamos igual?», «¿y tú?») para que el público conteste en comentarios ·
    evidencia (dos cuentas, 21-dic-2026): en PlayQuiz - Trivia «Di una CANCIÓN con la PALABRA... ¿Pensamos Igual?»
    (16-dic) es su vídeo más visto de la semana, 44.753 vistas frente a mediana 13.342
@@ -48,11 +56,23 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    (https://vidiq.com/youtube-stats/channel/@quizcuriosa/). Sin dato de si son Shorts. Metricool, 15–21 dic (leído el 22-dic-2026): el reto musical de PlayQuiz sube a 63.367
    (mediana 12.017); en Quiz Curiosa, «¿Que signo es más mentiroso?» (17-dic) lleva 348.140 vistas y 440 comentarios y
    «Cuánto tarda cada signo en superar a su ex» (18-dic) 173.134, frente a mediana 46.003 en 6 vídeos; aviso: son
-   rankings de signos del zodiaco, no preguntas de trivia · adaptación: un clip a la semana
+   rankings de signos del zodiaco, no preguntas de trivia. Metricool, 16–22 dic (leído el 23-dic-2026): el reto
+   musical, 83.452 (mediana 10.507); «¿Que signo es más mentiroso?», 476.408 vistas y 587 comentarios (mediana
+   43.005). Otro formato sin respuesta correcta, «elige un botón» (test de suerte): The Quiz Show, «Choose One Button»
+   (23-ene-2026), 6,84 M, su vídeo más visto (https://vidiq.com/youtube-stats/channel/@thequizshow/, 23-oct-2026);
+   Chiko Quiz, «Elige un botón...!» (18-jun-2026), 859,14 K
+   (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, 23-dic-2026); en PlayQuiz (21-dic) solo 8.544, bajo
+   su mediana; sin dato de si son Shorts · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
-6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia: ninguna medida todavía ·
-   esfuerzo alto · estado: `por verificar`.
+6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia (vidIQ, leído el
+   23-dic-2026; mejores vídeos de cada canal, no medianas): Chiko Quiz - Trivia (Chile, 316 K suscriptores), «¿Puedes
+   adivinar la PELÍCULA con LOS EMOJIS» (4-feb-2026), 5,63 M, y otros dos de emojis con 276,38 K y 203,72 K
+   (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/); Quizora, Shorts de 10 futbolistas o banderas por la
+   imagen, 255,75–462,94 K (ver idea 4); Quiz Kingdom (EE. UU., 858 K), «Guess and Learn ALL 49 FLAGS Of ASIA»
+   (26-may-2023), 9,11 M (https://vidiq.com/youtube-stats/channel/@quizkingdomyt/, 2-dic-2026). Sin dato de si los de
+   Chiko y Quiz Kingdom son Shorts · adaptación: con imágenes propias o libres (banderas, siluetas, emojis), nunca
+   logos, caras ni personajes ajenos · esfuerzo alto · estado: `por verificar`.
 7. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
    cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
 8. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
