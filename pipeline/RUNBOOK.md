@@ -51,8 +51,13 @@ Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BR
    `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `tags` (y `"cta":"android"` solo si toca el final «app de Android»: sección 2b).
    - Clásico: `hook` de 2 líneas con `<br>` y emoji, y además `dir` (`game_a`…`game_d`) y `gameTitle`. Copia el formato de las entradas existentes.
    - Directo: añade `"estilo":"directo"`. Aquí `hook` es una pegatina de UNA línea (sin `<br>`), de 22 caracteres como mucho más un emoji, que
-     dice el tema o lanza un reto: «¡PREGUNTA TRAMPA! 🦈», «GEOGRAFÍA 🌍», «¿LO SABÍAS? 🤔». Nunca una cifra ni una estadística inventada
+     dice el tema o lanza un reto: «¡PREGUNTA TRAMPA! 🤔», «GEOGRAFÍA 🌍», «¿LO SABÍAS? 🧠». Nunca una cifra ni una estadística inventada
      («el 95 % falla», «casi nadie lo acierta»). `dir` y `gameTitle` no hacen falta.
+   - **En los dos estilos, nada de lo que se ve antes de la respuesta puede delatarla** (regla del 23-dic-2026: el clip del 25-dic a las 18:30
+     salió de la fábrica con «¡PREGUNTA TRAMPA! 🦇» sobre la pregunta del único mamífero que vuela, y hubo que rehacerlo). El emoji del `hook`
+     es del tema en general o neutro (🤔, 🧠, ❓), nunca el de la respuesta ni el de una sola de las opciones; el texto del `hook` tampoco
+     la nombra. Lo mismo en `tags` y en el título: hashtags del tema (#animales, #geografia), no de la respuesta (#murcielago, #francia).
+     El emoji de la respuesta va en `fact`, que solo aparece al revelarla.
 3. Voz (mismos ajustes que en la sección 1, paso 5) → `clipfab/voz/q<id>.mp3`:
    - Clásico: `[excited] <gancho hablado> <pregunta> [long pause] [excited] <respuesta + dato>`.
    - Directo: `[excited] <pregunta> [long pause] [excited] <respuesta corta + dato>`. Sin gancho hablado: lo primero que se oye es la
