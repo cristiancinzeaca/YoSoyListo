@@ -1,6 +1,6 @@
 # BRIEF para la fábrica
 
-Vigente desde: 2026-12-23 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
+Vigente desde: 2026-12-24 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
 BRIEF manda sobre el RUNBOOK en formatos, ganchos, temas y pruebas. No cambia la cadencia ni las plantillas de texto
 público: eso solo lo decide Cristian.
 
@@ -10,14 +10,14 @@ Alcance → seguidores → jugadores, mejor en la app de Android. Umbrales del p
 mediana por clip y 400 seguidores; YouTube 500 de mediana por Short y 60 suscriptores. Para el 31-ene-2027: 10 jugadores
 al día y 5 usuarios activos al día en la app.
 
-## Lo que dicen los datos (11–22 dic, leído el 22-dic a las 22:30; pocos clips: son indicios salvo donde se dice)
+## Lo que dicen los datos (11–23 dic, leído el 23-dic a las 22:30; pocos clips: son indicios salvo donde se dice)
 
-- **AVISO · caída de YouTube, sigue abierta (Metricool, 22-dic por la noche):** las vistas diarias del canal pasaron de
-  1.199–2.204 (12–15 dic) a 389 el 16-dic, 3 el 17-dic, 16 el 18-dic y 23 el 19-dic (media de los 7 días anteriores,
-  12–18 dic: 957); 20, 21 y 22-dic siguen sin dato en Metricool. Los Shorts del 17 al 19-dic tienen 2–19 vistas; la
-  última excepción, 361, es del 16-dic a las 18:30. Lectura de Studio de Claude del 21-dic por la tarde: 20-dic 6 y 1;
-  21-dic 0 · 0 · 0. TikTok sigue normal. Mientras dure, P1 solo se puede medir en TikTok. Detalle en
-  `rendimiento/2026-12-20-aviso-youtube.md`.
+- **AVISO · caída de YouTube, sigue abierta (Metricool, 23-dic por la noche):** las vistas diarias del canal pasaron de
+  1.199–2.204 (12–15 dic) a 389 el 16-dic, 3 el 17-dic, 16 el 18-dic, 23 el 19-dic y 15 el 20-dic (media de los 7 días
+  anteriores a la caída, 12–18 dic: 957); 21, 22 y 23-dic siguen sin dato en Metricool. Los Shorts del 17 al 19-dic
+  tienen 2–19 vistas; la última excepción, 361, es del 16-dic a las 18:30. Lectura de Studio de Claude del 23-dic a las
+  13:50: los Shorts del 22-dic, 2 · 2 · 2 vistas, y el del 23-dic, 0. TikTok no ha caído (ver abajo). Mientras dure, P1
+  solo se puede medir en TikTok. Detalle en `rendimiento/2026-12-20-aviso-youtube.md`.
   **Lectura de YouTube Studio (Claude, 20-dic a las 21:35, ya como gestor del canal):** no es una sanción. No hay avisos
   ni restricciones en el canal ni en ningún vídeo (tampoco en el +18) y las funciones estándar están activas. Lo que
   pasa es que el feed de Shorts dejó de probar nuestros clips: los publicados desde el 17-dic no tienen ninguna vista
@@ -27,43 +27,49 @@ al día y 5 usuarios activos al día en la app.
   14:00 → 1.171 · 1.199 · 1.169 (12–14 dic) · 245 (15-dic) · 0 (16 y 17-dic). Inferencia: YouTube dejó de repartirnos
   por la respuesta del público, no por el clip +18. Lo que hay que subir es cuánta gente se queda en los 2 primeros
   segundos.
-- **Novedad · seguidores de TikTok: 373 el 21-dic, +114 en un día y +154 en dos** (219 hasta el 19-dic, 259 el 20-dic).
-  El único clip que se sale del resto es el de las campanadas de Nochevieja (19-dic 18:30): 1.822 vistas y 81 me gusta;
-  ningún otro clip desde el 13-dic pasa de 5 me gusta. Que los seguidores vengan de ese clip es inferencia (Metricool no
-  dice de qué vídeo llega cada seguidor), y 154 seguidores son muchos para un clip de 1.822 vistas: puede haber otra
-  causa que no vemos. Es un solo clip y no llega a atípico (haría falta 2.810): no cambia instrucciones; el tema de
-  fiestas de las 10:00 (instrucción 9) ya lo decidió Claude el 22-dic. Esos seguidores no se han convertido en
-  partidas: 0 jugadores el 20, el 21 y el 22-dic, y una sola visita a la web desde TikTok (21-dic, 22:44, sin partida).
-- TikTok (32 clips, 11–21 dic): mediana pregunta 530 (n=22), gameplay 644 (n=10). Sin diferencia entre formatos. Aparte
-  de Gagarin (9.185, 12-dic), el más visto es el de las campanadas (1.822). Los clips del 22-dic aún no están en la
-  analítica (llega con un día de retraso).
+- **TikTok en tramo bajo desde el 21-dic** (no es caída de canal: −60 % frente a la media del 14 al 20-dic, 562; el
+  aviso salta con −90 %). Los 3 clips del 21-dic acaban en 258 · 255 · 239 a las dos noches (los del 20-dic: 743 · 664 ·
+  740). Los del 22-dic, los primeros sin el fotograma en blanco, llevan 109 · 245 · 247 con una noche (los del 21-dic
+  tenían 258 · 255 · 221 a esa edad); el de taekwondo (109) es el clip con menos vistas desde el 13-dic. Quitar la
+  portada blanca no ha movido el alcance por sí solo (3 clips en un mismo tramo: indicio). Los clips del 23-dic aún no
+  están en la analítica (llega con un día de retraso).
+- Seguidores de TikTok: 373 el 22-dic, +0 (219 hasta el 19-dic, 259 el 20-dic, 373 el 21-dic). El único clip que se sale
+  del resto sigue siendo el de las campanadas de Nochevieja (19-dic 18:30): 1.822 vistas y 81 me gusta; ningún otro
+  desde el 13-dic pasa de 5 me gusta. Que los 154 seguidores vengan de ese clip es inferencia (Metricool no dice de qué
+  vídeo llega cada seguidor). No se han convertido en partidas: 0 jugadores del 20 al 23-dic y una sola visita a la web
+  desde TikTok (21-dic, sin partida).
+- TikTok por grupos (32 clips, 11–21 dic): mediana pregunta 530 (n=22), gameplay 644 (n=10). Sin diferencia entre
+  formatos. Aparte de Gagarin (9.185, 12-dic), el más visto es el de las campanadas (1.822). Los del 22-dic entran
+  cuando tengan dos noches.
 - Tramos en TikTok, sin causa conocida: 195–279 en los 8 clips del 15-dic al 17-dic a las 14:00; 664–792 en 9 de los 10
-  siguientes (17-dic 18:30 → 20-dic 18:30; el décimo es el de las campanadas, 1.822). Los del 20-dic a las 14:00 y a
-  las 18:30 tenían 398 y 393 con una noche y acabaron en 664 y 738 con dos. Los 3 del 21-dic llevan 258 · 255 · 221 con
-  una noche, por debajo de los del 20-dic a la misma edad: indicio de tramo bajo, se confirma el 23-dic. Por eso las
-  pruebas se leen a las dos noches.
+  siguientes (17-dic 18:30 → 20-dic 18:30; el décimo es el de las campanadas, 1.822); 109–258 en los 6 del 21 y el
+  22-dic. Dentro de un tramo los clips casi no varían, sea cual sea el formato. Por eso las pruebas se leen a las dos
+  noches y comparando días vecinos.
 - YouTube Shorts antes de la caída (10–16 dic): gameplay 1.171 · 1.199 · 1.169 · 245 (n=4) frente a pregunta con mediana
   71 (n=13, máximo 777). Diferencia válida (4 por grupo y más del doble), pero ver arriba: 1.170–1.199 era el tamaño de
   la tanda de prueba.
 - Franja, solo preguntas: en TikTok (12–21 dic), 10:00 → 493 y 18:30 → 434 (n=10 y n=10; no llega al doble). En YouTube
   antes de la caída, 18:30 → 200 y 10:00 → 69 (n=5 y n=5). No cambia nada: la franja de las 18:30 es la de P1.
 - Tipo de pregunta: las de «dato sorprendente» (16–17 dic: 240, 236, 262 y 697 en TikTok) rindieron igual que las
-  clásicas. Las navideñas: 239, 740, 792, 748, 1.822, 743 y 738 (n=7), pero 6 de las 7 caen en el tramo alto del
+  clásicas. Las navideñas: 239, 740, 792, 748, 1.822, 743 y 740 (n=7), pero 6 de las 7 caen en el tramo alto del
   17–20 dic, en el que el gameplay también subió (743 · 728 · 664). No hay prueba de que el tema cambie el alcance.
 - Retención: en YouTube se ve el 12–36 % del clip (3–9 s). En el clip de pregunta la respuesta sale en el segundo 8 y
   después quedan 10 s de promoción: quien aguanta hasta la respuesta ve como mucho el 43 % del clip.
-- Comentarios: 1 en los 27 clips de TikTok del 13 al 21-dic, aunque todos piden «comenta tu respuesta».
+- Comentarios: 2 en los 30 clips de TikTok del 13 al 22-dic, aunque todos piden «comenta tu respuesta».
 - Suscriptores YouTube 12 (sin cambio desde el 15-dic).
-- Jugadores: 21-dic 0; 22-dic 0 hasta las 22:25 (0–2 al día desde el 15-dic). App de Android: 21 y 22-dic 0 (base 0,4
-  usuarios activos al día, 13–19 dic). Visitas a la web desde TikTok: 21-dic 1; 22-dic 0.
-- Facebook: 1.995 seguidores, sin cambio desde el 13-dic. Reels de la serie de 3 preguntas, 16–21 dic: mediana 150
-  vistas y 2 s vistos (n=12; el del 21-dic a las 10:30 se quedó en 17 vistas); base 6–20 dic: 201 vistas (48–274, n=29)
-  y 2 s en reels de 24–26 s. Clip de la fábrica en la página: 8 vistas · 7 s (San Ildefonso, 20-dic 18:58) y 156 vistas
-  · 2 s (Blitz, 21-dic 14:00): mediana 82 vistas y 4,5 s (n=2). El del 22-dic a las 14:00 (Duelo) salió publicado y
-  aún no tiene dato. Con dos clips no se compara todavía (hacen falta 4).
-- Publicaciones del 21 y el 22-dic: las 8 salieron (6 en TikTok, 6 en YouTube, 2 reels de la fábrica en Facebook).
-- Pruebas, estado el 22-dic: P1 tiene su primer clip (22-dic 18:30, gameplay Reto), aún sin dato; primera lectura
-  válida el 24-dic por la noche. P3 empieza el 23-dic y P2 el 24-dic. Ninguna ha terminado.
+- Jugadores: 22-dic 0; 23-dic 0 hasta las 22:25 (0 desde el 20-dic; 0–2 al día desde el 15-dic). App de Android: 22 y
+  23-dic 0 (base 0,4 usuarios activos al día, 13–19 dic). Visitas a la web desde TikTok: 22 y 23-dic 0.
+- Facebook: 1.995 seguidores, sin cambio desde el 13-dic. Reels de la serie de 3 preguntas, 17–22 dic: mediana 150
+  vistas y 2 s vistos (n=12; 17–208); base 6–20 dic: 201 vistas (48–274, n=29) y 2 s en reels de 24–26 s. Clip de la
+  fábrica en la página: 8 vistas · 7 s (San Ildefonso, 20-dic 18:58), 189 · 2 s (Blitz, 21-dic) y 188 · 3 s (Duelo,
+  22-dic): mediana 188 vistas y 3 s (n=3). El del 23-dic a las 14:00 (Reto, final de Android) salió publicado y aún no
+  tiene dato. Con tres clips no se compara todavía (hacen falta 4); de momento, sin diferencia con la serie. Ningún
+  reel del 17 al 22-dic tiene un me gusta.
+- Publicaciones del 22 y el 23-dic: las 8 salieron (6 en TikTok, 6 en YouTube, 2 reels de la fábrica en Facebook).
+- Pruebas, estado el 23-dic: P1 tiene un clip de gameplay (22-dic 18:30, Reto: 247 con una noche) y la pregunta clásica
+  del 23-dic, que se apunta aparte; primera lectura a dos noches el 24-dic por la noche. P3 empezó el 23-dic: 0
+  usuarios activos en la app ese día hasta las 22:25. P2 empieza el 24-dic (clásico); el primer directo sale el 25-dic
+  y la primera lectura es el 26-dic. Ninguna ha terminado.
 
 ## Instrucciones para los próximos clips
 
