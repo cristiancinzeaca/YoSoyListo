@@ -64,3 +64,16 @@ test('racimo «trivial»: Nochevieja y Reyes con título, enlace a la portada, 2
     assert.ok(index.includes(`href="/preguntas/${slug}"`));
   }
 });
+
+test('portada: descripción de 160 caracteres como mucho y datos de la organización', async () => {
+  const html = await (await fetch(`${base}/`)).text();
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+  assert.ok(desc.length >= 70 && desc.length <= 160, `descripción de ${desc.length} caracteres`);
+  const graph = jsonld(html).flatMap((x) => x['@graph'] || [x]);
+  const org = graph.find((x) => x['@type'] === 'Organization');
+  assert.ok(org, 'falta Organization en la portada');
+  assert.equal(org.url, 'https://www.yosoylisto.es/');
+  assert.match(org.logo.url, /^https:\/\/www\.yosoylisto\.es\/img\/.+\.png$/);
+  assert.ok(org.sameAs.length >= 4 && org.sameAs.every((u) => u.startsWith('https://')));
+  for (const type of ['WebSite', 'VideoGame']) assert.equal(graph.find((x) => x['@type'] === type).publisher['@id'], org['@id']);
+});
