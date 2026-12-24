@@ -50,6 +50,12 @@ Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BR
 2. Añade a `clipfab/clips.json` una entrada por clip: `id` (p. ej. `20261221a`), `hook`, `q`, `opts` (correcta en posición variada), `good`,
    `fact` (≤ 45 caracteres con emoji), `voz` = `q<id>`, `tags` (y `"cta":"android"` solo si toca el final «app de Android»: sección 2b).
    - Clásico: `hook` de 2 líneas con `<br>` y emoji, y además `dir` (`game_a`…`game_d`) y `gameTitle`. Copia el formato de las entradas existentes.
+     Cada línea del `hook`, 12 caracteres como mucho contando los espacios (en la segunda, 10 más el emoji): «¡PREGUNTA DE<br>NOCHEVIEJA! 🕛»,
+     «¿SEGURO QUE<br>LA SABES? 🦌». Es un cartel, no una frase: si la idea no cabe, busca otra más corta. Regla del 24-dic-2026: el clip del
+     26-dic a las 10:00 salió de la fábrica con «¿TE HAS PORTADO<br>BIEN ESTE AÑO? 👑»; las líneas no cabían a lo ancho, el cartel se partió
+     en 4 y el cartel de la pregunta tapó media frase durante 10 s (hubo que rehacerlo). Desde ese día `clip.html` encoge la letra en vez de
+     partir la línea, así que un `hook` largo ya no se rompe, pero la portada sale con letra pequeña. Tampoco aquí valen las estadísticas
+     inventadas («casi nadie lo acierta», «el 95 % falla»).
    - Directo: añade `"estilo":"directo"`. Aquí `hook` es una pegatina de UNA línea (sin `<br>`), de 22 caracteres como mucho más un emoji, que
      dice el tema o lanza un reto: «¡PREGUNTA TRAMPA! 🤔», «GEOGRAFÍA 🌍», «¿LO SABÍAS? 🧠». Nunca una cifra ni una estadística inventada
      («el 95 % falla», «casi nadie lo acierta»). `dir` y `gameTitle` no hacen falta.
@@ -68,6 +74,8 @@ Hay dos estilos. **Cuál toca cada día lo dice el BRIEF** (prueba P2). Si el BR
    mensaje final. Si sale «aviso: la voz no parece bien partida», genera la voz otra vez (una sola vez) con el `[long pause]` entre pregunta y respuesta.
    Revisa los fotogramas (`fr_<id>/0000.jpg` es el primero, y es la portada del clip en TikTok): nunca puede ser una pantalla en blanco.
    En un clip directo tiene que mostrar ya la pregunta entera y las 4 opciones; en uno clásico, el cartel de gancho con el logo.
+   En uno clásico mira también `fr_<id>/0120.jpg` (segundo 4): el rótulo del gancho tiene que verse entero, en 2 líneas, entre el logo
+   y el cartel de la pregunta.
    En los dos estilos, mira además uno de la respuesta y uno de la tarjeta final.
 
 ## 2b. Final «app de Android» (solo cuando lo pida el BRIEF)

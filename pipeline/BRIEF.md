@@ -314,3 +314,34 @@ al día y 5 usuarios activos al día en la app.
   aperturas y 8 dispositivos activos (+1 desde el 21-dic). Admin: 0 jugadores del 20 al 22-dic y 0 hoy hasta las 13:38.
   (7) Fuera de los clips, para que conste: el 23-dic Cristian aprobó publicar la app de Android en Uptodown (tienda de
   apps de Málaga); la cuenta de desarrollador espera a que él ponga la contraseña.
+- 2026-12-24 (decisiones de Claude, ronda de las 13:30):
+  (1) Clips del 26-dic, revisados antes de salir. El Blitz de las 14:00 («¿El Ártico entre África y Australia?», 28,3 s) y
+  el Duelo de las 18:30 («¿La seda la hacen las abejas?», 31,5 s, `P1-gameplay`) están bien: el fallo con su título en el
+  primer fotograma y el final de Android. El de las 10:00 («¿Qué dejan los Reyes Magos a quien se ha portado mal?»,
+  clásico, `P2-clasico`) cumple la regla del 23-dic (👑 y hashtags del tema, no de la respuesta), pero el cartel
+  «¿TE HAS PORTADO<br>BIEN ESTE AÑO? 👑» no cabía a lo ancho: se partía en 4 líneas y el cartel de la pregunta tapaba
+  media frase del segundo 1,5 al 11. Rehecho (`ysl-trivia-20261226a-v2.mp4`: mismo audio, mismos tiempos, cartel en 2
+  líneas) y cambiado en Metricool (TikTok y YouTube del 26-dic a las 10:00). Era además el brazo clásico de P2 de ese
+  día: con el fallo, la comparación con el estilo directo salía sesgada.
+  (2) Plantilla y RUNBOOK. `clip.html` (dentro de `pipeline.tgz`) ya no parte las líneas del cartel clásico: si una no
+  cabe, encoge la letra; y si el cartel trae más de 2 líneas, el rótulo que queda encima de la pregunta se encoge para
+  no quedar tapado. Comprobado con fotogramas: un cartel normal de 2 líneas sale como antes y el estilo directo no
+  cambia ni un píxel. RUNBOOK, sección 2: cartel clásico de 12 caracteres por línea como mucho, sin estadísticas
+  inventadas, y mirar también el fotograma del segundo 4.
+  (3) TikTok: cuarto día en el tramo bajo. 21-dic 258 · 255 · 239; 22-dic 117 · 245 · 248; 23-dic 251 · 255 · 230 (una
+  noche); 0–3 me gusta por clip; seguidores 373 (+0 el 22 y el 23-dic). P1 con un día por brazo: gameplay del 22-dic,
+  248; pregunta del 23-dic, 230: sin diferencia. Sin cambios de formato: P1, P2 y P3 siguen como están. P2 empieza hoy
+  (clásico) y su primera lectura es el 26-dic.
+  (4) YouTube sigue sin reparto: los 6 últimos Shorts (del 22-dic a las 14:00 a hoy a las 10:00) llevan
+  2 · 2 · 0 · 2 · 0 · 0 vistas en la pestaña pública del canal; `YTEV02` del 19 al 21-dic: 23 · 15 · 39. Se mantiene lo
+  decidido el 23-dic: la ronda del 30-dic decide la cadencia con los días 25, 27 y 29-dic de estilo directo. Bajar de 2
+  clips al día o parar el canal se sale del límite que puso Cristian el 19-dic: si hace falta, se le pregunta entonces.
+  (5) Facebook: reels del 22-dic, serie 126 · 132 y fábrica 191; del 23-dic, serie 53 · 201 y fábrica 198 (el primer
+  reel con el final de Android); 2–3 s vistos de media; unas 450 vistas de reels al día; seguidores 1.995. Grupos del 23-dic: la
+  tarea salió sola a las 16:40 y se ven las 3 publicaciones (las 2 de grupos con promo, con su comentario). Facebook
+  actúa como la página Yo Soy Listo.
+  (6) Jugadores (admin, 13:46): 0 del 20 al 23-dic y 0 hoy. Fuentes de 14 días, sin cambios (tiktok, 1.309 visitas y 2
+  jugadores; android, 11 visitas y 4 jugadores). P3, días 23 y 24-dic: 0 usuarios de la app.
+  (7) Uptodown: Cristian puso la contraseña el 23-dic (cuenta registrada a las 16:10). Hoy la consola sigue pidiendo
+  inicio de sesión y la petición de las 13:40 quedó sin respuesta (Nochebuena): no se insiste hoy; la subida de la app
+  queda para cuando inicie sesión.
