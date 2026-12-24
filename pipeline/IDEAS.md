@@ -31,7 +31,8 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    (https://www.youtube.com/watch?v=-yDMdj-Tiro); también vídeo largo. Metricool, 15–21 dic (leído el 22-dic-2026): los
    dos son ya atípicos ×3 en PlayQuiz, 43.746 y 46.678 vistas (https://www.youtube.com/watch?v=ruwfFWXGKRk) frente a
    mediana 12.017 en 8 vídeos. Metricool, 16–22 dic (leído el 23-dic-2026): 66.215 y 47.725 frente a mediana 10.507
-   en 7 vídeos. Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
+   en 7 vídeos. Metricool, 17–23 dic (leído el 24-dic-2026): 82.433 y 52.600 frente a mediana 11.778 en 5 vídeos.
+   Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
    1.852.760 vistas en 28 días con 26 vídeos y sus Shorts más vistos son escaleras de 10 con la dificultad en el
    título: «Can You Guess These 10 Football Players by Picture?» (5-oct-2026, 462,94 K), «Can You Guess All 10
    Football Legends?» (7-nov, 341,92 K), «Guess 10 Flags From EASY to IMPOSSIBLE» (28-oct, 255,75 K)
@@ -47,7 +48,8 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    «Cuánto tarda cada signo en superar a su ex» (18-dic) 173.134, frente a mediana 46.003 en 6 vídeos; aviso: son
    rankings de signos del zodiaco, no preguntas de trivia. Metricool, 16–22 dic (leído el 23-dic-2026): el reto
    musical, 83.452 (mediana 10.507); «¿Que signo es más mentiroso?», 476.408 vistas y 587 comentarios (mediana
-   43.005). Otro formato sin respuesta correcta, «elige un botón» (test de suerte): The Quiz Show, «Choose One Button»
+   43.005). Metricool, 17–23 dic (leído el 24-dic-2026): «¿Que signo es más mentiroso?», 621.430 vistas y 817
+   comentarios (mediana 30.855 en 7 vídeos); «¡ELIGE UN BOTÓN!» de PlayQuiz (21-dic), 11.778, igual a su mediana. Otro formato sin respuesta correcta, «elige un botón» (test de suerte): The Quiz Show, «Choose One Button»
    (23-ene-2026), 6,84 M, su vídeo más visto (https://vidiq.com/youtube-stats/channel/@thequizshow/, 23-oct-2026);
    Chiko Quiz, «Elige un botón...!» (18-jun-2026), 859,14 K
    (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, 23-dic-2026); en PlayQuiz (21-dic) solo 8.544, bajo
@@ -67,6 +69,15 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
 8. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
    Cristian el 19-dic-2026) · evidencia: ninguna medida todavía; base de 0,4 usuarios activos al día en la app (13–19 dic) ·
    esfuerzo bajo (la herramienta ya lo hace) · estado: `en prueba` (P3 del BRIEF, 23-dic → 5-ene).
+9. **Pregunta en imagen o álbum en la página de Facebook** (además de los reels) · una publicación de imagen con una
+   pregunta y sus opciones, o un álbum de 3 imágenes con la respuesta en la última · evidencia (24-dic-2026): en páginas
+   de 1–5 K seguidores, visualizaciones medias por publicación en 2025: álbum 85, estado 60, imagen 60, enlace 20,
+   reel 10 (Socialinsider, 24.958.754 publicaciones de unas 139.000 páginas de marca, ene-2025 a sep-2026;
+   https://www.socialinsider.io/es/social-media-benchmarks/facebook; son marcas, no trivia). En Preguntados (Facebook,
+   Metricool, leído el 22-dic-2026), la publicación del 15-dic con un reto de 5 anagramas y «Te leemos en comentarios»
+   tuvo 159 reacciones, 65 comentarios y 4 compartidos (una publicación, página de 7,36 M: sin mediana). Sin cifras
+   propias: nuestra página solo publica reels · adaptación: imagen con el diseño del juego y una pregunta del banco;
+   es texto público nuevo, así que necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
 
 ## Probadas o descartadas
 
