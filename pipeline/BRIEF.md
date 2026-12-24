@@ -356,3 +356,23 @@ al día y 5 usuarios activos al día en la app.
   (7) Uptodown: Cristian puso la contraseña el 23-dic (cuenta registrada a las 16:10). Hoy la consola sigue pidiendo
   inicio de sesión y la petición de las 13:40 quedó sin respuesta (Nochebuena): no se insiste hoy; la subida de la app
   queda para cuando inicie sesión.
+- 2026-12-24, noche (Cristian y Claude, en el chat):
+  (1) Cristian: «un clip con una pregunta y ya está es banal»; quiere un gancho muy creativo y, después, la llamada a la
+  web. Vio el prototipo «la discusión del grupo de la familia» (chat del tío Paco y Lucía, «¿Quién tiene razón?» y
+  revancha en yosoylisto.es) y lo aprobó: «Ok, hazlos lo más diferentes y lo más interesantes posible».
+  (2) Decisión de Claude: la franja de las 10:00 pasa a ser la del clip creativo, con un formato distinto cada día y el
+  final hacia yosoylisto.es. 25-dic: `ysl-chat-20261225.mp4` (sustituye al clip del belén). 26-dic:
+  `ysl-resumen-20261226.mp4`, «Tu 2026 en discusiones familiares» (sustituye al de los Reyes Magos, que queda sin
+  publicar). Los dos están cambiados en Metricool (TikTok y YouTube), en `days/` y en `clips.csv`, con la etiqueta
+  `C1-creativo`.
+  (3) La fábrica NO cambia todavía: sigue haciendo sus tres clips como dice el RUNBOOK, el de las 10:00 incluido.
+  Mientras los formatos creativos no estén en `pipeline.tgz`, Claude sustituye el clip de las 10:00 en la ronda de las
+  13:30 (Metricool, `days/` y `clips.csv`).
+  (4) P2 queda cerrada sin lectura: comparaba dos variantes del clip de una pregunta, el formato que se deja en la
+  franja de las 10:00. Analista: no la leas. Los clips `C1-creativo` se comparan con los otros dos clips del mismo día
+  por me gusta, comentarios y compartidos (en TikTok los tres clips de un día tienen casi las mismas vistas: miden la
+  tanda del día, no el clip), y se apunta si ese día hay jugadores. P1 y P3 siguen como están.
+  (5) Formatos en cola, uno nuevo por día mientras haya: examen de primaria corregido en rojo, buscador que se
+  autocompleta, carta a los Reyes Magos (3–5 ene), «para el vídeo» y sketch de las mascotas (los chistes, con
+  Cristian). Las plantillas de los dos primeros clips están en el espacio de trabajo de Claude (`chatclip/chat.html` y
+  `chatclip/resumen.html`), pendientes de pasar a `pipeline.tgz`.
