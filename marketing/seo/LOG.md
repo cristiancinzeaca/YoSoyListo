@@ -61,3 +61,21 @@
   CrazyGames (rechazó el juego), Kongregate (sin envíos abiertos) ni AlternativeTo (solo apps en inglés, enlaces nofollow).
   Correos de diciembre a webs españolas: 20 enviados (4 listas de «trivial gratis», 9 blogs de familia y de profes, 7 redacciones);
   2 respuestas (Aprendiendo con Julia ofrece colaboración de pago, 40–90 €; otro blog está inactivo) y 1 devuelto.
+
+- 2026-12-24 (revisión semanal): Search Console 28 d (25-nov → 22-dic): **112 impresiones, 2 clics** (CTR 1,8 %, pos. media 55,7).
+  Palabras objetivo: «trivial» sin datos · «trivial online» **3 impr. pos. 68,7** (primera vez con datos) · «trivial online gratis» sin datos ·
+  «trivia» sin datos · «trivia online» **1 impr. pos. 85** (primera vez con datos). Cercanas: «jugar trivial online» 4 impr. pos. 64,5 ·
+  «jugar al trivial pursuit online» 4 · 61 · «preguntas trivial» 3 · 52 · «trivial en linea» 2 · 61,5 · «trivial gratis online» 42 ·
+  «jugar gratis al trivial» 44 · «juego trivial online gratis» 45 · «jugar trivia» 76 · «solo trivial» 3 impr. 76,7.
+  Otras: «yo soy listo» 1 clic pos. 5 · «100 preguntas cultura general» 6 impr. pos. 38,8 · «preguntas y respuestas» 4 · 44,5 ·
+  «10 preguntas con respuesta» 3 · 52,7 · «preguntas con opciones» 3 · 61,7 · «preguntas con opciones y respuestas» 2 · 67 ·
+  «100 preguntas de cultura general y sus respuestas» 3 · 54 · «100 preguntas cultura general españa» 2 · 45,5. (Rareza: «escort» 2 impr. pos. 2.)
+  Páginas: portada 49 impr. pos. 57,7 (2 clics) · /preguntas/general 25 · 53,3 · /preguntas/100-preguntas-de-cultura-general 21 · 48 ·
+  /preguntas 8 · 55,3 · /actualidad/bodegas-ysios-… 7 · 77,9 · /preguntas/navidad 1 · 4 · /actualidad/guia-michelin-… 1 · 79.
+  Ninguna página con media en pos. 5-30; la portada se tocó el 23-dic, así que se mejoran las dos siguientes para las consultas
+  «preguntas y respuestas» y «preguntas con opciones» (las páginas ya muestran cuatro opciones por pregunta):
+  /preguntas/general (título «Preguntas y respuestas de cultura general, con opciones», descripción e intro con «cuatro opciones») y
+  /preguntas/100-preguntas-de-cultura-general (descripción e intro con «cuatro opciones»).
+  Inspección de URL (24-dic): portada indexada → indexación solicitada OK (cambió el 23-dic). «Descubierta, sin indexar» → indexación
+  solicitada OK: /preguntas/trivial-de-peliculas-de-navidad, /preguntas/trivial-de-navidad-en-el-mundo,
+  /actualidad/loteria-de-navidad-2026-historia-del-sorteo y /actualidad/solsticio-de-invierno-2026-dia-mas-corto.

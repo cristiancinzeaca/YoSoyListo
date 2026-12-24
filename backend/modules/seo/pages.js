@@ -9,10 +9,10 @@ const DIR = path.join(__dirname, '..', '..', 'db', 'questions');
 const CATS = {
   general: {
     name: 'Cultura general',
-    title: 'Preguntas de cultura general con respuestas',
-    desc: 'Preguntas y respuestas de cultura general para un trivial: fáciles, medias y difíciles, con la solución de cada una.',
+    title: 'Preguntas y respuestas de cultura general, con opciones',
+    desc: 'Preguntas y respuestas de cultura general con cuatro opciones para un trivial: fáciles, medias y difíciles, con la solución de cada una.',
     intro:
-      'Preguntas de cultura general con sus respuestas, listas para jugar al trivial en casa, en clase o con amigos: costumbres, animales, idiomas, marcas, fiestas, números y curiosidades del día a día. Empiezan por las preguntas fáciles y terminan con las difíciles, así que sirven para cualquier edad. Toca «Ver respuesta» para comprobar si has acertado.',
+      'Preguntas de cultura general con cuatro opciones y su respuesta, listas para jugar al trivial en casa, en clase o con amigos: costumbres, animales, idiomas, marcas, fiestas, números y curiosidades del día a día. Empiezan por las preguntas fáciles y terminan con las difíciles, así que sirven para cualquier edad. Toca «Ver respuesta» para comprobar si has acertado.',
   },
   historia: {
     name: 'Historia',
@@ -291,9 +291,9 @@ const pick100 = new Set();
 THEMES['100-preguntas-de-cultura-general'] = {
   name: '100 preguntas',
   title: '100 preguntas de cultura general con respuestas',
-  desc: '100 preguntas de cultura general y sus respuestas, de fáciles a difíciles: historia de España y del mundo, geografía, ciencia, arte, deportes y curiosidades.',
+  desc: '100 preguntas de cultura general y sus respuestas, con cuatro opciones y de fáciles a difíciles: historia de España y del mundo, geografía, ciencia, arte y deportes.',
   intro:
-    'Aquí tienes 100 preguntas de cultura general con sus respuestas, mezclando todas las categorías: historia de España y del mundo, geografía, ciencia, arte y literatura, deportes y curiosidades. Van de más fáciles a más difíciles, así que sirven tanto para un trivial en familia como para medir tu nivel. Apunta cuántas aciertas y, al final, compara tu resultado con el de tus amigos.',
+    'Aquí tienes 100 preguntas de cultura general con sus respuestas y cuatro opciones en cada una, mezclando todas las categorías: historia de España y del mundo, geografía, ciencia, arte y literatura, deportes y curiosidades. Van de más fáciles a más difíciles, así que sirven tanto para un trivial en familia como para medir tu nivel. Apunta cuántas aciertas y, al final, compara tu resultado con el de tus amigos.',
   filter: (q) => pick100.has(q.text),
 };
 const MIN_THEME = 20;
