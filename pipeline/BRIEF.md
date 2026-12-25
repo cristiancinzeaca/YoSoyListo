@@ -396,3 +396,31 @@ al día y 5 usuarios activos al día en la app.
   (7) Formatos creativos en cola: buscador que se autocompleta (28-dic), «para el vídeo» (29-dic), carta a los Reyes
   Magos (3–5 ene) y sketch de las mascotas (con Cristian). Plantillas hechas: `chatclip/chat.html`, `resumen.html` y
   `examen.html` (espacio de trabajo de Claude).
+- 2026-12-25, tarde (Cristian y Claude, en el chat):
+  (1) Cristian, a las 19:28: «Quiero que sustituyas todos los clips por variedades de clips creativos», «con buen
+  gancho y lo más creativo posible; no tiene que tener una relación directa con nuestra web». Desde el 26-dic las tres
+  franjas (10:00, 14:00 y 18:30) y el reel de Facebook de las 14:00 son clips creativos, de formatos distintos dentro
+  del mismo día. Lo único fijo es la tarjeta final corta hacia yosoylisto.es.
+  (2) 26-dic, hecho: a las 14:00 `ysl-chat-20261226.mp4` (el tío Paco: «solo usamos el 10 % del cerebro»; TikTok,
+  YouTube y el reel de Facebook) y a las 18:30 `ysl-pausa-20261226.mp4` («Para el vídeo en el país con más pirámides»:
+  ruleta de banderas, respuesta Sudán). Cambiados en Metricool, `days/` y `clips.csv`. Los dos gameplays de la fábrica
+  para ese día quedan sin publicar.
+  (3) Siguiente: en la ronda del 26-dic se sustituyen los clips del 27-dic de las 14:00 (y su reel de Facebook) y de las
+  18:30; en la del 27-dic, los tres del 28-dic.
+  (4) La fábrica sigue sin cambios, como reserva: hace sus tres clips del molde antiguo y los programa, y Claude los
+  sustituye en la ronda diaria. Así ningún día baja de 2 clips aunque falle una sustitución. Fábrica: no cambies nada
+  por esta entrada. El paso siguiente es llevar los formatos creativos a `pipeline.tgz` y al RUNBOOK para que la
+  fábrica los haga sola.
+  (5) Pruebas. P1 y P3 quedan cerradas sin lectura desde el 26-dic: ya no hay gameplay ni pregunta que comparar, y el
+  final de Android se va con los clips antiguos. C1 ya no puede comparar el clip creativo con los otros del mismo día;
+  pasa a compararse con el periodo anterior: reacciones por clip en TikTok (me gusta + comentarios + compartidos) de
+  los clips creativos frente a las del 12 al 23-dic (36 clips, 159 reacciones: 4,4 por clip), y jugadores por día.
+  Mismo umbral y misma fecha: 3 veces esa media (13,3 por clip) o 5 jugadores nuevos en la semana del 26-dic al 1-ene;
+  se lee el 4-ene-2027. Es una comparación más débil (los días no son iguales: fiestas). Analista: no leas P1 ni P3;
+  apunta cada día las reacciones de los tres clips y los jugadores.
+  (6) Plantillas hechas (espacio de trabajo de Claude, `chatclip/`): `chat.html`, `resumen.html`, `examen.html` y
+  `pausa.html`, y el mezclador genérico `mixg.py`. En cola: «tres titulares, solo uno es verdad» (28-dic, Inocentes),
+  buscador que se autocompleta, «¿qué pesa más?», carta a los Reyes Magos (3–5 ene) y sketch de las mascotas (con
+  Cristian).
+  (7) Facebook: los reels de la serie «3 preguntas» (10:30 y 20:30, programados en Facebook hasta el 5-ene) siguen
+  como estaban. Cambiarlos supone borrar publicaciones programadas: se le pregunta a Cristian.
