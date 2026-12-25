@@ -376,3 +376,23 @@ al día y 5 usuarios activos al día en la app.
   autocompleta, carta a los Reyes Magos (3–5 ene), «para el vídeo» y sketch de las mascotas (los chistes, con
   Cristian). Las plantillas de los dos primeros clips están en el espacio de trabajo de Claude (`chatclip/chat.html` y
   `chatclip/resumen.html`), pendientes de pasar a `pipeline.tgz`.
+- 2026-12-25 (decisiones de Claude, ronda de las 13:30):
+  (1) Tareas de la noche, bien: Analista (24-dic), fábrica (clips del 27-dic) y Explorador (25-dic). Programación del
+  25 al 27-dic completa (TikTok 9, YouTube 9, Facebook 3).
+  (2) Clips del 27-dic de la fábrica, revisados: el Duelo de las 14:00 («¿El elefante, rey de la selva?», 24,9 s) y la
+  pregunta de las 18:30 («¿Cuál es el planeta más caliente del sistema solar?», directo, 12,9 s) están bien (primer
+  fotograma útil, final de Android, nada delata la respuesta). El de las 10:00 (pregunta de los Inocentes) se sustituye
+  por el clip creativo del día, `ysl-examen-20261227.mp4`, «El examen de Dani (8 años)»: un control de Conocimiento del
+  Medio corregido en rojo, pregunta para quien mira (capital de Australia) y final hacia yosoylisto.es. Cambiado en
+  Metricool, `days/` y `clips.csv` (`C1-creativo`).
+  (3) Primer clip creativo, publicado hoy a las 10:00 (el chat de la familia). En YouTube, 0 vistas a las tres horas y
+  media, igual que los 5 Shorts anteriores (0 · 0 · 0 · 2 · 0): el canal no recibe reparto con ningún formato, así que
+  ahí el problema no es el clip. La decisión sobre YouTube sigue para el 30-dic. En TikTok, Metricool aún no da la
+  cifra (se lee mañana). Web: 0 visitantes hoy hasta las 13:32.
+  (4) TikTok, 24-dic (una noche): 153 · 249 · 135; seguidores 373. Facebook: 447–460 vistas de reels al día;
+  seguidores 1.995. Grupos del 24-dic: se ven 2 de las 3 publicaciones (falta la de «Españoles en Londres»).
+  (5) Jugadores: 3 el 24-dic (una partida de Conquista) y 0 hoy hasta las 13:32.
+  (6) Uptodown: la consola sigue pidiendo inicio de sesión. No se insiste.
+  (7) Formatos creativos en cola: buscador que se autocompleta (28-dic), «para el vídeo» (29-dic), carta a los Reyes
+  Magos (3–5 ene) y sketch de las mascotas (con Cristian). Plantillas hechas: `chatclip/chat.html`, `resumen.html` y
+  `examen.html` (espacio de trabajo de Claude).
