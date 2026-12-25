@@ -2,7 +2,7 @@
 
 Cristian lo pidió el 11-dic-2026 (y el 12-dic pidió seguir más allá del 6 de enero): cada día, en TikTok y YouTube Shorts (vía Metricool), 3 clips:
 **10:00** clip de pregunta (trivia) · **14:00** clip de gameplay con comentario (fallos graciosos) · **18:30** clip de pregunta.
-Además, desde el día 23-dic-2026, **un reel al día en la página de Facebook** con uno de esos clips (sección 3, paso 3).
+Además, **tres reels al día en la página de Facebook** con esos mismos clips, a las 10:30, 14:00 y 20:30 (sección 3, paso 3; uno al día hasta los clips del 27-dic-2026).
 Cada ejecución prepara el **día D+2** (fecha de hoy en Europe/Madrid + 2 días). Si en Metricool ya hay posts ese día a esas horas, no dupliques: haz solo lo que falte.
 
 **Antes de empezar lee `pipeline/SISTEMA.md` y `pipeline/BRIEF.md`** (y mira `pipeline/IDEAS.md`). El BRIEF lo reescribe cada noche el Analista
@@ -114,24 +114,25 @@ fechas que diga el BRIEF, y **nunca en el clip +18** (ese mantiene su final y su
    - Con final «app de Android» (plantillas aprobadas el 19-dic-2026; solo si el BRIEF lo pide y nunca en +18):
      trivia → `<pregunta> 🤔 Comenta tu respuesta antes de que acabe el tiempo 👇\n\n¿Te atreves con más? Descarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n<tags> #yosoylisto`
      gameplay → `<gancho del clip> 😂 <una frase del modo> ¿Tú habrías acertado? 👇\n\nDescarga GRATIS la app Yo Soy Listo en Google Play 📲\n\n#trivial #fail #humor … #yosoylisto`
-3. **Página de Facebook: un reel al día a las 14:00** (decisión de Claude del 20-dic-2026; Cristian pidió el 19-dic que
-   Facebook lleve los mismos clips). Qué clip: el de gameplay de las 14:00; el día que ese clip sea +18, el de pregunta
-   de las 10:00. Va como **post aparte, solo de Facebook**, para que un fallo de Facebook no toque TikTok ni YouTube:
+3. **Página de Facebook: tres reels al día, a las 10:30, 14:00 y 20:30** (Cristian pidió el 19-dic-2026 que Facebook
+   lleve los mismos clips, y el 25-dic que sustituyan a la serie de 3 preguntas; vale desde los clips del 28-dic-2026).
+   Qué clips: a las 10:30 el de las 10:00, a las 14:00 el de las 14:00 y a las 20:30 el de las 18:30 de ese día. El día
+   que el clip de las 14:00 sea +18, ese reel no se programa y la página lleva dos (10:30 y 20:30). Cada reel va como
+   **post aparte, solo de Facebook**, para que un fallo de Facebook no toque TikTok ni YouTube:
    `createScheduledPost` con `providers: [{"network":"facebook"}]`, `facebookData: {"type":"REEL"}`, el mismo `media` y
-   el mismo `text` que el post de TikTok de ese clip, a las 14:00 de D, sin `tiktokData` ni `youtubeData`. Como `media`
+   el mismo `text` que el post de TikTok de ese clip, a su hora de D, sin `tiktokData` ni `youtubeData`. Como `media`
    vale la URL de raw.githubusercontent del mp4 o la `static.metricool.com/…` que devuelve el post de TikTok.
-   Forma comprobada el 20-dic-2026 (salió como reel de la página: https://facebook.com/reel/1891407505215837):
+   Forma comprobada el 20-dic-2026 (salió como reel de la página: https://facebook.com/reel/1891407505215837); cambia
+   solo la hora (`10:30:00`, `14:00:00` o `20:30:00`):
    `{"autoPublish":true,"descendants":[],"draft":false,"firstCommentText":"","hasNotReadNotes":false,"media":["<url del mp4>"],"mediaAltText":[],"providers":[{"network":"facebook"}],"publicationDate":{"dateTime":"<D>T14:00:00","timezone":"Europe/Madrid"},"shortener":false,"text":"<texto de TikTok>","facebookData":{"type":"REEL"}}`
-   Al mirar qué hay ya programado el día D, fíjate en los proveedores: el post de TikTok + YouTube de las 14:00 y el reel
-   de Facebook de las 14:00 son dos posts distintos. Si ese día ya hay un post de Facebook a las 14:00, no lo dupliques.
+   Al mirar qué hay ya programado el día D, fíjate en los proveedores: el post de TikTok + YouTube y el reel de Facebook
+   son posts distintos. Si ese día ya hay un post de Facebook a esa hora, no lo dupliques.
    Si falla, reinténtalo una sola vez y dilo en el mensaje final. Este paso no choca con la norma de «no cambiar las
-   plataformas»: esa norma impide que las cambie el BRIEF, y este paso es parte del RUNBOOK. Nunca un clip +18 en la página. Hasta el 5-ene-2027 la página lleva además 2 reels diarios de la serie
-   de 3 preguntas (10:30 y 20:30, programados en Meta Business Suite): no los toques. Con este reel la página queda en
-   3 al día, el máximo que admite Cristian.
-   **Desde los clips del 6-ene-2027** (decisión de Claude del 23-dic-2026): la serie de 3 preguntas se acaba el 5-ene y la página pasa a
-   llevar los clips de la fábrica: **tres reels al día, a las 10:30, 14:00 y 20:30**, con los clips de las 10:00, las 14:00 y las 18:30 de
-   ese día, cada uno como post aparte solo de Facebook, con la forma de arriba y el `text` de su post de TikTok. El día que el gameplay
-   de las 14:00 sea +18, ese reel no se programa y la página lleva dos (10:30 y 20:30). Para D anterior al 6-ene no cambia nada.
+   plataformas»: esa norma impide que las cambie el BRIEF, y este paso es parte del RUNBOOK. Nunca un clip +18 en la página.
+   La serie de 3 preguntas (10:30 y 20:30, programada en Meta Business Suite hasta el 5-ene-2027) se retiró el
+   25-dic-2026: sus 22 reels del 26-dic al 5-ene están en Borradores de Meta Business Suite y en «Programadas» salen con
+   la marca «Publicarea nu a reușit» (no se publican). No los reprogrames ni los borres. Con tres reels la página queda
+   en 3 al día, el máximo que admite Cristian.
 4. Al final, mensaje breve en rumano para Cristian: qué se programó para D (horas + títulos) y cualquier problema.
 
 ## Reglas

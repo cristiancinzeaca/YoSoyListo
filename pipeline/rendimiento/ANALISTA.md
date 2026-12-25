@@ -22,8 +22,10 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
      09:30 y 19:30 UTC; programada aparte en Meta Business Suite hasta el 5-ene-2027; su texto lleva «🎮 Juega gratis:
      yosoylisto.es») y el **clip de la fábrica** (uno al día a las 14:00 de Madrid desde el 21-dic-2026, más uno suelto
      el 20-dic a las 18:58; es uno de los clips de `clips.csv` de ese día: reconócelo por el texto). Base de la serie
-     (6–20 dic, n=29): mediana 201 vistas por reel (48–274) y 2 s vistos de media. Si no devuelve filas, escribe
-     «Facebook sin dato» y sigue.
+     (6–20 dic, n=29): mediana 201 vistas por reel (48–274) y 2 s vistos de media. Desde el 26-dic-2026 ya no hay serie (se retiró el
+     25-dic): la página lleva tres reels al día (10:30, 14:00 y 20:30 de Madrid = 09:30, 13:00 y 19:30 UTC), que son los
+     tres clips de `clips.csv` de ese día; léelos como clips y usa la serie solo como base de comparación. Si no
+     devuelve filas, escribe «Facebook sin dato» y sigue.
    - `getScheduledPosts` de ayer y hoy: estado de cada publicación en cada red. Si algo falló o falta, va arriba del todo.
 2. **Railway** (proyecto `b5938217-6652-4b7f-b3c8-7c369d2d1c08`, herramienta `railql-query`, últimas 48 h,
    `stepSeconds` 86400). Cuenta IPs distintas por día y descarta las de Cristian (empiezan por `79.112.` a `79.117.`):
@@ -39,8 +41,8 @@ Lee primero `pipeline/SISTEMA.md` (reglas comunes).
    Facebook, si ese clip fue a la página, con sus segundos vistos), me gusta, comentarios, compartidos y, en YouTube, porcentaje visto (duración media
    vista / duración). Une Metricool con
    `clips.csv` por fecha y hora (en invierno 10:00 ≈ 09:0x UTC, 14:00 ≈ 13:0x UTC, 18:30 ≈ 17:3x UTC).
-   Debajo de la tabla, una línea de Facebook: mediana de vistas y de segundos vistos de los reels de la serie y de los
-   clips de la fábrica de los últimos 7 días, cada una con su n. Con eso decide Claude qué va a la página desde el 6-ene.
+   Debajo de la tabla, una línea de Facebook: mediana de vistas y de segundos vistos de los reels de la serie (hasta el
+   25-dic) y de los clips del día de los últimos 7 días, cada una con su n.
 3. Añade a `metrics.csv` la fila de AYER (día completo): `fecha,tt_seguidores,yt_suscriptores,yt_vistas_dia,jugadores,
    app_android,fb_seguidores,notas` (`fb_seguidores` = `FBEV17` de ese día). Si la fila de ayer ya existe, complétala en vez de añadir otra (una sola fila por fecha).
    No reescribas filas anteriores salvo para completar datos de YouTube que llegaron tarde.

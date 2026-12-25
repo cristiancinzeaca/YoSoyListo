@@ -6,9 +6,9 @@ tienen seguidores ni alcance, así que primero hay que ganar alcance. Se mantien
 (como mucho se podría bajar a 2, y en TikTok se quedan 3).
 
 Decisiones del 19-dic-2026 por la tarde: (1) Facebook se trata igual que TikTok y YouTube: competencia, medición y los
-mismos clips. La página de Facebook está conectada a Metricool desde el 20-dic-2026: lleva 2 reels diarios programados
-aparte (serie de 3 preguntas, hasta el 5-ene-2027) más un clip de la fábrica al día (RUNBOOK, sección 3, paso 3), y
-siguen los vídeos en grupos. (2) Aprobado el final «app de Android» para los
+mismos clips. La página de Facebook está conectada a Metricool desde el 20-dic-2026: llevó hasta el 25-dic-2026 2 reels diarios
+programados aparte (serie de 3 preguntas, en Meta Business Suite) más un clip de la fábrica; desde el 26-dic lleva tres
+reels al día con los clips del día, por Metricool (RUNBOOK, sección 3, paso 3), y siguen los vídeos en grupos. (2) Aprobado el final «app de Android» para los
 clips (RUNBOOK, sección 2b), que se usa cuando lo indica el BRIEF.
 
 Decisión de Cristian del 20-dic-2026: las actividades informan a Claude en el chat y **Claude toma las decisiones

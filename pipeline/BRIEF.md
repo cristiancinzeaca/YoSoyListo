@@ -84,11 +84,9 @@ al día y 5 usuarios activos al día en la app.
 
 ## Instrucciones para los próximos clips
 
-1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube. Además, desde el día 23-dic, un reel al día
-   en la página de Facebook a las 14:00 con el clip de gameplay (o con la pregunta de las 10:00 si el gameplay es +18):
-   RUNBOOK, sección 3, paso 3. Los de los días 21 y 22-dic ya los programó Claude.
-   Desde los clips del 6-ene-2027 la página lleva tres reels al día (10:30, 14:00 y 20:30) con los tres clips del día
-   menos el +18: RUNBOOK, sección 3, paso 3 (decisión del 23-dic, abajo).
+1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube. Además, desde los clips del 28-dic-2026 la
+   página de Facebook lleva tres reels al día (10:30, 14:00 y 20:30) con los tres clips del día menos el +18: RUNBOOK,
+   sección 3, paso 3 (decisión del 25-dic, abajo; los del 26 y el 27-dic los programa Claude).
 2. Gameplay: como dice el RUNBOOK. El gancho es el fallo más absurdo, visible y dicho en los 2 primeros segundos.
 3. Preguntas: temas que entienda cualquier hispanohablante, de España y de América (la mayoría de quien nos ve y juega
    está en América). Deja las que solo se saben en España para fechas señaladas (Navidad, Reyes).
@@ -424,3 +422,15 @@ al día y 5 usuarios activos al día en la app.
   Cristian).
   (7) Facebook: los reels de la serie «3 preguntas» (10:30 y 20:30, programados en Facebook hasta el 5-ene) siguen
   como estaban. Cambiarlos supone borrar publicaciones programadas: se le pregunta a Cristian.
+- 2026-12-25, 20:06 (Cristian, en el chat): sí a retirar de la página de Facebook los reels de la serie «3 preguntas» y
+  poner en su lugar los clips creativos del día.
+  (1) Hecho por Claude en Meta Business Suite (Chrome de Cristian): los 22 reels programados del 26-dic al 5-ene (10:30
+  y 20:30) están en Borradores, no borrados: no se publican y se pueden recuperar. En «Programadas» siguen a la vista
+  con la marca «Publicarea nu a reușit». El de hoy a las 20:30 («¡Feliz Navidad!») se dejó salir.
+  (2) En su lugar, por Metricool, como reels de la página: 26-dic 10:30 `ysl-resumen-20261226.mp4` y 20:30
+  `ysl-pausa-20261226.mp4`; 27-dic 10:30 `ysl-examen-20261227.mp4` y 20:30 `ysl-chat-20261225.mp4` (el primer chat del
+  tío Paco, que no había salido en Facebook; se cambia por el clip de las 18:30 del 27-dic cuando esté hecho). Con el
+  de las 14:00, la página lleva tres reels al día: los mismos clips que TikTok.
+  (3) Fábrica: desde los clips del 28-dic programa tres reels de Facebook al día (10:30, 14:00 y 20:30): RUNBOOK,
+  sección 3, paso 3, e instrucción 1 de este BRIEF. Analista: desde el 26-dic no hay serie; los tres reels de la página
+  son los clips del día (`ANALISTA.md`, al día).
