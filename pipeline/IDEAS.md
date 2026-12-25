@@ -10,12 +10,12 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
 
 1. **Más gameplay con fallos** · segundo clip diario de partida real con fallos absurdos · evidencia propia: en YouTube
    Shorts gameplay 1.170 / 1.199 / 1.171 / 246 vistas frente a mediana 71 de las preguntas (10–16 dic) · ya sabemos
-   hacerlo · esfuerzo bajo · estado: `en prueba` (P1 del BRIEF, 22-dic → 4-ene).
+   hacerlo · esfuerzo bajo · estado: `probada: sin resultado` (P1 del BRIEF, cerrada sin lectura el 25-dic-2026: todas las franjas pasan a clips creativos; 1 clip por grupo a dos noches, 248 frente a 254 en TikTok).
 2. **Pregunta corta y con la pregunta en pantalla desde el primer fotograma** (estilo `directo`) · el clip de pregunta
    empieza ya con la pregunta y las opciones (sin destello ni cartel de gancho) y acaba poco después de la respuesta
    (12–16 s) en lugar de 10 s de promoción · evidencia propia: duración media vista 3–9 s en YouTube; la respuesta sale
    en el segundo 8 de 18,6; en el feed de Shorts el 62,7 % deslizó · la herramienta existe desde el 21-dic-2026
-   (`"estilo":"directo"`, RUNBOOK sección 2) · estado: `en prueba` (P2 del BRIEF, 24-dic → 5-ene).
+   (`"estilo":"directo"`, RUNBOOK sección 2) · estado: `probada: sin resultado` (P2 del BRIEF, cerrada sin lectura el 24-dic-2026: la franja de las 10:00 pasa al clip creativo).
 3. (descartada el 23-dic-2026: «La pregunta como título», abajo en «Probadas o descartadas»).
 4. **Escalera de 3 preguntas** («¿aciertas las 3?», de fácil a difícil, con marcador) para que haya motivo de ver hasta
    el final y de comentar la puntuación · evidencia (indirecta, vídeo largo, una cuenta): en Dosis de Cultura los tests
@@ -75,7 +75,7 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
 8. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
    Cristian el 19-dic-2026) · evidencia: ninguna medida todavía; base de 0,4 usuarios activos al día en la app (13–19 dic) ·
-   esfuerzo bajo (la herramienta ya lo hace) · estado: `en prueba` (P3 del BRIEF, 23-dic → 5-ene).
+   esfuerzo bajo (la herramienta ya lo hace) · estado: `probada: sin resultado` (P3 del BRIEF, cerrada sin lectura el 25-dic-2026: el final de Android se va con los clips antiguos; 23, 24 y 25-dic, 0 usuarios activos en la app).
 9. **Pregunta en imagen o álbum en la página de Facebook** (además de los reels) · una publicación de imagen con una
    pregunta y sus opciones, o un álbum de 3 imágenes con la respuesta en la última · evidencia (24-dic-2026): en páginas
    de 1–5 K seguidores, visualizaciones medias por publicación en 2025: álbum 85, estado 60, imagen 60, enlace 20,
