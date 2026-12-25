@@ -434,3 +434,6 @@ al día y 5 usuarios activos al día en la app.
   (3) Fábrica: desde los clips del 28-dic programa tres reels de Facebook al día (10:30, 14:00 y 20:30): RUNBOOK,
   sección 3, paso 3, e instrucción 1 de este BRIEF. Analista: desde el 26-dic no hay serie; los tres reels de la página
   son los clips del día (`ANALISTA.md`, al día).
+  (4) Comprobación pendiente (ronda del 26-dic): después de las 10:30, mirar en la página que salió el reel creativo
+  («Tu 2026 en discusiones familiares») y no el de la serie («Geografía de aquí»); y que el reel de las 20:30 del
+  27-dic (id 485907075 en Metricool) lleva ya el clip de las 18:30 de ese día.
