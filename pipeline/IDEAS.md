@@ -32,6 +32,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    dos son ya atípicos ×3 en PlayQuiz, 43.746 y 46.678 vistas (https://www.youtube.com/watch?v=ruwfFWXGKRk) frente a
    mediana 12.017 en 8 vídeos. Metricool, 16–22 dic (leído el 23-dic-2026): 66.215 y 47.725 frente a mediana 10.507
    en 7 vídeos. Metricool, 17–23 dic (leído el 24-dic-2026): 82.433 y 52.600 frente a mediana 11.778 en 5 vídeos.
+   Metricool, 18–25 dic (leído el 25-dic-2026): 96.826 frente a mediana 12.666 en 5 vídeos (el de 50 preguntas sale
+   de la ventana). En TikTok lo largo se ve más: mediana de 1.274 vistas en vídeos de 0–15 s y 1.000 en 15–30 s
+   frente a 2.200 en 30–60 s y 7.200 en 60–90 s (Socialinsider, 8.000.795 vídeos de marcas, ene–jun 2026;
+   https://www.socialinsider.io/blog/how-long-are-tiktok-videos/, leído el 25-dic-2026; marcas, no trivia; correlación).
    Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
    1.852.760 vistas en 28 días con 26 vídeos y sus Shorts más vistos son escaleras de 10 con la dificultad en el
    título: «Can You Guess These 10 Football Players by Picture?» (5-oct-2026, 462,94 K), «Can You Guess All 10
@@ -49,7 +53,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    rankings de signos del zodiaco, no preguntas de trivia. Metricool, 16–22 dic (leído el 23-dic-2026): el reto
    musical, 83.452 (mediana 10.507); «¿Que signo es más mentiroso?», 476.408 vistas y 587 comentarios (mediana
    43.005). Metricool, 17–23 dic (leído el 24-dic-2026): «¿Que signo es más mentiroso?», 621.430 vistas y 817
-   comentarios (mediana 30.855 en 7 vídeos); «¡ELIGE UN BOTÓN!» de PlayQuiz (21-dic), 11.778, igual a su mediana. Otro formato sin respuesta correcta, «elige un botón» (test de suerte): The Quiz Show, «Choose One Button»
+   comentarios (mediana 30.855 en 7 vídeos); «¡ELIGE UN BOTÓN!» de PlayQuiz (21-dic), 11.778, igual a su mediana. En TikTok, una
+   pregunta en el texto da un 26 % más de comentarios y pedir el comentario, un 14 % más; pedir «me gusta», −60 %
+   (Estudio TikTok 2026 de Metricool, citado en https://metricool.com/es/algoritmo-tiktok/, leído el 25-dic-2026).
+   Otro formato sin respuesta correcta, «elige un botón» (test de suerte): The Quiz Show, «Choose One Button»
    (23-ene-2026), 6,84 M, su vídeo más visto (https://vidiq.com/youtube-stats/channel/@thequizshow/, 23-oct-2026);
    Chiko Quiz, «Elige un botón...!» (18-jun-2026), 859,14 K
    (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, 23-dic-2026); en PlayQuiz (21-dic) solo 8.544, bajo
