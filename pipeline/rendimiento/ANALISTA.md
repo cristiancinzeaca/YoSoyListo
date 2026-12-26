@@ -19,6 +19,12 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    Regla de formato: cada formato creativo (columna `modo` de `clips.csv`: chat, pausa, examen…) se juzga con sus 3
    primeros reels. Mediana de 5 s o más: se repite. 3 s o menos: se deja. Entre medias: 3 reels más. Dilo en la nota,
    formato por formato.
+   Público de la página de Facebook (Meta Business Suite, 26-dic-2026): 1.995 seguidores, España 86,9 %, mujeres
+   73 %, el 80 % con 45 años o más. El reel creativo del 26-dic (26,6 s) se vio 1 s de media a las 3 horas (242
+   vistas, 1 reproducción de 15 s). Desde el 28-dic, uno de los tres clips del día se hace para ese público (en
+   `clips.csv`, modo `refran` y los que lo sigan): léelo aparte y di si sus segundos se separan de los demás.
+   Claude lee además el tiempo medio por reel en Meta Business Suite en su ronda (mismo día, sin redondeo); si su
+   cifra y `FBRE13` no coinciden, apunta las dos.
 2. **Visitas reales a la web por día** (Railway, `http{service=YoSoyListo method=POST path=/api/visit} rollup count by
    src_ip, client_ua`, últimas 48 h): IP distintas, sin las de Cristian (79.112.–79.117.) y sin robots. Los de Meta
    salen de 31.13., 66.220., 69.63., 69.171., 129.134., 157.240. y 173.252., lleven el navegador que lleven. Di cuántas

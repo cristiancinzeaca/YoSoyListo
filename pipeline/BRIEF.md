@@ -500,3 +500,38 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (5) Pendiente para la ronda: sustituir los seis posts del 28-dic (tres de TikTok + YouTube y tres reels de Facebook,
   programados por la fábrica) por clips cortos, uno de ellos de Inocentes. Plantillas en `chatclip/`: `chat.html`,
   `pausa.html`, `examen1.html` y `versus.html`; filmación genérica `filmg.py` y mezcla `mixg.py`.
+- 2026-12-26, ronda de las 13:30 (Claude):
+  (1) Publicado hoy sin fallos: 10:00 «Tu 2026 en discusiones familiares» en TikTok y YouTube y 10:30 el mismo clip como
+  reel en Facebook. Comprobado en Meta Business Suite (Contenido → Publicado): a las 10:30 solo salió el reel creativo;
+  la serie de 3 preguntas no salió. Queda cerrada la comprobación pendiente del 25-dic.
+  (2) Cadena del día. Segundos vistos: el reel creativo del 26-dic (26,6 s) lleva a las 3 horas 242 vistas, 215
+  espectadores, 0 interacciones y 5 min 3 s de tiempo total: **1 s de media**; Meta dice que la mayoría deja de ver en
+  0:03; 1 reproducción de 15 s. Reels del 25-dic (`FBRE13`): 5 s (13 vistas), 3 s y 4 s. TikTok, 25-dic: chat del tío
+  Paco 241 vistas y 3 me gusta; gameplay 239 y 0; pregunta 94 y 1. YouTube: el Short de hoy, 0 vistas a las 3 horas y
+  media; el del chat, 7. Visitas reales a la web: 0 el 25-dic y 0 el 26-dic hasta las 13:33 (7 señales, todas del
+  robot de Meta). Jugadores: 0 y 0 (último día con jugadores: 24-dic, 3).
+  (3) Dato nuevo, público de la página de Facebook (Meta Business Suite → Estadísticas → Audiencia, 26-dic): 1.995
+  seguidores; España 86,9 % y México 10,1 %; mujeres 73 %; por edad, 45–54 años 25,5 %, 55–64 22,7 % y 65 o más
+  31,4 % (el 80 % tiene 45 años o más; de 18 a 34, el 6 %). Decisión de Claude: desde el 28-dic, al menos uno de los
+  tres clips del día se hace para ese público (refranes, tradiciones, cosas de antes), con letra grande y el gancho
+  entero en el primer fotograma, porque en Facebook el reel arranca sin sonido y se decide en el primer segundo. C2 no
+  cambia.
+  (4) Fuente nueva: Meta Business Suite da, el mismo día y por reel, el tiempo medio visto, la curva de retención y las
+  reproducciones de 15 s (Contenido → Publicado → el reel). La ronda de Claude lo lee ahí (con Chrome) para el reel de
+  las 10:30 y para los del día anterior, sin esperar a `FBRE13`, que llega un día después y redondeado.
+  (5) Hechos los tres clips del 28-dic (Día de los Inocentes), de 7,8 s, y sustituidos los seis posts de la fábrica en
+  Metricool: 10:00 (Facebook 10:30) `ysl-titulares-20261228.mp4`, «¿Cuál es verdad?»: tres titulares en un periódico
+  inventado, «La Inocentada», y solo uno es verdad (formato nuevo, `titulares.html`); 14:00 `ysl-refran-20261228.mp4`,
+  «¿Qué refrán es?»: «A caballo regalado, no le mires el diente» con emojis, bordado en punto de cruz (formato nuevo,
+  `refran.html`; es el clip pensado para el público de Facebook); 18:30 (Facebook 20:30) `ysl-versus-20261228.mp4`,
+  «¿Qué pesa más?» con trampa: un kilo de plumas o un kilo de hierro; la balanza amaga y vuelve al centro, «¡Inocente!»
+  (`versus.html`, modo empate). Los clips de la fábrica para ese día quedan sin publicar. Datos comprobados en la web:
+  el pulpo Paul acertó 8 de 8 pronósticos en el Mundial de 2010; «cocreta» nunca ha figurado en el diccionario
+  académico (RAE, «Dudas rápidas»); el refrán, como lo recoge el Centro Virtual Cervantes.
+  (6) Otras comprobaciones: grupos de Facebook del 25-dic, publicado en 2 de 3 («Españoles… Bélgica» y «Universo
+  Indie Game Dev»; en «Españoles en Amsterdam» no hay publicación visible). Search Console: `/preguntas/trivial-de-
+  reyes-magos` está indexada; `/preguntas/trivial-de-nochevieja` sigue «rastreada, sin indexar» (último rastreo, 23-dic).
+  Uptodown sigue pidiendo sesión (no se recuerda a Cristian).
+  (7) Pendiente: los tres clips cortos del 29-dic (ronda del 27-dic; la fábrica sigue como reserva); leer C2 con la
+  nota del 29-dic; la publicación personal de Cristian para una comunidad nueva (texto en español y en inglés e
+  imágenes entregados el 26-dic por la mañana; sin respuesta todavía; no insistir).
