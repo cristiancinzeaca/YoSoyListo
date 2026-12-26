@@ -451,3 +451,26 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (4) Comprobación pendiente (ronda del 26-dic): después de las 10:30, mirar en la página que salió el reel creativo
   («Tu 2026 en discusiones familiares») y no el de la serie («Geografía de aquí»); y que el reel de las 20:30 del
   27-dic (id 485907075 en Metricool) lleva ya el clip de las 18:30 de ese día.
+- 2026-12-26, 06:13 (Cristian, en el chat): «Me parece que el análisis que debería llevar a mejores resultados no
+  funciona». Tiene razón. Comprobado por Claude esa mañana:
+  (1) Las vistas no miden el clip: cada clip recibe un lote fijo (TikTok unas 740 del 17 al 20-dic y unas 250 desde el
+  21-dic; Facebook unas 200 por reel desde el 6-dic), sea cual sea el formato. El primer clip creativo (25-dic, chat)
+  tuvo 241 vistas y 3 me gusta: el mismo lote.
+  (2) Donde se ve la retención, es de 2 s: mediana de segundos vistos en 46 reels de Facebook (6–25 dic). En TikTok no
+  hay dato: Metricool devuelve vacíos `TKPO11`, `TKPO13` a `TKPO21` y `TKPO23`. Lo que se probó (final de Android,
+  gameplay o pregunta) pasa después del segundo 2: casi nadie lo vio.
+  (3) Los clips no traen visitas: del 19 al 25-dic, unas 11.700 vistas entre TikTok y Facebook y, en los avisos de
+  visita de la web (`POST /api/visit`), 8 IP que no son robots ni Cristian (3 de la misma partida del 24-dic), ninguna
+  de móvil, más 1 de la app de TikTok. La cifra del panel «tiktok: 765 visitantes únicos en 14 días» no es fiable: en
+  los últimos 7 días solo hay 1 visita desde la app de TikTok, y los robots de Meta con navegador normal (IP 31.13.,
+  66.220., 173.252.…) entran en el panel como visitas.
+  (4) Desde hoy el análisis lee la cadena por eslabones, con base y objetivo: segundos vistos (2 s → 5 s), visitas
+  reales al día (casi 0 → 5) y jugadores. Regla de formato: 3 reels por formato; con 5 s o más se repite, con 3 s o
+  menos se deja (`ANALISTA.md`, al día). Primera lectura: los tres reels creativos del 26-dic en Facebook.
+  (5) C1 sigue como está (reacciones por clip y jugadores; 4-ene). Se añade C2, fijada antes de tener dato: mediana de
+  segundos vistos de los reels creativos del 26 al 28-dic en Facebook (hasta 9); umbral 5 s; se lee con la nota del
+  29-dic.
+  (6) Pendiente: pedir a Cristian dos capturas de la analítica de TikTok (tiempo medio y origen de las vistas);
+  proponerle quitar los robots de Meta del panel (cambio en la web: necesita su «sí»); y repetir lo único que trajo
+  jugadores (su publicación personal en el grupo de vibe coding: 22 visitas, 15 jugadores) con una publicación
+  personal a la semana que Claude le prepara.

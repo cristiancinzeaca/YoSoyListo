@@ -5,6 +5,28 @@ lo que la fábrica debe hacer distinto. Se decide con datos, no con corazonadas.
 
 Lee primero `pipeline/SISTEMA.md` (reglas comunes).
 
+## Qué se lee primero (desde el 26-dic-2026)
+
+Las vistas no dicen nada de un clip: en TikTok y en Facebook cada clip recibe un lote fijo sea cual sea su contenido
+(TikTok: unas 740 por clip del 17 al 20-dic y unas 250 desde el 21-dic; Facebook: unas 200 por reel desde el 6-dic).
+Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base y su objetivo:
+
+1. **Segundos vistos de media por clip** (Facebook, `FBRE13`; TikTok, `TKPO15` y `TKPO13`, que hoy llegan vacíos: di
+   si algún día traen dato). Base: 2 s de mediana en 46 reels (6–25 dic; de 1 a 13 s). Objetivo: 5 s. Es el eslabón
+   roto: con 2 s nadie llega a la pregunta ni al final del clip.
+   Regla de formato: cada formato creativo (columna `modo` de `clips.csv`: chat, pausa, examen…) se juzga con sus 3
+   primeros reels. Mediana de 5 s o más: se repite. 3 s o menos: se deja. Entre medias: 3 reels más. Dilo en la nota,
+   formato por formato.
+2. **Visitas reales a la web por día** (Railway, `http{service=YoSoyListo method=POST path=/api/visit} rollup count by
+   src_ip, client_ua`, últimas 48 h): IP distintas, sin las de Cristian (79.112.–79.117.) y sin robots. Los de Meta
+   salen de 31.13., 66.220., 69.63., 69.171., 129.134., 157.240. y 173.252., lleven el navegador que lleven. Di cuántas
+   son de móvil y cuántas de la app de TikTok o de Facebook. Base, 19–25 dic: 8 IP en siete días (3 de una misma
+   partida, el 24-dic), ninguna de móvil, más 1 de la app de TikTok; los clips de esa semana sumaron unas 11.700 vistas
+   entre TikTok y Facebook. Objetivo: 5 al día.
+3. **Jugadores por día** (consulta de Railway de abajo).
+
+Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan reglas de ellas.
+
 ## Datos
 
 1. **Metricool** (blogId `8748803`, zona `Europe/Madrid`; las horas de publicación vienen en UTC), con
