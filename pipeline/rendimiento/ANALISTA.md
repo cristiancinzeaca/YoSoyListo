@@ -14,6 +14,8 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
 1. **Segundos vistos de media por clip** (Facebook, `FBRE13`; TikTok, `TKPO15` y `TKPO13`, que hoy llegan vacíos: di
    si algún día traen dato). Base: 2 s de mediana en 46 reels (6–25 dic; de 1 a 13 s). Objetivo: 5 s. Es el eslabón
    roto: con 2 s nadie llega a la pregunta ni al final del clip.
+   Base en TikTok (captura de Cristian, clip chat del 25-dic, 23,45 s): 6,4 s de media (27 % del clip) y 2,67 % que
+   lo ve entero. Desde el 27-dic los clips duran 8–9 s: apunta la duración junto a cada dato.
    Regla de formato: cada formato creativo (columna `modo` de `clips.csv`: chat, pausa, examen…) se juzga con sus 3
    primeros reels. Mediana de 5 s o más: se repite. 3 s o menos: se deja. Entre medias: 3 reels más. Dilo en la nota,
    formato por formato.

@@ -474,3 +474,12 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   proponerle quitar los robots de Meta del panel (cambio en la web: necesita su «sí»); y repetir lo único que trajo
   jugadores (su publicación personal en el grupo de vibe coding: 22 visitas, 15 jugadores) con una publicación
   personal a la semana que Claude le prepara.
+- 2026-12-26, 08:48 (captura de Cristian de la analítica de TikTok del clip creativo del 25-dic, chat del tío Paco,
+  23,45 s): 241 vistas, 3 me gusta, 0 comentarios, 0 compartidos, 1 guardado; tiempo medio visto 6,4 s (27 % del
+  clip); lo vio entero el 2,67 % (unas 6 personas); tiempo total 27 min 46 s; 0 seguidores nuevos. Las vistas llegan en
+  las primeras 7 horas y luego se paran: el clip no pasa del primer lote. Es el primer dato de retención de TikTok.
+  Decisión de Claude: desde los clips del 27-dic, los clips creativos duran 8–9 s (no 17–26 s), la respuesta o el
+  remate llega antes del segundo 5 y el nombre de la web está en pantalla desde el primer fotograma (la tarjeta final
+  la ve el 3 %). Medida: porcentaje que lo ve entero (base 2,67 %) y tiempo medio sobre la duración (base 27 %).
+  Pedido a Cristian: la curva de retención y el origen de las vistas de ese clip, y pasar la cuenta de TikTok a cuenta
+  de empresa para que Metricool traiga estos datos cada noche (hoy `TKPO13` a `TKPO21` llegan vacíos).
