@@ -33,7 +33,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    mediana 12.017 en 8 vídeos. Metricool, 16–22 dic (leído el 23-dic-2026): 66.215 y 47.725 frente a mediana 10.507
    en 7 vídeos. Metricool, 17–23 dic (leído el 24-dic-2026): 82.433 y 52.600 frente a mediana 11.778 en 5 vídeos.
    Metricool, 18–25 dic (leído el 25-dic-2026): 96.826 frente a mediana 12.666 en 5 vídeos (el de 50 preguntas sale
-   de la ventana). En TikTok lo largo se ve más: mediana de 1.274 vistas en vídeos de 0–15 s y 1.000 en 15–30 s
+   de la ventana). Metricool, 19–26 dic (leído el 26-dic-2026): 119.229 frente a mediana 17.048 en 4 vídeos. En Shorts y
+   en una cuenta de nuestra talla, Quiz Diario (255 suscriptores) publica cada día una escalera de 10 con el mismo
+   título: 1.073, 1.203 y 1.003 vistas el 19, 20 y 21-dic, y 3, 5, 1 y 0 del 22 al 25-dic (causa sin dato). En TikTok lo largo se ve más: mediana de 1.274 vistas en vídeos de 0–15 s y 1.000 en 15–30 s
    frente a 2.200 en 30–60 s y 7.200 en 60–90 s (Socialinsider, 8.000.795 vídeos de marcas, ene–jun 2026;
    https://www.socialinsider.io/blog/how-long-are-tiktok-videos/, leído el 25-dic-2026; marcas, no trivia; correlación).
    Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
@@ -72,7 +74,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    Chiko y Quiz Kingdom son Shorts · adaptación: con imágenes propias o libres (banderas, siluetas, emojis), nunca
    logos, caras ni personajes ajenos · esfuerzo alto · estado: `por verificar`.
 7. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
-   cuenta · evidencia: ninguna medida todavía · esfuerzo bajo · estado: `por verificar`.
+   cuenta · evidencia (26-dic-2026, en contra como palanca de vistas): en 247 canales con vídeos numerados y sin numerar,
+   los numerados ganan en 127 y pierden en 120, razón mediana 1,04 (OverseerOS, 61.755 vídeos largos de 2.891 canales,
+   jul–sep 2026; https://www.overseeros.com/blog/episode-numbers-in-youtube-titles; vídeo largo, no Shorts; no mide si
+   el público vuelve). «Shorts series» de YouTube (temporadas y episodios, 23-sep-2026) es, según TechCrunch, para
+   canales del Programa de Socios: no la tenemos. Sin cifras propias · esfuerzo bajo · estado: `por verificar`.
 8. **Final «app de Android»** · voz, tarjeta final y texto que mandan a Google Play en vez de a la web (aprobado por
    Cristian el 19-dic-2026) · evidencia: ninguna medida todavía; base de 0,4 usuarios activos al día en la app (13–19 dic) ·
    esfuerzo bajo (la herramienta ya lo hace) · estado: `probada: sin resultado` (P3 del BRIEF, cerrada sin lectura el 25-dic-2026: el final de Android se va con los clips antiguos; 23, 24 y 25-dic, 0 usuarios activos en la app).
