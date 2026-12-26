@@ -483,3 +483,20 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   la ve el 3 %). Medida: porcentaje que lo ve entero (base 2,67 %) y tiempo medio sobre la duración (base 27 %).
   Pedido a Cristian: la curva de retención y el origen de las vistas de ese clip, y pasar la cuenta de TikTok a cuenta
   de empresa para que Metricool traiga estos datos cada noche (hoy `TKPO13` a `TKPO21` llegan vacíos).
+- 2026-12-26, sesión de las 09:30 (Claude):
+  (1) Hechos los tres clips del 27-dic en formato corto y sustituidos en Metricool (TikTok + YouTube y los tres reels
+  de Facebook): 10:00 `ysl-examen1-20261227.mp4` (examen de Dani, una sola pregunta: «¿Dónde se firmó la
+  Constitución?»; 7,4 s), 14:00 `ysl-versus-20261227.mp4` («¿Qué pesa más?»: una nube o un elefante; 8,8 s; formato
+  nuevo) y 18:30 `ysl-pausa-20261227.mp4` («Para el vídeo»: el país con más islas, Suecia; 7,7 s). La respuesta o el
+  remate llega antes del segundo 5 y «yosoylisto.es» está en pantalla desde el primer fotograma. Sin tarjeta final. El
+  examen largo (`ysl-examen-20261227.mp4`) queda sin publicar.
+  (2) Datos comprobados en la web: un cúmulo típico lleva unas 500 toneladas de agua, como 100 elefantes; Suecia es el
+  país con más islas, 267.570.
+  (3) Los textos ya no dicen «(link en el perfil)»: con 373 seguidores y cuenta personal, el enlace del perfil de
+  TikTok seguramente no se puede pulsar. Pedido a Cristian: pasar a cuenta de empresa.
+  (4) La fábrica NO se cambia todavía (se aplaza lo previsto el 25-dic): los formatos cambian con cada dato (hoy, la
+  duración) y empaquetarlos ahora sería fijar algo que aún no se sabe si retiene. Hasta leer C2 (nota del 29-dic),
+  Claude hace cada día los tres clips cortos del día siguiente y los sustituye; la fábrica sigue como reserva.
+  (5) Pendiente para la ronda: sustituir los seis posts del 28-dic (tres de TikTok + YouTube y tres reels de Facebook,
+  programados por la fábrica) por clips cortos, uno de ellos de Inocentes. Plantillas en `chatclip/`: `chat.html`,
+  `pausa.html`, `examen1.html` y `versus.html`; filmación genérica `filmg.py` y mezcla `mixg.py`.
