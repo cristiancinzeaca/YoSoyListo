@@ -651,9 +651,9 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   fuente `prueba_claude` (un invitado «Listo…», 3/10, primero y único en la clasificación del Reto del 28-dic en ese
   momento). En orígenes sale `prueba_claude` 1 visitante / 1 juega / 1 termina y en cohortes 28-dic `prueba_claude`
   1/1/1. No es un jugador: se deja fuera de todas las cuentas, igual que `Listo848405` del 27-dic.
-  (4) Cifras exactas de los perfiles de invitado (cohortes, 30 días hasta el 28-dic): 109 perfiles, 35 respondieron,
-  30 terminaron una partida, 10 jugaron dos o más, **ninguno jugó otro día dentro de sus 7 días**, 3 guardaron la
-  cuenta. La ola del post personal de Cristian (12–14-dic): 44 perfiles, 24 respondieron, 20 terminaron, 9 repitieron
+  (4) Cifras exactas de los perfiles de invitado (cohortes, 30 días hasta el 27-dic, sin la prueba de Claude y con
+  la de ChatGPT del 27-dic dentro): 108 perfiles, 35 respondieron, 30 terminaron una partida, 10 jugaron dos o más,
+  **ninguno jugó otro día dentro de sus 7 días**, 3 guardaron la cuenta. La ola del post personal de Cristian (12–14-dic): 44 perfiles, 24 respondieron, 20 terminaron, 9 repitieron
   el mismo día, 0 volvieron otro día, 2 guardaron la cuenta (13-dic: 21/9/7/4; 14-dic: 10/10/9/3; 12-dic: 13/5/4/2).
   Sustituye a la estimación del punto (4) de la entrada anterior. El 24-dic, 3 perfiles y los 3 terminaron (la
   Conquista entre tres); el 27-dic, 2 perfiles y los 2 terminaron (uno es la prueba de ChatGPT).
