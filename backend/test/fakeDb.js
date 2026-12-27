@@ -417,6 +417,22 @@ function createFakeDb() {
           error: null,
         };
       }
+      if (name === 'admin_cohorts') {
+        // Doble sencillo: solo cuenta los perfiles nuevos por día y origen. Las reglas de verdad
+        // (responden, terminan, vuelven…) están en db/schema.sql y se prueban en test/sql.test.js.
+        const groups = new Map();
+        for (const p of tables.players.filter((x) => x.guest_at)) {
+          const day = String(p.guest_at).slice(0, 10);
+          const src = p.first_src || '?';
+          const key = `${day}|${src}`;
+          if (!groups.has(key)) groups.set(key, { day, src, new: 0, answered: 0, finished: 0, again: 0, back_d1: null, back_7d: null, back_so_far: 0, seen_later: 0, saved: 0 });
+          const row = groups.get(key);
+          row.new += 1;
+          if (p.google_sub || p.password_hash) row.saved += 1;
+        }
+        const cohorts = [...groups.values()].sort((a, b) => (a.day < b.day ? 1 : a.day > b.day ? -1 : b.new - a.new || (a.src < b.src ? -1 : 1)));
+        return { data: [{ cohorts }], error: null };
+      }
       if (name === 'question_categories') {
         const counts = {};
         for (const q of active) counts[q.category] = (counts[q.category] || 0) + 1;

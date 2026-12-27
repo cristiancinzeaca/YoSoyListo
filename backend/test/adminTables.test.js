@@ -29,3 +29,28 @@ test('panel: la tabla de orígenes enseña cuántos terminan una partida', () =>
   ]);
   assert.deepEqual(datos(tablas().sources({}).rows), [], 'sin datos, sin filas');
 });
+
+test('panel: la tabla de cohortes distingue «sin dato todavía» de cero', () => {
+  const t = tablas().cohorts({
+    cohorts: [
+      { day: '2026-12-29', src: 'wa_reto', new: 3, answered: 2, finished: 1, again: 1, back_d1: null, back_7d: null, back_so_far: 1, seen_later: 1, saved: 0 },
+      { day: '2026-12-20', src: 'fb_reto_pyr', new: 5, answered: 4, finished: 3, again: 2, back_d1: 0, back_7d: 2, back_so_far: 2, seen_later: 3, saved: 1 },
+    ],
+  });
+  assert.deepEqual(datos(t.headers), [
+    'Día',
+    'Origen',
+    'Nuevos',
+    'Responden',
+    'Terminan',
+    'Repiten',
+    'Vuelven al día siguiente',
+    'Vuelven en 7 días',
+    'Guardan cuenta',
+  ]);
+  assert.deepEqual(datos(t.rows), [
+    ['29/12', 'wa_reto', 3, 2, 1, 1, '—', '1 (parcial)', 0],
+    ['20/12', 'fb_reto_pyr', 5, 4, 3, 2, 0, 2, 1],
+  ]);
+  assert.deepEqual(datos(tablas().cohorts({}).rows), []);
+});

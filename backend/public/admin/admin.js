@@ -191,6 +191,18 @@
       ])
     );
     $('act-at').textContent = `Actualizado: ${fmtDate(s.at)}. «Visto» = última vez que abrió el juego (se apunta cada 10 min como mucho).`;
+    loadCohorts();
+  }
+  // Invitados nuevos por día y origen. Va aparte: si falla, el resto de la actividad se ve igual.
+  async function loadCohorts() {
+    const msg = $('act-cohorts-msg');
+    message(msg, '');
+    try {
+      const cohorts = AdminTables.cohorts(await api('/api/admin/cohorts'));
+      table($('act-cohorts'), cohorts.headers, cohorts.rows);
+    } catch (err) {
+      message(msg, err.message, false);
+    }
   }
   const state = { players: [] };
   const mask = (e) => (e ? e.replace(/^(.).*(@.*)$/, '$1***$2') : '—');

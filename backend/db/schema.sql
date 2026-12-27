@@ -968,3 +968,75 @@ update questions set active = false
 where active and text in (
   '¿Cuál es el videojuego más vendido de la historia?'
 );
+
+-- Cohortes de invitados de la web: por día de llegada (hora de Madrid) y origen de la primera entrada
+-- (players.first_src; «?» en los perfiles anteriores a ese dato), cuántos perfiles nuevos hubo y qué hicieron
+-- en ese día y los 7 siguientes. Solo lo usa /api/admin/cohorts. Sin nombres ni correos.
+--   new: perfiles creados (un perfil no es un jugador: también lo crea quien solo abre la página)
+--   answered / finished: contestaron alguna pregunta / terminaron alguna partida
+--   again: empezaron dos partidas o más
+--   back_d1: empezaron una partida al día siguiente (null hasta que ese día ha pasado entero)
+--   back_7d: empezaron una partida otro día dentro de los 7 siguientes (null hasta que pasan los 7)
+--   back_so_far: lo mismo que back_7d, con lo que se sabe hasta ahora
+--   seen_later: abrieron el juego otro día (aunque no jugaran) · saved: guardaron su cuenta
+-- Una «partida» es un Blitz, un Reto diario o una partida online terminada (las online solo se guardan al terminar).
+create or replace function admin_cohorts(p_days int default 30)
+returns table (cohorts jsonb)
+language sql stable as $$
+  with
+  tz as (select (now() at time zone 'Europe/Madrid')::date as today),
+  g as (
+    select p.id,
+      (p.guest_at at time zone 'Europe/Madrid')::date as day,
+      coalesce(nullif(p.first_src, ''), '?') as src,
+      (p.google_sub is not null or p.password_hash is not null) as saved,
+      coalesce((p.last_seen_at at time zone 'Europe/Madrid')::date > (p.guest_at at time zone 'Europe/Madrid')::date, false) as seen_later
+    from players p
+    where p.guest_at is not null
+      and (p.guest_at at time zone 'Europe/Madrid')::date > (select today from tz) - least(greatest(coalesce(p_days, 30), 1), 90)
+  ),
+  act as (
+    select b.player_id, (b.started_at at time zone 'Europe/Madrid')::date as day, b.answered_count > 0 as answered, b.finished_at is not null as finished
+    from blitz_sessions b
+    where b.player_id in (select id from g)
+    union all
+    select r.player_id, case when r.day ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' then r.day::date end, r.current > 0, r.status = 'done'
+    from daily_runs r
+    where r.player_id in (select id from g)
+    union all
+    select mp.player_id, (m.started_at at time zone 'Europe/Madrid')::date, true, true
+    from match_players mp
+    join matches m on m.id = mp.match_id
+    where not mp.is_bot and mp.player_id in (select id from g)
+  ),
+  per as (
+    select g.id, g.day, g.src, g.saved, g.seen_later,
+      count(a.player_id) as games,
+      coalesce(bool_or(a.answered), false) as answered,
+      coalesce(bool_or(a.finished), false) as finished,
+      coalesce(bool_or(a.day = g.day + 1), false) as back_d1,
+      coalesce(bool_or(a.day > g.day), false) as back_later
+    from g
+    left join act a on a.player_id = g.id and a.day between g.day and g.day + 7
+    group by g.id, g.day, g.src, g.saved, g.seen_later
+  ),
+  cohort as (
+    select per.day, per.src, count(*) as total,
+      jsonb_build_object(
+        'day', to_char(per.day, 'YYYY-MM-DD'),
+        'src', per.src,
+        'new', count(*),
+        'answered', count(*) filter (where per.answered),
+        'finished', count(*) filter (where per.finished),
+        'again', count(*) filter (where per.games >= 2),
+        'back_d1', case when per.day <= (select today from tz) - 2 then count(*) filter (where per.back_d1) end,
+        'back_7d', case when per.day <= (select today from tz) - 8 then count(*) filter (where per.back_later) end,
+        'back_so_far', count(*) filter (where per.back_later),
+        'seen_later', count(*) filter (where per.seen_later),
+        'saved', count(*) filter (where per.saved)
+      ) as obj
+    from per
+    group by per.day, per.src
+  )
+  select coalesce(jsonb_agg(cohort.obj order by cohort.day desc, cohort.total desc, cohort.src), '[]'::jsonb) from cohort;
+$$;
