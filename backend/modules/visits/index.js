@@ -10,6 +10,30 @@ const FLUSH_MS = 60_000;
 const BOTS = /bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp\/|telegrambot|discordbot|headless|lighthouse|pingdom|uptime|curl|wget|python|node-fetch|axios|go-http/i;
 const SKIP = /^\/(api|auth|ws|admin|health|img|js|fonts|map|\.well-known)(\/|$)/;
 
+// Redes de Meta (AS32934). Su robot también entra con un navegador normal, sin nombre de robot,
+// así que no basta con mirar el navegador: sus avisos se descartan por la IP.
+const META_V4 = [
+  ['31.13.24.0', 21], ['31.13.64.0', 18], ['45.64.40.0', 22], ['66.220.144.0', 20], ['69.63.176.0', 20],
+  ['69.171.224.0', 19], ['74.119.76.0', 22], ['102.132.96.0', 20], ['103.4.96.0', 22], ['129.134.0.0', 16],
+  ['157.240.0.0', 16], ['173.252.64.0', 18], ['179.60.192.0', 22], ['185.60.216.0', 22], ['204.15.20.0', 22],
+].map(([base, bits]) => [ip4(base), (~0 << (32 - bits)) >>> 0]);
+
+function ip4(text) {
+  const m = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/.exec(text);
+  if (!m) return null;
+  const parts = m.slice(1).map(Number);
+  if (parts.some((n) => n > 255)) return null;
+  return ((parts[0] << 24) | (parts[1] << 16) | (parts[2] << 8) | parts[3]) >>> 0;
+}
+
+function isMetaIp(ip) {
+  const text = String(ip || '').toLowerCase();
+  if (text.startsWith('2a03:2880:')) return true;
+  const n = ip4(text.replace(/^::ffff:/, ''));
+  if (n === null) return false;
+  return META_V4.some(([base, mask]) => ((n & mask) >>> 0) === base);
+}
+
 // De dónde viene: ?utm_source=… (o ?ref=…) manda; si no, la web que le ha traído.
 const HOSTS = [
   [/tiktok|musical\.ly|bytedance/, 'tiktok'],
@@ -79,8 +103,9 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
     const source = sourceOf(req);
     const page = pageOf(req.path);
     const print = crypto.createHash('sha256').update(salt).update(req.ip || '').update(req.get('user-agent') || '').digest('base64').slice(0, 16);
-    // «/@juega…» (ha contestado su primera pregunta) se cuenta aparte de las visitas.
-    const mark = page.startsWith('/@juega') ? `${print}${page}` : print;
+    // Las marcas «/@…» (/@juega: ha contestado su primera pregunta; /@fin: ha terminado una partida)
+    // se cuentan aparte de las visitas: una vez por visitante y marca.
+    const mark = page.startsWith('/@') ? `${print}${page}` : print;
     const unique = !seen.has(mark);
     if (unique) seen.add(mark);
     const key = `${d}|${source}|${page}`;
@@ -94,7 +119,7 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   function beacon(req, res) {
     res.status(204).end();
     const ua = req.get('user-agent') || '';
-    if (BOTS.test(ua)) return;
+    if (BOTS.test(ua) || isMetaIp(req.ip)) return;
     const b = req.body && typeof req.body === 'object' ? req.body : {};
     const page = String(b.page || '/').slice(0, 120);
     if (!page.startsWith('/') || SKIP.test(page)) return;
@@ -126,4 +151,4 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   return { beacon, flush, close: () => clearInterval(timer), _peek: () => [...buffer.values()] };
 }
 
-module.exports = { createVisits, sourceOf, appOf };
+module.exports = { createVisits, sourceOf, appOf, isMetaIp };
