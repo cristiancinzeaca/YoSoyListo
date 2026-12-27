@@ -594,3 +594,42 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   Uptodown sigue pidiendo sesión.
   (7) Pendiente: clips del 30-dic (ronda del 28-dic); leer C2 con la nota del 29-dic, con el gancho como segundo dato;
   decisión sobre YouTube el 30-dic (pausa o menos de 2 clips al día necesita el «sí» de Cristian).
+- 2026-12-27, noche (Cristian, con una opinión que pidió a ChatGPT; análisis de Claude):
+  (1) Encargo de Cristian: durante 7 días averiguar cuánta gente viene por el juego y cuánta vuelve por su cuenta, con
+  0 €. Se mantiene el objetivo de 10 jugadores al día, 5 de ellos en la app de Android, hasta el 31-ene-2027. No sube
+  el volumen de clips; C1 y C2 se leen en su fecha. Desde hoy, en las notas y en los informes, las reacciones y los
+  segundos vistos de los clips van separados de los resultados dentro del juego (visitas, primera respuesta, partida
+  terminada, vuelta otro día). Una cuenta creada sola no es un jugador.
+  (2) Dirección sin www: `https://yosoylisto.es` falla (el dominio sin www está en IONOS con una redirección sin
+  certificado; solo `www` está en Railway). Por http redirige a `https://www.yosoylisto.es` y conserva la ruta y el
+  `utm_source`. Desde Chrome 154 (octubre de 2026), Chrome pide confirmación antes de abrir un sitio sin https, también
+  cuando solo redirige; un visitante nuevo que teclee `yosoylisto.es` puede ver un aviso. En el móvil de Cristian
+  abre (probablemente porque Chrome completa con la dirección ya visitada). Pendiente de Cristian: arreglo gratuito
+  (DNS en Cloudflare con redirección segura a www). HASTA QUE ESTÉ ARREGLADO: en enlaces, siempre
+  `https://www.yosoylisto.es/...`; no cambiar por cuenta propia el texto de los clips ya programados.
+  (3) Los «34 jugadores» del panel son cuentas: 12 parecen de los testers de Google Play (15–16-nov, ninguna partida),
+  11 se crearon solas al abrir la página de portal (10 CrazyGames, 6 de ellas en tres minutos el 16-dic; 1 itch) y 11
+  son de personas; solo 9 cuentas han jugado alguna vez (una es de Cristian). La gente juega como invitada: en 14 días,
+  19 perfiles de invitado, 17 jugaron, 2 volvieron otro día, 1 guardó la cuenta (incluye el invitado de prueba
+  Listo848405 del 27-dic, de ChatGPT: 330 puntos en Blitz, primero en la clasificación semanal y en la general; no se
+  ha borrado nada).
+  (4) Los 22 del 13–14-dic (testers reclutados en el grupo de vibe coding): 12 + 10 jugadores; desde el enlace del
+  post, 22 visitantes y 15 respondieron; al menos 11 terminaron una partida, al menos 4 repitieron el mismo día, 2
+  crearon cuenta; vueltas otro día en los 7 siguientes: ninguna visible por nombre, como mucho una o dos.
+  (5) Medición: el `utm_source` se conserva hasta la primera respuesta (misma pestaña); no se mide la partida terminada
+  por fuente ni la vuelta por fuente (la huella de las visitas se borra cada noche). Propuesta mínima, pendiente del
+  «sí» de Cristian: señal al terminar la partida, fuente de entrada guardada en el perfil anónimo de invitado con una
+  tabla por cohortes en el panel, quitar el robot de Meta de las visitas y la tarjeta de la app tras el Reto.
+  (6) Prueba R1, preparada y sin empezar: una sola invitación al Reto diario en «PREGUNTAS Y RESPUESTAS»
+  (`fb_reto_pyr`) y en «Fanaticos del Saber y Ganar» (`fb_reto_syg`), como la página, y una por WhatsApp con Cristian
+  de anfitrión (`wa_reto`); después, 48 horas sin más publicaciones nuestras en esos dos grupos. Umbral de trabajo: 20
+  jugadores nuevos de fuera del círculo, 5 de ellos con dos días de juego en la semana. Textos y detalle en el
+  documento del plan, sección «Testul de 7 zile». AVISO PARA «Grupos FB»: si R1 empieza, esos dos grupos (índices 17 y
+  3 de `grupos.json`) no reciben clips durante las 48 horas siguientes a la invitación; Claude lo avisará aquí con la
+  fecha.
+  (7) Grupos de Facebook que no publican lo nuestro: «SABER Y GANAR ESPAÑA» (8 posts de la página pendientes de
+  aprobación), «Reto Mental» (2 pendientes, ninguno publicado) y «España Responde» (sin publicaciones en un mes). No se
+  cambia la rotación por ahora (decisión de publicación, de Cristian).
+  (8) Para más adelante: «Retar a un amigo» de Blitz copia un texto con los aciertos y el enlace general; el enlace no
+  lleva ni el objetivo ni las preguntas. Propuesta: enlace con el código de la partida, mismas preguntas en el mismo
+  orden, objetivo en pantalla y comparación final.
