@@ -87,6 +87,9 @@
       if (extra.rewards.xp) $('r-xp').replaceChildren(Hero.xpResult(extra.rewards.xp));
     }
     $('r-next').textContent = `Nuevo reto en ${untilTomorrow()}`;
+    // En el navegador de un Android: la app de Google Play, ahora que ya ha jugado.
+    const app = window.PlayPromo && PlayPromo.endCard('final_reto');
+    $('r-app').replaceChildren(...(app ? [app] : []));
     FX.screen($('r-result'));
   }
 

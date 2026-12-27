@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex">
   <title>Admin · Yo Soy Listo</title>
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="admin.css?v=1227">
 </head>
 <body>
 <div class="wrap">
@@ -36,6 +36,10 @@
     <div class="tiles" id="act-funnel"></div>
     <div class="table-wrap"><table class="tbl" id="act-sources"></table></div>
     <div class="table-wrap"><table class="tbl" id="act-pages"></table></div>
+    <h3>Invitados nuevos por día y origen (últimos 30 días)</h3>
+    <p class="hint">Cada fila es la gente que llegó ese día por ese origen (el de su primera entrada; «?» en los perfiles antiguos, «robot» si lo abrió un robot). «Nuevos» son perfiles: también lo crea quien solo abre la página. «Responden» y «Terminan» son los que jugaron (abrir Blitz y dejar correr el reloj no cuenta). «Repiten»: dos partidas o más. «Vuelven»: juegan otro día. «—» y «(parcial)»: el dato aún no se puede leer, porque ese día o esos 7 días no han pasado enteros.</p>
+    <div id="act-cohorts-msg"></div>
+    <div class="table-wrap"><table class="tbl" id="act-cohorts"></table></div>
     <h3>Últimos 14 días</h3>
     <div class="legend"><span class="sw s1"></span>Registros <span class="sw s2"></span>Partidas online <span class="sw s3"></span>Blitz <span class="sw s4"></span>Reto diario <span class="sw s5"></span>Visitantes <span class="sw s6"></span>Invitados</div>
     <div class="bars" id="act-days"></div>
@@ -137,6 +141,7 @@
   </section>
 </div>
 
-<script src="admin.js?v=1213"></script>
+<script src="tables.js?v=1227"></script>
+<script src="admin.js?v=1227"></script>
 </body>
 </html>

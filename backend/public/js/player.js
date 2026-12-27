@@ -1,3 +1,27 @@
+// De dónde vino esta sesión: { src, ref }. Lo guarda visit.js al cargar la primera página; si aún no ha
+// corrido (va con defer) o esta página trae su propia fuente, se mira esta página, con su misma regla.
+function sessionOrigin() {
+  let src = '';
+  let ref = '';
+  try {
+    const q = new URLSearchParams(location.search);
+    src = q.get('utm_source') || q.get('ref') || '';
+    const from = document.referrer || '';
+    if (from && from.indexOf(location.host) === -1) ref = from;
+  } catch {
+    /* sin dirección */
+  }
+  if (!src && !ref) {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem('ysl_origin') || 'null');
+      if (saved) return { src: saved.src || '', ref: saved.ref || '' };
+    } catch {
+      /* almacenamiento bloqueado */
+    }
+  }
+  return { src, ref };
+}
+
 // Cuenta del jugador: se entra con Google. El token de sesión se guarda en este navegador.
 const Player = {
   get token() {
@@ -73,7 +97,7 @@ const Player = {
     }
     try {
       const portal = !!(window.YSL && YSL.portal);
-      const res = await api.post('/api/players/portal', { source: portal ? YSL.source : 'web' });
+      const res = await api.post('/api/players/portal', { source: portal ? YSL.source : 'web', ...sessionOrigin() });
       this.save(res.player, res.token);
       // El portal guarda la cuenta en su nube (progreso en todos los dispositivos del jugador).
       if (portal) YSL.notify('saveToken', { token: res.token });

@@ -40,7 +40,21 @@ const api = {
         else if (/^\/api\/daily\/runs\/[^/]+\/answer$/.test(path)) window.YSLPlayed('reto');
       }
     } catch (e) { /* nada */ }
-    return this.request(path, { method: 'POST', body: JSON.stringify(body || {}) });
+    const done = this.request(path, { method: 'POST', body: JSON.stringify(body || {}) });
+    // Partida terminada → aviso «/@fin» (visit.js): Blitz al cerrar la partida; el Reto diario con la
+    // última respuesta (o al volver con la última pregunta caducada).
+    const fin = /^\/api\/blitz\/[^/]+\/finish$/.test(path) ? 'blitz' : /^\/api\/daily\/(runs\/[^/]+\/answer|start)$/.test(path) ? 'reto' : '';
+    if (fin) {
+      done.then(
+        (data) => {
+          try {
+            if (window.YSLFinished && (fin === 'blitz' || (data && data.done))) window.YSLFinished(fin);
+          } catch (e) { /* nada */ }
+        },
+        () => {}
+      );
+    }
+    return done;
   },
   patch(path, body) {
     return this.request(path, { method: 'PATCH', body: JSON.stringify(body || {}) });
