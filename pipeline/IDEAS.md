@@ -35,7 +35,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    Metricool, 18–25 dic (leído el 25-dic-2026): 96.826 frente a mediana 12.666 en 5 vídeos (el de 50 preguntas sale
    de la ventana). Metricool, 19–26 dic (leído el 26-dic-2026): 119.229 frente a mediana 17.048 en 4 vídeos. En Shorts y
    en una cuenta de nuestra talla, Quiz Diario (255 suscriptores) publica cada día una escalera de 10 con el mismo
-   título: 1.073, 1.203 y 1.003 vistas el 19, 20 y 21-dic, y 3, 5, 1 y 0 del 22 al 25-dic (causa sin dato). En TikTok lo largo se ve más: mediana de 1.274 vistas en vídeos de 0–15 s y 1.000 en 15–30 s
+   título: 1.073, 1.203 y 1.003 vistas el 19, 20 y 21-dic, y 3, 5, 1 y 0 del 22 al 25-dic (causa sin dato). Metricool,
+   leído el 27-dic-2026: ese canal va por rachas con el mismo formato (0–11 vistas en los 12 Shorts del 3 al 14-dic,
+   297–1.213 del 15 al 21-dic, 0–5 del 22 al 26-dic), así que sus cifras no miden el formato; en PlayQuiz, 20–27 dic,
+   3 vídeos y ningún atípico (el de 100 preguntas sale de la ventana). En TikTok lo largo se ve más: mediana de 1.274 vistas en vídeos de 0–15 s y 1.000 en 15–30 s
    frente a 2.200 en 30–60 s y 7.200 en 60–90 s (Socialinsider, 8.000.795 vídeos de marcas, ene–jun 2026;
    https://www.socialinsider.io/blog/how-long-are-tiktok-videos/, leído el 25-dic-2026; marcas, no trivia; correlación).
    Primera evidencia en Shorts (otra cuenta, en inglés): Quizora (Italia, 44,5 K suscriptores) sumó
@@ -88,7 +91,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    reel 10 (Socialinsider, 24.958.754 publicaciones de unas 139.000 páginas de marca, ene-2025 a sep-2026;
    https://www.socialinsider.io/es/social-media-benchmarks/facebook; son marcas, no trivia). En Preguntados (Facebook,
    Metricool, leído el 22-dic-2026), la publicación del 15-dic con un reto de 5 anagramas y «Te leemos en comentarios»
-   tuvo 159 reacciones, 65 comentarios y 4 compartidos (una publicación, página de 7,36 M: sin mediana). Sin cifras
+   tuvo 159 reacciones, 65 comentarios y 4 compartidos (una publicación, página de 7,36 M: sin mediana). Metricool,
+   1-oct a 27-dic (leído el 27-dic-2026): en sus 7 publicaciones, mediana de 4 comentarios; las dos que se comentan
+   son acertijos con un número que contestar («…hasta que leíste "no es el 6"», 17-nov, 76 comentarios; anagramas,
+   15-dic, 66); sin dato de si son imagen o vídeo. En contra, en una página pequeña: PlayQuiz (4.668 seguidores), 31
+   publicaciones con mediana de 3 reacciones y 0 comentarios; las 11 que piden comentar o elegir, 0–1 comentarios. Sin cifras
    propias: nuestra página solo publica reels · adaptación: imagen con el diseño del juego y una pregunta del banco;
    es texto público nuevo, así que necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
 

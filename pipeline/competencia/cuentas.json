@@ -55,8 +55,8 @@
   "url": "https://www.youtube.com/channel/UClmhcq1m-WZSf8Hhlv00Lqg",
   "id": "UClmhcq1m-WZSf8Hhlv00Lqg",
   "tipo": "creador",
-  "nota": "Comprobado en YouTube el 20-dic-2026. 36 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato).",
-  "estado": "por verificar",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 36 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato). Metricool, 1-oct a 27-dic-2026: 3 vídeos, media de 20.482 vistas; ninguno desde el 20-nov. Publica poco.",
+  "estado": "activa",
   "en_metricool": true
  },
  {
@@ -65,8 +65,8 @@
   "url": "https://www.youtube.com/channel/UCZxKmzafOPC5ba6ROKOmmcg",
   "id": "UCZxKmzafOPC5ba6ROKOmmcg",
   "tipo": "creador",
-  "nota": "Comprobado en YouTube el 20-dic-2026. 2,23 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato).",
-  "estado": "por verificar",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 2,23 K suscriptores; tiene pestaña de Shorts. Metricool, 20-nov a 19-dic: 0 vídeos (recién añadido: puede faltar dato). Metricool, 1-oct a 27-dic-2026: 0 vídeos. Inactivo: descartada el 27-dic-2026; ocupa un hueco de Metricool que se puede liberar.",
+  "estado": "descartada",
   "en_metricool": true
  },
  {
@@ -75,7 +75,7 @@
   "url": "https://www.youtube.com/channel/UChKLE5v7euT2mMXrsXX7WnA",
   "id": "UChKLE5v7euT2mMXrsXX7WnA",
   "tipo": "creador",
-  "nota": "Comprobado en YouTube el 20-dic-2026. 249 suscriptores, 180 vídeos, solo Shorts. Metricool, 20-nov a 19-dic: 31 vídeos, media de 286 vistas. Canal pequeño y diario, de tamaño parecido al nuestro: sirve para comparar con alguien de nuestra talla.",
+  "nota": "Comprobado en YouTube el 20-dic-2026. 249 suscriptores, 180 vídeos, solo Shorts. Metricool, 20-nov a 19-dic: 31 vídeos, media de 286 vistas. Canal pequeño y diario, de tamaño parecido al nuestro: sirve para comparar con alguien de nuestra talla. Metricool, 27-dic-2026: su reparto va por rachas con el mismo formato: 0–11 vistas en los 12 Shorts del 3 al 14-dic, 297–1.213 del 15 al 21-dic y 0–5 del 22 al 26-dic.",
   "estado": "activa",
   "en_metricool": true
  },
@@ -100,25 +100,6 @@
   "en_metricool": false
  },
  {
-  "nombre": "Video Quiz Trivia",
-  "plataforma": "youtube",
-  "url": "https://www.youtube.com/channel/UCLB80ITwE4curRxFsdUMdgw",
-  "id": "UCLB80ITwE4curRxFsdUMdgw",
-  "tipo": "creador",
-  "nota": "Comprobado en YouTube el 20-dic-2026. Solo 27 suscriptores: no sirve de referencia.",
-  "estado": "descartada",
-  "en_metricool": false
- },
- {
-  "nombre": "Detormentis",
-  "plataforma": "youtube",
-  "url": "https://www.youtube.com/channel/UCL5MgQS6VbE9DOwi-R5Vh6w",
-  "tipo": "creador",
-  "nota": "Más de 218.000 suscriptores según un artículo de Filmora (sin fecha): acertijos de emojis, adivinanzas, «¿qué prefieres?» y «el raro». URL tomada de ese artículo el 20-dic-2026, sin abrir; idioma sin confirmar (el resto de la lista de Filmora es en inglés).",
-  "estado": "por verificar",
-  "en_metricool": false
- },
- {
   "nombre": "Preguntados (etermax)",
   "plataforma": "facebook",
   "url": "https://www.facebook.com/Preguntados/",
@@ -132,7 +113,7 @@
   "plataforma": "facebook",
   "url": "https://www.facebook.com/TriviaPlayquiz/",
   "tipo": "creador",
-  "nota": "Comprobada en Facebook el 20-dic-2026: 4,68 K seguidores, «Trivias divertidas de Cultura General y Juegos para ejercitar la mente». Metricool, 20-nov a 19-dic: 5 publicaciones, 2,4 reacciones de media. Añadida a Metricool el 20-dic-2026.",
+  "nota": "Comprobada en Facebook el 20-dic-2026: 4,68 K seguidores, «Trivias divertidas de Cultura General y Juegos para ejercitar la mente». Metricool, 20-nov a 19-dic: 5 publicaciones, 2,4 reacciones de media. Añadida a Metricool el 20-dic-2026. Metricool, 1-oct a 27-dic-2026: 31 publicaciones, mediana 3 reacciones y 0 comentarios.",
   "estado": "activa",
   "en_metricool": true
  },
@@ -141,8 +122,8 @@
   "plataforma": "facebook",
   "url": "https://www.facebook.com/triviaculturizando/",
   "tipo": "creador",
-  "nota": "Comprobada en Facebook el 20-dic-2026: 5,24 K seguidores; la publicación más reciente que se veía era del 17 de agosto. Metricool aún no muestra publicaciones (recién añadida el 20-dic-2026). Poca actividad.",
-  "estado": "por verificar",
+  "nota": "Comprobada en Facebook el 20-dic-2026: 5,24 K seguidores; la publicación más reciente que se veía era del 17 de agosto. Metricool aún no muestra publicaciones (recién añadida el 20-dic-2026). Poca actividad. Metricool, 1-oct a 27-dic-2026: 0 publicaciones. Inactiva: descartada el 27-dic-2026; ocupa un hueco de Metricool que se puede liberar.",
+  "estado": "descartada",
   "en_metricool": true,
   "id": "101471834665892"
  },
@@ -180,8 +161,8 @@
   "plataforma": "youtube",
   "url": "https://www.youtube.com/@chikoquiztrivia",
   "tipo": "creador",
-  "nota": "Localizada el 23-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, datos del 23-dic-2026): 316 K suscriptores, 109 vídeos, 13.091.662 vistas totales, 1,88 M en 28 días, país Chile. Quiz visual en español: «¿Puedes adivinar la PELÍCULA con LOS EMOJIS» (4-feb-2026, 5,63 M), «Elige un botón...!» (18-jun-2026, 859,14 K). URL formada con el identificador que da vidIQ; sin abrir en YouTube. Sin dato de si publica Shorts.",
-  "estado": "por verificar",
+  "nota": "Localizada el 23-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, datos del 23-dic-2026): 316 K suscriptores, 109 vídeos, 13.091.662 vistas totales, 1,88 M en 28 días, país Chile. Quiz visual en español: «¿Puedes adivinar la PELÍCULA con LOS EMOJIS» (4-feb-2026, 5,63 M), «Elige un botón...!» (18-jun-2026, 859,14 K). URL formada con el identificador que da vidIQ; sin abrir en YouTube. Sin dato de si publica Shorts. vidIQ, 27-dic-2026: 317 K suscriptores, 112 vídeos, 13.407.275 vistas totales, 1,82 M en 28 días; último vídeo el 25-dic-2026 («Elige un botón… ¡Edición Navidad!», 2,08 K). Candidata al hueco libre de YouTube en Metricool.",
+  "estado": "activa",
   "en_metricool": false
  },
  {
