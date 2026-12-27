@@ -633,3 +633,34 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (8) Para más adelante: «Retar a un amigo» de Blitz copia un texto con los aciertos y el enlace general; el enlace no
   lleva ni el objetivo ni las preguntas. Propuesta: enlace con el código de la partida, mismas preguntas en el mismo
   orden, objetivo en pantalla y comparación final.
+
+- **2026-12-28, 00:05 (Claude; cambio en el sitio aprobado por Cristian el 27-dic, «Da»).** La medición por fuente
+  está en producción (PR #101 de `main`, despliegue de Railway en `SUCCESS`, base de datos migrada sin errores).
+  (1) Qué hay nuevo: `/api/admin/stats` trae `visit_sources[].finished` (visitantes que terminan una partida, por
+  origen) y `per_day[].finished_web`; nada de lo anterior cambia. Ruta nueva `GET /api/admin/cohorts?days=N` (misma
+  clave del panel): por día de llegada y origen de la primera entrada, `new` (perfiles de invitado), `answered`,
+  `finished`, `again` (dos partidas o más), `back_d1` (juegan al día siguiente), `back_7d` (juegan otro día en los 7
+  siguientes), `back_so_far`, `seen_later`, `saved`. `back_d1` y `back_7d` son `null` hasta que ese día o esos 7 días
+  han pasado enteros (hora de Madrid): `null` es «sin dato», no cero. Solo números, sin nombres.
+  (2) Reglas: una «partida» es un Blitz o un Reto con al menos una respuesta, o una partida online terminada; abrir
+  Blitz y dejar correr el reloj no cuenta. Los perfiles anteriores al cambio salen con origen `?`; los que crea un
+  robot, `robot`; los de la app de Android, `android`. El robot de Meta ya no cuenta como visita. Límites: la tabla
+  es de perfiles de invitado (quien se registra directamente con Google o correo no sale), una persona en dos
+  móviles cuenta dos veces y las partidas online solo se ven si se terminan.
+  (3) Fila de PRUEBA: el 28-dic a las 00:03 Claude jugó un Reto desde el navegador del ordenador de Cristian con la
+  fuente `prueba_claude` (un invitado «Listo…», 3/10, primero y único en la clasificación del Reto del 28-dic en ese
+  momento). En orígenes sale `prueba_claude` 1 visitante / 1 juega / 1 termina y en cohortes 28-dic `prueba_claude`
+  1/1/1. No es un jugador: se deja fuera de todas las cuentas, igual que `Listo848405` del 27-dic.
+  (4) Cifras exactas de los perfiles de invitado (cohortes, 30 días hasta el 28-dic): 109 perfiles, 35 respondieron,
+  30 terminaron una partida, 10 jugaron dos o más, **ninguno jugó otro día dentro de sus 7 días**, 3 guardaron la
+  cuenta. La ola del post personal de Cristian (12–14-dic): 44 perfiles, 24 respondieron, 20 terminaron, 9 repitieron
+  el mismo día, 0 volvieron otro día, 2 guardaron la cuenta (13-dic: 21/9/7/4; 14-dic: 10/10/9/3; 12-dic: 13/5/4/2).
+  Sustituye a la estimación del punto (4) de la entrada anterior. El 24-dic, 3 perfiles y los 3 terminaron (la
+  Conquista entre tres); el 27-dic, 2 perfiles y los 2 terminaron (uno es la prueba de ChatGPT).
+  (5) Para el informe diario y el Analista: los jugadores nuevos por fuente se leen de `/api/admin/cohorts` (columna
+  `answered`, no `new`), y la vuelta, de `back_d1` / `back_7d` cuando dejen de ser `null`. Se sigue separando lo que
+  pasa en redes (reacciones, segundos vistos) de lo que pasa en el juego.
+  (6) R1 sigue sin empezar: falta que Cristian apruebe los textos y diga quién publica. Con la medición ya puesta,
+  puede salir el martes 29-dic por la tarde.
+  (7) Tras el Reto diario, en el navegador de un Android sale ahora la tarjeta de la app de Google Play
+  (`utm_source=web_final_reto` en el enlace a la tienda).
