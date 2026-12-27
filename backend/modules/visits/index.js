@@ -80,6 +80,21 @@ function sourceOf(req) {
   return 'otros';
 }
 
+// La fuente de quien llega, a partir de lo que manda la página ({ src, ref }) y de su petición.
+// «robot» si es un robot (por navegador declarado o por las redes de Meta), «android» dentro de la app
+// de Android y, si no, lo mismo que sourceOf.
+function originOf({ src, ref, ua, ip, hostname } = {}) {
+  const agent = String(ua || '');
+  if (BOTS.test(agent) || isMetaIp(ip)) return 'robot';
+  if (/YoSoyListoApp/.test(agent)) return 'android';
+  const referer = typeof ref === 'string' ? ref.slice(0, 300) : '';
+  return sourceOf({
+    hostname,
+    query: { utm_source: typeof src === 'string' ? src : '' },
+    get: (k) => (k.toLowerCase() === 'referer' ? referer : k.toLowerCase() === 'user-agent' ? agent : ''),
+  });
+}
+
 function pageOf(path) {
   if (path.length > 1) path = path.replace(/\/+$/, '');
   return path.slice(0, 60) || '/';
@@ -151,4 +166,4 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   return { beacon, flush, close: () => clearInterval(timer), _peek: () => [...buffer.values()] };
 }
 
-module.exports = { createVisits, sourceOf, appOf, isMetaIp };
+module.exports = { createVisits, sourceOf, originOf, appOf, isMetaIp };

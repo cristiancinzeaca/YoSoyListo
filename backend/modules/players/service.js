@@ -6,6 +6,7 @@ const { FREE_AVATARS, COINS, AVATARS } = require('../shop/catalog');
 const heroes = require('../heroes/service');
 const age = require('./age');
 const mm = require('../multiplayer/matchmaking');
+const { originOf } = require('../visits');
 
 const PUBLIC_FIELDS =
   'id, name, rating, duels_played, duels_won, rooms_played, rooms_won, conquista_played, conquista_won, created_at, google_sub, password_hash, email_verified, coins, avatar, xp, hero, campaign, birthdate, birthday_gift_year, free_rename_used, portal_source';
@@ -228,16 +229,20 @@ async function loginWithGoogle(identity, guestToken, { onCreated } = {}) {
 
 // Jugador de un portal de juegos (CrazyGames…): cuenta anónima creada al momento, sin correo.
 // No tiene fecha de nacimiento, así que nunca ve el modo +18.
+// Al invitado de la web se le apunta de dónde vino la primera vez (origin: { src, ref, ua, ip, hostname }),
+// para saber en el panel cuántos de cada fuente juegan y vuelven. No es un dato personal.
 const PORTALS = ['crazygames', 'gamedistribution', 'itch', 'web'];
-async function createPortal(source, { onCreated } = {}) {
+async function createPortal(source, { onCreated, origin } = {}) {
   if (!PORTALS.includes(source)) throw httpError(400, 'Portal no válido');
+  const web = source === 'web';
+  const firstSrc = web ? originOf(origin) : null;
   const db = getDb();
   let playerId;
   for (let attempt = 0; !playerId; attempt++) {
     const name = numberedName('Listo', crypto.randomInt(1000, 1000000));
     const { data: row, error } = await db
       .from('players')
-      .insert({ name, name_key: nameKey(name), portal_source: source, guest_at: source === 'web' ? new Date().toISOString() : null, coins: COINS.welcome, avatar: randomFreeAvatar() })
+      .insert({ name, name_key: nameKey(name), portal_source: source, guest_at: web ? new Date().toISOString() : null, first_src: firstSrc, coins: COINS.welcome, avatar: randomFreeAvatar() })
       .select('id')
       .single();
     if (error && error.code === '23505' && attempt < 5) continue;

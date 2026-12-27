@@ -13,7 +13,8 @@ router.post('/', (req, res) => {
 
 // Portales de juegos: se juega al momento, sin registrarse (una cuenta anónima por navegador).
 router.post('/portal', rateLimit({ windowMs: 60 * 60_000, max: 120 }), async (req, res) => {
-  res.status(201).json(await service.createPortal(String(req.body?.source || ''), { onCreated: shop.grantWelcome }));
+  const origin = { src: req.body?.src, ref: req.body?.ref, ua: req.get('user-agent'), ip: req.ip, hostname: req.hostname };
+  res.status(201).json(await service.createPortal(String(req.body?.source || ''), { onCreated: shop.grantWelcome, origin }));
 });
 
 router.get('/leaderboard', async (req, res) => {

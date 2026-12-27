@@ -191,6 +191,30 @@ test('web sin cuenta: al entrar con Google se queda la misma cuenta', async () =
   assert.equal(res.created, false);
 });
 
+test('invitado de la web: se guarda la fuente de su primera entrada', async () => {
+  const movil = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36';
+  const fuente = async (body, headers = {}) => {
+    const res = await fetch(`http://${base}/api/players/portal`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'User-Agent': movil, ...headers },
+      body: JSON.stringify(body),
+    });
+    assert.equal(res.status, 201, JSON.stringify(body));
+    const { player } = await res.json();
+    assert.equal('first_src' in player, false, 'la fuente no sale en los datos del jugador');
+    return db.tables.players.find((p) => p.id === player.id).first_src ?? null;
+  };
+  assert.equal(await fuente({ source: 'web', src: 'FB_Reto_PYR!!' }), 'fb_reto_pyr');
+  assert.equal(await fuente({ source: 'web', ref: 'https://l.facebook.com/l.php?u=x' }), 'facebook');
+  assert.equal(await fuente({ source: 'web' }), 'directo', 'JS antiguo en caché: sin src ni ref');
+  assert.equal(await fuente({ source: 'web', src: { a: 1 }, ref: ['x'] }), 'directo', 'datos raros no rompen nada');
+  assert.equal(await fuente({ source: 'web' }, { 'User-Agent': `${movil} YoSoyListoApp/1` }), 'android');
+  // Un robot que abre el enlace también crea un perfil: se apunta como robot, no como la fuente del enlace.
+  assert.equal(await fuente({ source: 'web', src: 'fb_reto_pyr' }, { 'User-Agent': 'facebookexternalhit/1.1' }), 'robot');
+  assert.equal(await fuente({ source: 'web', src: 'fb_reto_pyr' }, { 'X-Forwarded-For': '173.252.83.4' }), 'robot', 'robot de Meta con navegador normal');
+  assert.equal(await fuente({ source: 'crazygames', src: 'fb_reto_pyr' }), null, 'las cuentas de portal no llevan fuente');
+});
+
 test('visitas: solo cuentan las páginas que avisan desde el navegador (no bots ni HTML a secas)', async () => {
   const visits = server.visits;
   await visits.flush();

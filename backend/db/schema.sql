@@ -714,6 +714,8 @@ alter table players add column if not exists email_verified boolean not null def
 alter table players add column if not exists portal_source text;
 -- Invitado de la web (juega sin registrarse): cuándo empezó. Se queda aunque luego guarde su cuenta.
 alter table players add column if not exists guest_at timestamptz;
+-- De dónde vino el invitado la primera vez (utm_source, red social, «directo», «robot»…): para el panel.
+alter table players add column if not exists first_src text;
 
 -- Visitas a la web (sin cookies ni datos personales): totales por día, origen y página.
 create table if not exists visits (

@@ -23,7 +23,7 @@ function entorno({ search = '', referrer = '', pathname = '/reto', sinSesion = f
   };
   const win = {
     location: { search, pathname, host: 'www.yosoylisto.es', origin: 'https://www.yosoylisto.es' },
-    document: { referrer },
+    document: { referrer, getElementById: () => null, addEventListener() {} },
     navigator: {
       userAgent: 'Mozilla/5.0 (Linux; Android 10; K) Chrome/159.0.0.0 Mobile Safari/537.36',
       sendBeacon(url, body) {
@@ -148,4 +148,35 @@ test('api.js: avisa al terminar Blitz y al terminar el Reto, no antes ni si la p
   respuesta = { ok: false, status: 500, datos: { error: 'Error interno del servidor' } };
   await assert.rejects(api.post('/api/blitz/abc/finish', {}));
   assert.deepEqual(fin, ['blitz', 'reto'], 'si la petición falla, no avisa');
+});
+
+test('player.js: al crear el invitado manda de dónde vino, aunque visit.js no haya corrido todavía', async () => {
+  // Devuelve lo que la página manda a /api/players/portal.
+  const alCrear = async ({ search = '', referrer = '', guardado = null, sinSesion = false } = {}) => {
+    const e = entorno({ search, referrer, sinSesion });
+    if (guardado) e.sesion.set('ysl_origin', JSON.stringify(guardado));
+    const enviado = [];
+    e.win.fetch = async (url, opciones) => {
+      enviado.push([url, JSON.parse(opciones.body)]);
+      return { ok: true, status: 201, json: async () => ({ player: { id: 'p1', name: 'Listo1', hasAccount: true, guest: true }, token: 't' }) };
+    };
+    e.cargar('api.js');
+    e.cargar('player.js');
+    await e.valor('Player').portalAccount();
+    assert.equal(enviado.length, 1);
+    assert.equal(enviado[0][0], '/api/players/portal');
+    return enviado[0][1];
+  };
+  // Primera página de la sesión: visit.js (defer) aún no ha guardado nada.
+  assert.deepEqual(await alCrear({ search: '?utm_source=wa_reto' }), { source: 'web', src: 'wa_reto', ref: '' });
+  assert.deepEqual(await alCrear({ referrer: 'https://l.facebook.com/l.php?u=x' }), { source: 'web', src: '', ref: 'https://l.facebook.com/l.php?u=x' });
+  assert.deepEqual(await alCrear({ referrer: 'https://www.yosoylisto.es/' }), { source: 'web', src: '', ref: '' }, 'venir de otra página del sitio no es una fuente');
+  // Entró por un enlace con fuente y crea el perfil en otra página del sitio.
+  assert.deepEqual(
+    await alCrear({ referrer: 'https://www.yosoylisto.es/', guardado: { src: 'fb_reto_pyr', ref: '' } }),
+    { source: 'web', src: 'fb_reto_pyr', ref: '' }
+  );
+  // Un enlace nuevo con fuente manda sobre lo guardado (igual que en visit.js).
+  assert.deepEqual(await alCrear({ search: '?utm_source=wa_reto', guardado: { src: 'tiktok', ref: '' } }), { source: 'web', src: 'wa_reto', ref: '' });
+  assert.deepEqual(await alCrear({ search: '?utm_source=qr_mesa', sinSesion: true }), { source: 'web', src: 'qr_mesa', ref: '' }, 'con el almacenamiento bloqueado');
 });
