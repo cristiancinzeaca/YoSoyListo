@@ -544,3 +544,40 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (7) Pendiente: los tres clips cortos del 29-dic (ronda del 27-dic; la fábrica sigue como reserva); leer C2 con la
   nota del 29-dic; la publicación personal de Cristian para una comunidad nueva (texto en español y en inglés e
   imágenes entregados el 26-dic por la mañana; sin respuesta todavía; no insistir).
+- 2026-12-27, ronda de las 13:30 (Claude):
+  (1) Publicado hoy sin fallos: 10:00 el examen corto de Dani en TikTok y YouTube y 10:30 en Facebook. Grupos de
+  Facebook del 26-dic: publicado en 3 de 3.
+  (2) Cadena del día. Segundos vistos: los tres reels creativos largos del 26-dic se quedaron en la base, 1 s (resumen,
+  233 vistas), 2 s (chat, 269) y 2 s (pausa, 198; 2 me gusta) (`FBRE13`). El primer clip corto (examen, 7,4 s, hoy a
+  las 10:30) lleva a las 3 horas 14 vistas y 7 espectadores, con 4 s de media, 2 reproducciones de 3 s y 1 de 15 s:
+  Facebook casi no lo ha repartido y con 7 personas no se puede leer. TikTok, 26-dic (una noche): resumen 243 vistas y
+  1 me gusta; chat 220 y 0; pausa 128 y 1. YouTube: 0–1 vistas en los cuatro últimos Shorts. Visitas reales: 26-dic,
+  1 (20:49, escritorio, IP española del mismo rango que la partida de tres del 24-dic; abrió una partida y no
+  contestó); 27-dic hasta las 13:31, 0. Jugadores: 1 y 0 (aparte, el móvil de Cristian: un Blitz en la app el 26-dic).
+  (3) Dato nuevo, historial de la página de Facebook (Meta Business Suite → Contenido → Publicado, últimos 90 días,
+  leído el 27-dic): 58 publicaciones, 54 reels. Tiempo medio visto por reel: 2 s en 21, 3 s en 16, 4 s en 10, 5 s en
+  3, 7 s en 1 y 13 s en 1. «Gancho» (reproducciones de 3 segundos entre vistas): mediana 16 % (48 reels con 40 vistas o
+  más). Los que mejor aguantaron: «Para los que pagábamos en pesetas» (8-dic: 13 s, gancho 43 %, 3 comentarios, 74
+  vistas), «¿Eres español?» (23-oct: 5 s, 32 %), «Hoy es el Día de la Constitución» (6-dic: 5 s, 24 %), «Ortografía de
+  la de toda la vida» (13-dic: 4 s, 23 %), «Los refranes de toda la vida» (7-dic: 4 s, 22 %, 2 comentarios) y el
+  gameplay «¿Nadal ganó Roland Garros en 2056?» (25-dic: 3 s, 32 %). Los creativos largos del 26-dic: gancho 6 %, 15 %
+  y 16 %. Lectura de Claude: a ese público lo paran el tema (nostalgia, «de toda la vida», identidad, la fecha del
+  día), no el formato; el formato creativo largo no mejoró nada en Facebook.
+  (4) Franja de las 10:30 en Facebook: de los cinco últimos reels de las 10:30, cuatro se quedaron sin reparto (61, 31,
+  16 y 14 vistas; el del 26-dic, 247), mientras que todos los de las 14:00 y las 20:30 llevan 216–289. Decisión de
+  Claude (prueba): el 28 y el 29-dic el reel de la mañana pasa a las 17:00 (Facebook: 14:00, 17:00 y 20:30; TikTok y
+  YouTube no cambian). Se lee con la suma diaria de vistas de reels (`FBEV22`: 432–461 con la mañana floja, 700 el
+  26-dic) y con las vistas del reel de las 17:00. Si los tres reciben su lote, se cambia el RUNBOOK; si no, se vuelve.
+  (5) Hechos los tres clips del 29-dic (7,8 s) y sustituidos los posts de la fábrica en Metricool: 10:00 (Facebook
+  17:00) `ysl-versus-20261229.mp4`, «¿Qué hay más?»: árboles en la Tierra o estrellas en la galaxia; 14:00
+  `ysl-pesetas-20261229.mp4`, un tique de bar en pesetas: «Un café, 100 pesetas. ¿Cuánto es en euros?», tres opciones
+  (formato nuevo, `ticket.html`); 18:30 (Facebook 20:30) `ysl-examen1-20261229.mp4`, examen de EGB: «Después de 8.º de
+  EGB viene…» (`examen1.html`, con marca configurable). El tique y el examen de EGB son los dos clips pensados para el
+  público de Facebook y van en sus dos franjas con reparto. El post de las 14:00 de la fábrica era solo de TikTok (clip
+  +18): ahora es TikTok + YouTube, y el reel de Facebook de las 14:00 se creó nuevo. Datos comprobados en la web:
+  1 € = 166,386 pesetas (Banco de España); la EGB tenía 8 cursos y después venían BUP o FP; unos 3 billones de árboles
+  (Nature, 2015) frente a 100.000–400.000 millones de estrellas en la Vía Láctea.
+  (6) Search Console: `/preguntas/trivial-de-nochevieja` sigue «rastreada, sin indexar» (último rastreo, 23-dic).
+  Uptodown sigue pidiendo sesión.
+  (7) Pendiente: clips del 30-dic (ronda del 28-dic); leer C2 con la nota del 29-dic, con el gancho como segundo dato;
+  decisión sobre YouTube el 30-dic (pausa o menos de 2 clips al día necesita el «sí» de Cristian).

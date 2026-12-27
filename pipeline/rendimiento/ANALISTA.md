@@ -25,6 +25,14 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    `clips.csv`, modo `refran` y los que lo sigan): léelo aparte y di si sus segundos se separan de los demás.
    Claude lee además el tiempo medio por reel en Meta Business Suite en su ronda (mismo día, sin redondeo); si su
    cifra y `FBRE13` no coinciden, apunta las dos.
+   Segundo dato por reel, el **gancho**: reproducciones de 3 segundos entre vistas (Meta Business Suite; lo apunta
+   Claude en el BRIEF). Referencia de la página, 90 días hasta el 27-dic-2026: mediana 16 % (48 reels); tiempo medio,
+   2–3 s en 37 de 54 reels. Lo mejor de ese historial: «Para los que pagábamos en pesetas» (13 s, 43 %), «¿Eres
+   español?» (5 s, 32 %), el Día de la Constitución (5 s, 24 %), ortografía y refranes «de toda la vida» (4 s,
+   22–23 %). Los tres creativos largos del 26-dic: 1–2 s y 6–16 %. El tema pesa más que el formato.
+   Franja: el reel de las 10:30 se quedó sin reparto en 4 de los 5 últimos días (14–61 vistas frente a 216–289 a
+   las 14:00 y a las 20:30). El 28 y el 29-dic el reel de la mañana va a las 17:00 (prueba): di en la nota cuántas
+   vistas tuvo cada reel por franja y la suma del día (`FBEV22`). Un reel con menos de 40 vistas no se lee.
 2. **Visitas reales a la web por día** (Railway, `http{service=YoSoyListo method=POST path=/api/visit} rollup count by
    src_ip, client_ua`, últimas 48 h): IP distintas, sin las de Cristian (79.112.–79.117.) y sin robots. Los de Meta
    salen de 31.13., 66.220., 69.63., 69.171., 129.134., 157.240. y 173.252., lleven el navegador que lleven. Di cuántas
