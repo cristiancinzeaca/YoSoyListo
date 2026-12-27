@@ -973,13 +973,14 @@ where active and text in (
 -- (players.first_src; «?» en los perfiles anteriores a ese dato), cuántos perfiles nuevos hubo y qué hicieron
 -- en ese día y los 7 siguientes. Solo lo usa /api/admin/cohorts. Sin nombres ni correos.
 --   new: perfiles creados (un perfil no es un jugador: también lo crea quien solo abre la página)
---   answered / finished: contestaron alguna pregunta / terminaron alguna partida
---   again: empezaron dos partidas o más
---   back_d1: empezaron una partida al día siguiente (null hasta que ese día ha pasado entero)
---   back_7d: empezaron una partida otro día dentro de los 7 siguientes (null hasta que pasan los 7)
+--   answered / finished: jugaron alguna partida / terminaron alguna
+--   again: jugaron dos partidas o más
+--   back_d1: jugaron una partida al día siguiente (null hasta que ese día ha pasado entero)
+--   back_7d: jugaron una partida otro día dentro de los 7 siguientes (null hasta que pasan los 7)
 --   back_so_far: lo mismo que back_7d, con lo que se sabe hasta ahora
 --   seen_later: abrieron el juego otro día (aunque no jugaran) · saved: guardaron su cuenta
--- Una «partida» es un Blitz, un Reto diario o una partida online terminada (las online solo se guardan al terminar).
+-- Una «partida» es un Blitz o un Reto diario en el que contestó al menos una pregunta, o una partida online
+-- terminada (las online solo se guardan al terminar). Abrir Blitz y dejar correr el reloj no es jugar.
 create or replace function admin_cohorts(p_days int default 30)
 returns table (cohorts jsonb)
 language sql stable as $$
@@ -996,15 +997,15 @@ language sql stable as $$
       and (p.guest_at at time zone 'Europe/Madrid')::date > (select today from tz) - least(greatest(coalesce(p_days, 30), 1), 90)
   ),
   act as (
-    select b.player_id, (b.started_at at time zone 'Europe/Madrid')::date as day, b.answered_count > 0 as answered, b.finished_at is not null as finished
+    select b.player_id, (b.started_at at time zone 'Europe/Madrid')::date as day, b.finished_at is not null as finished
     from blitz_sessions b
-    where b.player_id in (select id from g)
+    where b.answered_count > 0 and b.player_id in (select id from g)
     union all
-    select r.player_id, case when r.day ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' then r.day::date end, r.current > 0, r.status = 'done'
+    select r.player_id, case when r.day ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' then r.day::date end, r.status = 'done'
     from daily_runs r
-    where r.player_id in (select id from g)
+    where r.current > 0 and r.player_id in (select id from g)
     union all
-    select mp.player_id, (m.started_at at time zone 'Europe/Madrid')::date, true, true
+    select mp.player_id, (m.started_at at time zone 'Europe/Madrid')::date, true
     from match_players mp
     join matches m on m.id = mp.match_id
     where not mp.is_bot and mp.player_id in (select id from g)
@@ -1012,7 +1013,7 @@ language sql stable as $$
   per as (
     select g.id, g.day, g.src, g.saved, g.seen_later,
       count(a.player_id) as games,
-      coalesce(bool_or(a.answered), false) as answered,
+      count(a.player_id) > 0 as answered,
       coalesce(bool_or(a.finished), false) as finished,
       coalesce(bool_or(a.day = g.day + 1), false) as back_d1,
       coalesce(bool_or(a.day > g.day), false) as back_later

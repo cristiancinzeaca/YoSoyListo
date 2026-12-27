@@ -39,8 +39,11 @@
     if (!ss.get(key)) { ss.set(key, '1'); send({ page, src: o.src || '', ref: o.ref || '' }); }
     send({ page: page + '/' + mode, src: o.src || '', ref: o.ref || '' });
   }
-  const played = (mode) => mark('ysl_played', '/@juega', mode);
-  const finished = (mode) => mark('ysl_fin', '/@fin', mode);
+  // Modos jugados en esta página (por si el navegador no deja guardar nada en la sesión).
+  const playedHere = {};
+  const played = (mode) => { playedHere[mode] = true; mark('ysl_played', '/@juega', mode); };
+  // Terminar solo cuenta si antes contestó algo en ese modo: dejar correr el reloj no es jugar.
+  const finished = (mode) => { if (playedHere[mode] || ss.get('ysl_played_' + mode)) mark('ysl_fin', '/@fin', mode); };
   window.YSLPlayed = played;
   window.YSLFinished = finished;
 

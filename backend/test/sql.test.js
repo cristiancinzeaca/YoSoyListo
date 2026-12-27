@@ -62,7 +62,7 @@ const blitz = (id, dias, minutos, respuestas, terminado) =>
 
 test('admin_cohorts: por día de llegada y origen, quién responde, termina, repite y vuelve', { skip }, async () => {
   await db.exec('truncate players cascade; truncate blitz_sessions, daily_runs, matches cascade;');
-  // Cuatro invitados que llegaron hace 3 días por «fb_reto_pyr».
+  // Cinco invitados que llegaron hace 3 días por «fb_reto_pyr».
   await invitado('SoloPerfil', 3, 'fb_reto_pyr');
   const b = await invitado('DosRespuestas', 3, 'fb_reto_pyr');
   await blitz(b, 3, 1, 2, false);
@@ -76,6 +76,11 @@ test('admin_cohorts: por día de llegada y origen, quién responde, termina, rep
   const d = await invitado('DosBlitz', 3, 'fb_reto_pyr');
   await blitz(d, 3, 1, 9, true);
   await blitz(d, 3, 5, 7, true);
+  // Otro del mismo día que solo abre Blitz (la partida arranca sola) y deja correr el reloj sin contestar,
+  // ese día y el siguiente: no ha jugado, así que ni responde, ni termina, ni repite, ni vuelve.
+  const h = await invitado('SoloAbre', 3, 'fb_reto_pyr');
+  await blitz(h, 3, 2, 0, true);
+  await blitz(h, 2, 0, 0, false);
   // Uno de ayer por «wa_reto» que hoy ha jugado: su día siguiente aún no ha pasado entero.
   const e = await invitado('DeAyer', 1, 'wa_reto');
   await blitz(e, 0, 0, 3, true);
@@ -101,7 +106,7 @@ test('admin_cohorts: por día de llegada y origen, quién responde, termina, rep
   const filas = await cohortes('select * from admin_cohorts()');
   assert.deepEqual(filas, [
     { day: (await db.query(`select ${dia(1)} as d`)).rows[0].d, src: 'wa_reto', new: 1, answered: 1, finished: 1, again: 0, back_d1: null, back_7d: null, back_so_far: 1, seen_later: 0, saved: 0 },
-    { day: (await db.query(`select ${dia(3)} as d`)).rows[0].d, src: 'fb_reto_pyr', new: 4, answered: 3, finished: 2, again: 2, back_d1: 1, back_7d: null, back_so_far: 1, seen_later: 1, saved: 0 },
+    { day: (await db.query(`select ${dia(3)} as d`)).rows[0].d, src: 'fb_reto_pyr', new: 5, answered: 3, finished: 2, again: 2, back_d1: 1, back_7d: null, back_so_far: 1, seen_later: 1, saved: 0 },
     { day: (await db.query(`select ${dia(10)} as d`)).rows[0].d, src: '?', new: 2, answered: 1, finished: 1, again: 0, back_d1: 0, back_7d: 1, back_so_far: 1, seen_later: 0, saved: 1 },
   ]);
   assert.equal(JSON.stringify(filas).includes('RetoYVuelve'), false, 'sin nombres');

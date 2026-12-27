@@ -203,3 +203,30 @@ test('reto: la tarjeta de la app está cableada y los scripts cambiados estrenan
 - [ ] `https://www.yosoylisto.es/js/visit.js` contiene `YSLFinished`.
 - [ ] Con la clave del panel (en el Chrome de Cristian, sin mostrarla): `/api/admin/stats` trae `finished` en `visit_sources`; `/api/admin/cohorts` responde con las columnas de la Tarea 5.
 - [ ] Una entrada de prueba con la fuente `prueba_claude` (visita, primera respuesta, final y un invitado): aparece en orígenes con «Terminan» 1 y en cohortes con «Nuevos» 1. Se le dice a Cristian que esa fila es de prueba.
+
+---
+
+## Decisiones tomadas al ejecutar (27–28 dic 2026)
+
+El plan de arriba se deja como se escribió. Lo que se hizo distinto, y por qué:
+
+1. **Tarea 1.** No se añadieron `meta-external|meta-webindexer` a `BOTS`: esos navegadores ya caen por `crawl`.
+2. **Tarea 2.** `conquista.js` y `online.js` no se tocan: `visit.js` escucha el mensaje de final en el socket
+   (`cq_state` con `phase: 'end'`; `t: 'end'`), donde ya detectaba la primera respuesta. El Reto también cuenta como
+   terminado cuando `/api/daily/start` devuelve `done`.
+3. **Tarea 3.** Las tablas nuevas del panel salen de `public/admin/tables.js` (`AdminTables`), para probarlas sin
+   navegador. `test/sqlDb.js` carga `schema.sql` en varias pasadas porque el archivo no arranca en una base vacía
+   (`ad_rewards` antes que `players`; fallo anterior, no afecta a producción).
+4. **Tarea 4.** `first_src` es `robot` si el perfil lo crea un robot (navegador de robot o redes de Meta) y `android`
+   dentro de la app; la lógica está en `visits.originOf` y `origin` lleva también `ip`. Las cuentas de portal no
+   llevan fuente. En el navegador, la fuente de la página actual manda sobre la guardada en la sesión.
+5. **Tarea 5.** «Responden», «terminan» y «repiten» se cuentan en el día de llegada y los 7 siguientes. La respuesta
+   es solo `{ days, cohorts }`.
+6. **Tarea 6.** El hueco de la tarjeta se llama `r-app` (`r-play` ya era la sección de juego). La prueba es de
+   comportamiento (`test/retoClient.test.js`), no del texto de los archivos; sin prueba de las cadenas `?v=`.
+7. **Revisión final.** Blitz arranca solo al abrir la página, así que una sesión sin respuestas no es una partida:
+   `/@fin` solo se manda si en ese modo se contestó algo, y `admin_cohorts` solo cuenta partidas con al menos una
+   respuesta (o partidas online terminadas). La regla del diseño («volver = empezar una partida») se corrigió.
+8. **Comprobaciones añadidas antes de fusionar.** El arranque de producción simulado (esquema de `main` y encima el
+   nuevo, entero, dos veces), `test/pgdb.test.js` contra PostgreSQL de verdad y una partida de punta a punta en un
+   navegador con el sitio en local.

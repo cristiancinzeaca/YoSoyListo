@@ -25,8 +25,10 @@ contestan la primera pregunta por fuente; no sabe cuántos terminan una partida 
 ## Reglas
 
 - Sin cookies y sin datos personales: la tabla de cohortes no devuelve nombres ni correos.
-- «Volver» = empezar una partida otro día (Blitz, Reto o partida online terminada). El día siguiente solo se da por
-  leído cuando ese día ha pasado entero (hora de Madrid); hasta entonces el dato es «sin dato», no cero.
+- «Volver» = jugar una partida otro día: un Blitz o un Reto con al menos una pregunta contestada, o una partida
+  online terminada. (Al ejecutar se vio que Blitz arranca solo al abrir la página, así que «empezar» no bastaba:
+  una sesión sin respuestas no cuenta ni como partida, ni como terminada, ni como vuelta.) El día siguiente solo se
+  da por leído cuando ese día ha pasado entero (hora de Madrid); hasta entonces el dato es «sin dato», no cero.
 - Una cuenta creada sola no es un jugador: «nuevos» son perfiles; «respondieron» y «terminaron» son los que jugaron.
 - Nada de lo que ya devuelve `/api/admin/stats` cambia de nombre ni desaparece (lo leen tareas programadas).
 - Límites conocidos, que se aceptan: una persona en dos móviles cuenta dos veces; volver desde otro navegador no se

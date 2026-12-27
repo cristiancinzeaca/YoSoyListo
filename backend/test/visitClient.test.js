@@ -57,11 +57,14 @@ test('visit.js: al terminar avisa /@fin una vez y /@fin/<modo> una vez por modo,
   const { win, avisos, cargar } = entorno({ search: '?utm_source=fb_reto_pyr', pathname: '/reto' });
   cargar('visit.js');
   assert.deepEqual(paginas(avisos), ['/reto'], 'la visita');
+  win.YSLPlayed('reto');
+  win.YSLPlayed('blitz');
+  avisos.length = 0;
   win.YSLFinished('reto');
   win.YSLFinished('reto');
   win.YSLFinished('blitz');
   assert.deepEqual(
-    avisos.slice(1).map((a) => [a.page, a.src]),
+    avisos.map((a) => [a.page, a.src]),
     [
       ['/@fin', 'fb_reto_pyr'],
       ['/@fin/reto', 'fb_reto_pyr'],
@@ -70,12 +73,27 @@ test('visit.js: al terminar avisa /@fin una vez y /@fin/<modo> una vez por modo,
   );
 });
 
+test('visit.js: dejar que acabe una partida sin contestar nada no cuenta como partida terminada', () => {
+  const { win, avisos, cargar } = entorno({ pathname: '/blitz' });
+  cargar('visit.js');
+  win.YSLFinished('blitz');
+  assert.deepEqual(paginas(avisos), ['/blitz'], 'solo la visita');
+  win.YSLPlayed('reto');
+  win.YSLFinished('blitz');
+  assert.deepEqual(paginas(avisos), ['/blitz', '/@juega', '/@juega/reto'], 'haber jugado a otro modo no vale');
+  win.YSLPlayed('blitz');
+  win.YSLFinished('blitz');
+  assert.deepEqual(paginas(avisos).slice(3), ['/@juega/blitz', '/@fin', '/@fin/blitz']);
+});
+
 test('visit.js: con el almacenamiento de sesión bloqueado no falla y avisa con la fuente de esa página', () => {
   const { win, avisos, cargar } = entorno({ sinSesion: true, search: '?utm_source=qr_mesa' });
   cargar('visit.js');
+  assert.doesNotThrow(() => win.YSLPlayed('reto'));
+  avisos.length = 0;
   assert.doesNotThrow(() => win.YSLFinished('reto'));
   assert.deepEqual(
-    avisos.slice(1).map((a) => [a.page, a.src]),
+    avisos.map((a) => [a.page, a.src]),
     [
       ['/@fin', 'qr_mesa'],
       ['/@fin/reto', 'qr_mesa'],
