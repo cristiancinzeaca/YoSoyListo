@@ -30,16 +30,25 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    2–3 s en 37 de 54 reels. Lo mejor de ese historial: «Para los que pagábamos en pesetas» (13 s, 43 %), «¿Eres
    español?» (5 s, 32 %), el Día de la Constitución (5 s, 24 %), ortografía y refranes «de toda la vida» (4 s,
    22–23 %). Los tres creativos largos del 26-dic: 1–2 s y 6–16 %. El tema pesa más que el formato.
-   Franja: el reel de las 10:30 se quedó sin reparto en 4 de los 5 últimos días (14–61 vistas frente a 216–289 a
-   las 14:00 y a las 20:30). El 28 y el 29-dic el reel de la mañana va a las 17:00 (prueba): di en la nota cuántas
-   vistas tuvo cada reel por franja y la suma del día (`FBEV22`). Un reel con menos de 40 vistas no se lee.
+   Primera lectura por encima de la referencia (ronda de Claude, 28-dic, Meta Business Suite): el versus corto del
+   27-dic a las 14:00 («¿Qué pesa más: una nube o un elefante?», 9 s) tuvo 551 vistas, 6 s de media y 33 % de
+   gancho; la pausa corta de las 20:30, 233 vistas, 2 s y 18 % (igual que la pausa larga del 26-dic: el formato
+   «pausa» se deja); el examen de las 10:30, 17 vistas (no se lee). El versus se repite el 28-dic (20:30), el 29-dic
+   (17:00) y el 30-dic (14:00, misma franja que el del 27-dic, con tema de identidad: «¿Qué hay más en España?»):
+   di si el formato sostiene los 5 s con sus 3 primeros reels y aparta el efecto de la franja.
+   Franja: el reel de las 10:30 se quedó sin reparto en 5 de los 6 últimos días (14–61 vistas frente a 216–551 a
+   las 14:00 y a las 20:30). El 28, el 29 y el 30-dic el reel de la mañana va a las 17:00 (prueba): di en la nota
+   cuántas vistas tuvo cada reel por franja y la suma del día (`FBEV22`). Un reel con menos de 40 vistas no se lee.
 2. **Visitas reales a la web por día** (Railway, `http{service=YoSoyListo method=POST path=/api/visit} rollup count by
    src_ip, client_ua`, últimas 48 h): IP distintas, sin las de Cristian (79.112.–79.117.) y sin robots. Los de Meta
    salen de 31.13., 66.220., 69.63., 69.171., 129.134., 157.240. y 173.252., lleven el navegador que lleven. Di cuántas
    son de móvil y cuántas de la app de TikTok o de Facebook. Base, 19–25 dic: 8 IP en siete días (3 de una misma
    partida, el 24-dic), ninguna de móvil, más 1 de la app de TikTok; los clips de esa semana sumaron unas 11.700 vistas
    entre TikTok y Facebook. Objetivo: 5 al día.
-3. **Jugadores por día** (consulta de Railway de abajo).
+3. **Jugadores por día** (consulta de Railway de abajo). Desde el 28-dic el sitio guarda de dónde llegó cada
+   perfil de invitado: Claude lee en su ronda `/api/admin/cohorts` (hace falta la clave del panel) y apunta en el
+   BRIEF los jugadores nuevos por fuente (los que contestan, no los perfiles) y, cuando el día haya pasado entero,
+   los que vuelven. Las fuentes `prueba_claude` y el invitado `Listo848405` del 27-dic son pruebas: fuera de la cuenta.
 
 Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan reglas de ellas.
 

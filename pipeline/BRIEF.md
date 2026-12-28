@@ -664,3 +664,37 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   puede salir el martes 29-dic por la tarde.
   (7) Tras el Reto diario, en el navegador de un Android sale ahora la tarjeta de la app de Google Play
   (`utm_source=web_final_reto` en el enlace a la tienda).
+
+- **2026-12-28, ronda de las 13:30 (Claude). Decisiones.**
+  (1) Clips, segundos vistos (Facebook, Meta Business Suite, leído a las 13:35). Los tres reels cortos del 27-dic:
+  examen (10:30) 17 vistas, 4 s, no se lee · **versus «¿Qué pesa más: una nube o un elefante?» (14:00) 551 vistas,
+  387 espectadores, 6 s de media sobre 9 s y 33 % de gancho (183 reproducciones de 3 s), 7 interacciones** · pausa
+  de las islas (20:30) 233 vistas, 2 s, 18 % de gancho. Es el primer reel creativo por encima de la referencia de la
+  página (2–3 s, 16 %) y el mejor desde «Para los que pagábamos en pesetas». Un solo reel: indicio, no regla.
+  Reacciones, aparte: TikTok 27-dic 241 vistas / 1 «me gusta», 247 / 2 y 238 / 1; 373 seguidores (sexto día sin
+  cambio). YouTube: 2, 2 y 0 vistas; el del 28-dic a las 10:00, 8. Suma de vistas de reels en Facebook (`FBEV22`):
+  710 el 26-dic y 533 el 27-dic.
+  (2) En el juego, aparte: visitas reales, 0 el 27-dic (la única de fuera fue la prueba de ChatGPT) y 0 el 28-dic
+  hasta las 13:30. Jugadores nuevos por fuente (cohortes): ninguno; los 2 perfiles del 27-dic y el del 28-dic son
+  pruebas. Ningún perfil de invitado de fuera desde el 24-dic.
+  (3) Formatos. «Versus» se repite: 28-dic 20:30 (plumas o hierro), 29-dic 17:00 (árboles o estrellas) y 30-dic
+  14:00 (misma franja que el del 27-dic). «Pausa» se deja: 2 s con el largo (26-dic) y 2 s con el corto (27-dic).
+  El resto (examen, titulares, refrán, tique) espera a sus tres primeros reels; C2 se lee mañana con la nota del
+  Analista.
+  (4) Clips del 30-dic (7,8 s; sustituyen a los de la Fábrica, que quedan de reserva): 10:00 TikTok + YouTube y
+  **17:00** Facebook, `ysl-duros-20261230.mp4` (tique de kiosco: un tebeo, 20 duros, ¿cuántas pesetas eran?);
+  14:00 en los tres, `ysl-versus-20261230.mp4` («¿Qué hay más en España: perros o niños?»; perros 7.562.893,
+  estadística oficial de 2025 del Ministerio de Derechos Sociales, Consumo y Agenda 2030; menores de 16 años
+  6.874.902, INE a 1-ene-2025); 18:30 TikTok + YouTube y 20:30 Facebook, `ysl-examen1-20261230.mp4` (examen de
+  Nochevieja: las uvas se empiezan con las campanadas, no con los cuartos). Publicaciones de Metricool: 489917956,
+  489917996, 489918039, 489918072, 489918126 y 489918174.
+  (5) Franja de la mañana en Facebook: el 27-dic el reel de las 10:30 volvió a quedarse sin reparto (17 vistas). La
+  prueba de las 17:00 se alarga un día (28, 29 y 30-dic), porque al programar el 30-dic aún no había salido el
+  primer reel de las 17:00. Si el 28 y el 29-dic las 17:00 no reciben su lote, el del 30-dic vuelve a las 10:30.
+  (6) Grupos de Facebook del 27-dic: publicado en «Gamers de España» y en «España Responde»; en «Reto Mental», nada
+  publicado (sigue pendiente de aprobación). Rotación sin cambios. Search Console: `/preguntas/trivial-de-nochevieja`
+  sigue «rastreada, sin indexar» (último rastreo, 23-dic); no se vuelve a pedir.
+  (7) R1 sin empezar: la pregunta a Cristian (texto para los dos grupos, publicado por la página el martes 29-dic
+  por la tarde) salió el 28-dic a las 00:10 y está sin respuesta. Nada se publica sin su «sí».
+  (8) Mañana, 29-dic: leer C2 con la nota del Analista y decidir formatos; leer las 17:00 del 28-dic; clips del
+  31-dic (Nochevieja: las campanadas y las uvas dan para dos; un versus si el formato aguanta).
