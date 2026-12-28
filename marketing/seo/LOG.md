@@ -79,3 +79,11 @@
   Inspección de URL (24-dic): portada indexada → indexación solicitada OK (cambió el 23-dic). «Descubierta, sin indexar» → indexación
   solicitada OK: /preguntas/trivial-de-peliculas-de-navidad, /preguntas/trivial-de-navidad-en-el-mundo,
   /actualidad/loteria-de-navidad-2026-historia-del-sorteo y /actualidad/solsticio-de-invierno-2026-dia-mas-corto.
+
+- 2026-12-28 (tarea semanal, racimo «trivial», prioridad Navidad/Reyes): 2 páginas nuevas con título «Trivial de…», intro que enlaza
+  a la portada con el ancla «trivial online gratis», en el sitemap y en los enlaces de /preguntas:
+  https://www.yosoylisto.es/preguntas/trivial-de-villancicos (25 preguntas nuevas, etiqueta «villancicos», en arte.json) y
+  https://www.yosoylisto.es/preguntas/trivial-de-navidad-para-ninos (24 preguntas nuevas, etiqueta «navidad-ninos», en general.json).
+  seed.sql regenerado (1499 preguntas). «Trivial para adultos» (siguiente del plan) se deja para otra semana: el juego tiene un modo
+  adulto con preguntas de sexo y conviene que Cristian decida antes si esa página debe enlazarlo o no.
+  Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).
