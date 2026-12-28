@@ -229,6 +229,22 @@ const THEMES = {
       'Un trivial de Navidad en el mundo con respuestas para descubrir cómo se celebra fuera de España: el pollo frito de Japón, el Krampus de Austria, Sinterklaas en los Países Bajos, la Wigilia polaca, las posadas de México o la Navidad en la playa de Australia. Leed las preguntas en voz alta y a ver quién ha viajado más sin salir de casa. Y si queréis seguir, jugad a nuestro [[trivial online gratis]] contra otros jugadores.',
     filter: (q) => q.tag === 'navidad-mundo',
   },
+  'trivial-de-villancicos': {
+    name: 'Trivial de villancicos',
+    title: 'Trivial de villancicos y canciones de Navidad con respuestas',
+    desc: 'Trivial de villancicos y canciones de Navidad con respuestas: zambomba, Noche de paz, El tamborilero, Mariah Carey, Wham!, Feliz Navidad y El cascanueces.',
+    intro:
+      'Un trivial de villancicos y canciones de Navidad con respuestas para afinar el oído entre turrón y turrón: de la zambomba, la botella de anís y los villancicos de siempre a «Blanca Navidad», «Last Christmas», «Feliz Navidad» o «All I Want for Christmas Is You». Hay preguntas para quien solo canta en Nochebuena y otras para melómanos de verdad. Si os quedáis con ganas de más, echad una partida a nuestro [[trivial online gratis]] con preguntas de todas las categorías.',
+    filter: (q) => q.tag === 'villancicos',
+  },
+  'trivial-de-navidad-para-ninos': {
+    name: 'Trivial de Navidad para niños',
+    title: 'Trivial de Navidad para niños con respuestas',
+    desc: 'Trivial de Navidad para niños con respuestas: Papá Noel, los renos, el belén, el muñeco de nieve, el calendario de Adviento y los dulces navideños.',
+    intro:
+      'Un trivial de Navidad para niños con preguntas fáciles y sus respuestas: Papá Noel y sus renos, el belén, el árbol, el muñeco de nieve, el calendario de Adviento y los dulces de estas fiestas. Es ideal para jugar en familia durante las vacaciones o en clase antes de Reyes: un adulto lee la pregunta, los peques piensan y luego se toca «Ver respuesta». Y cuando acabéis, podéis seguir con nuestro [[trivial online gratis]] desde el móvil o la tablet.',
+    filter: (q) => q.tag === 'navidad-ninos',
+  },
   mitologia: {
     name: 'Mitología',
     title: 'Preguntas de mitología con respuestas',
