@@ -173,5 +173,23 @@
   "nota": "Localizada el 24-dic-2026: la web de tests de cultura general en español buen-saber.com (ToMedia, Varsovia) enlaza esta página y el grupo https://www.facebook.com/groups/triviasparatodos. Tests de 15 preguntas con gancho «Media 9/15». Sin abrir en Facebook (no deja leer): seguidores y actividad sin dato. Candidata a 5.ª página de Facebook.",
   "estado": "por verificar",
   "en_metricool": false
+ },
+ {
+  "nombre": "Caba Quiz - Trivia",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/channel/UCrq4Afi8yecX414TUEJ2FVQ",
+  "tipo": "creador",
+  "nota": "Localizada el 28-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@cabaquiztrivia/, datos del 28-dic-2026; el identificador del canal sale de esa ficha): 237 K suscriptores, 119 vídeos, 31.145.178 vistas totales, 6,17 M de vistas y +22 K suscriptores en 28 días, país Chile. Formato «elige un botón» (sí, no, tal vez, nunca): 2,77 M (6-jul-2026), 2,4 M (9-abr-2026) y 1,56 M (7-sep-2026); «¿Reconoces su VOZ? Adivina 50 Personajes de Películas» (7-nov-2026), 2,63 M. Publica poco: 1 vídeo en 28 días (7-dic-2026, 12,86 K). Sin abrir en YouTube; sin dato de si publica Shorts.",
+  "estado": "activa",
+  "en_metricool": false
+ },
+ {
+  "nombre": "FlashQuiz",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/@flashquizfc",
+  "tipo": "creador",
+  "nota": "Localizada el 28-dic-2026 en vidIQ (https://vidiq.com/youtube-stats/channel/@flashquizfc/, copia del 27-nov-2026): 96,6 K suscriptores, 79 vídeos, 12.355.542 vistas totales, 3.761.538 en 28 días (31-oct a 27-nov), país Uruguay. Quiz visual de fútbol en español, escalera de 10 («¿Puedes ADIVINAR estos 10 FUTBOLISTAS BRASILEÑOS?», 13-oct-2026, 2,36 M); algunos con #shorts en el título (728,6 K el 25-oct-2026). URL formada con el identificador que da vidIQ; sin abrir en YouTube y con datos de hace un mes.",
+  "estado": "por verificar",
+  "en_metricool": false
  }
 ]

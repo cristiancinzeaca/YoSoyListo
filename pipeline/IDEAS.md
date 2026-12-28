@@ -46,7 +46,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    título: «Can You Guess These 10 Football Players by Picture?» (5-oct-2026, 462,94 K), «Can You Guess All 10
    Football Legends?» (7-nov, 341,92 K), «Guess 10 Flags From EASY to IMPOSSIBLE» (28-oct, 255,75 K)
    (https://vidiq.com/youtube-stats/channel/@playquizoraquiz/, datos del 21-nov-2026; son sus mejores vídeos, no una
-   mediana, y son de imágenes, no de texto) · esfuerzo alto · estado: `por verificar`.
+   mediana, y son de imágenes, no de texto). En español (vidIQ, copia del 27-nov-2026, leído el 28-dic-2026):
+   FlashQuiz (Uruguay, 96,6 K suscriptores con 79 vídeos, 3.761.538 vistas en 28 días) hace escaleras de 10 de fútbol
+   por la imagen: «¿Puedes ADIVINAR estos 10 FUTBOLISTAS BRASILEÑOS?» (13-oct-2026), 2,36 M; con #shorts en el título,
+   «…estas CAMISETAS del MUNDIAL?» (25-oct), 728,6 K (https://vidiq.com/youtube-stats/channel/@flashquizfc/; mejores
+   vídeos, no mediana; caras y escudos ajenos, que nosotros no usaríamos) · esfuerzo alto · estado: `por verificar`.
 5. **Pregunta sin respuesta correcta** («¿pensamos igual?», «¿y tú?») para que el público conteste en comentarios ·
    evidencia (dos cuentas, 21-dic-2026): en PlayQuiz - Trivia «Di una CANCIÓN con la PALABRA... ¿Pensamos Igual?»
    (16-dic) es su vídeo más visto de la semana, 44.753 vistas frente a mediana 13.342
@@ -65,7 +69,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    (23-ene-2026), 6,84 M, su vídeo más visto (https://vidiq.com/youtube-stats/channel/@thequizshow/, 23-oct-2026);
    Chiko Quiz, «Elige un botón...!» (18-jun-2026), 859,14 K
    (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/, 23-dic-2026); en PlayQuiz (21-dic) solo 8.544, bajo
-   su mediana; sin dato de si son Shorts · adaptación: un clip a la semana
+   su mediana; sin dato de si son Shorts. Tercer canal (vidIQ, 28-dic-2026): Caba Quiz - Trivia (Chile, 237 K
+   suscriptores) tiene 3 de sus 5 vídeos más vistos con «elige un botón: sí, no, tal vez, nunca»: 2,77 M (6-jul-2026),
+   2,4 M (9-abr) y 1,56 M (7-sep), frente a mediana de 70,2 K en sus 30 últimos
+   (https://vidiq.com/youtube-stats/channel/@cabaquiztrivia/); sin dato de si son Shorts. PlayQuiz, 21–28 dic: su
+   «¡ELIGE UN BOTÓN!» lleva 22.497, justo su mediana · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
 6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia (vidIQ, leído el
@@ -73,7 +81,8 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    adivinar la PELÍCULA con LOS EMOJIS» (4-feb-2026), 5,63 M, y otros dos de emojis con 276,38 K y 203,72 K
    (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/); Quizora, Shorts de 10 futbolistas o banderas por la
    imagen, 255,75–462,94 K (ver idea 4); Quiz Kingdom (EE. UU., 858 K), «Guess and Learn ALL 49 FLAGS Of ASIA»
-   (26-may-2023), 9,11 M (https://vidiq.com/youtube-stats/channel/@quizkingdomyt/, 2-dic-2026). Sin dato de si los de
+   (26-may-2023), 9,11 M (https://vidiq.com/youtube-stats/channel/@quizkingdomyt/, 2-dic-2026); FlashQuiz, en español
+   (ver idea 4, 28-dic-2026). Sin dato de si los de
    Chiko y Quiz Kingdom son Shorts · adaptación: con imágenes propias o libres (banderas, siluetas, emojis), nunca
    logos, caras ni personajes ajenos · esfuerzo alto · estado: `por verificar`.
 7. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
