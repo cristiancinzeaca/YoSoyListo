@@ -59,3 +59,6 @@ fecha,hora,id,tipo,modo,tema,gancho,dur_s,archivo,prueba
 2026-12-30,10:00,20261230d,creativo,ticket,"tique de kiosco en duros: un tebeo, 20 duros, ¿cuántas pesetas eran? (100 pesetas; 1 duro = 5 pesetas)",¿TE ACUERDAS? 🥹,7.8,ysl-duros-20261230.mp4,C1-creativo+corto+publico-fb
 2026-12-30,14:00,20261230e,creativo,versus,"¿qué hay más en España: perros o niños de 0 a 15 años? (perros: 7.562.893, estadística oficial de 2025; menores de 16: 6.874.902, INE a 1-ene-2025)",¿QUÉ HAY MÁS EN ESPAÑA?,7.8,ysl-versus-20261230.mp4,C1-creativo+corto+publico-fb
 2026-12-30,18:30,20261230f,creativo,examen,examen de Nochevieja: las uvas se empiezan con… las campanadas (no con los cuartos),Examen de Nochevieja 🍇,7.8,ysl-examen1-20261230.mp4,C1-creativo+corto+publico-fb+tema-fiestas
+2026-12-31,10:00,20261231a,pregunta,-,En Nochevieja ¿cuántas uvas se comen con las campanadas? (12),¡NOCHEVIEJA! 🥂,12.5,ysl-trivia-20261231a.mp4,P2-directo+P3-android+tema-fiestas
+2026-12-31,14:00,20261231,gameplay,blitz,"Hamlet → Dickens, capital de Francia → Burdeos, PlayStation → Nintendo",¿BURDEOS CAPITAL DE FRANCIA?,26.0,ysl-gameplay-20261231.mp4,P3-android
+2026-12-31,18:30,20261231b,pregunta,-,¿Cuántos huesos tiene un tiburón? (ninguno: cartílago),¿LO SABÍAS? 🧠,13.1,ysl-trivia-20261231b.mp4,P1-pregunta+P2-directo+P3-android
