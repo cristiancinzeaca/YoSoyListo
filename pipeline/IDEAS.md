@@ -107,6 +107,23 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    publicaciones con mediana de 3 reacciones y 0 comentarios; las 11 que piden comentar o elegir, 0–1 comentarios. Sin cifras
    propias: nuestra página solo publica reels · adaptación: imagen con el diseño del juego y una pregunta del banco;
    es texto público nuevo, así que necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
+10. **Preguntas de definición o de lengua** («¿qué es…?», «¿qué significa…?», «¿cuál es el gentilicio de…?») · elegir
+   del banco preguntas que piden definir una palabra o un concepto de colegio que el público cree saber · evidencia (una
+   cuenta, Metricool, 22–28 dic, leído el 29-dic-2026): en Preguntas Fáciles por Tomi Munaretto, 4 preguntas sueltas de
+   este tipo («¿QUÉ es LA DENSIDAD?», 24-dic, 31.525 vistas y 93 comentarios, https://www.youtube.com/watch?v=Q0AzNFf066Y;
+   «¿QUÉ significa DIALOGAR?», 22-dic, 16.694; «¿QUÉ es UN DEPREDADOR?», 24-dic, 11.437; «¿CUÁL es EL GENTILICIO?»,
+   24-dic, 9.115) tienen mediana de 14.066 vistas y 3,4 comentarios por 1.000 vistas, frente a 6.641 y 1,9 en sus 12
+   preguntas sueltas de dato (capitales, cuentas, fechas). Clasificación mía, vídeos de edades distintas, entrevista en la
+   calle y no clip de texto; sin dato de si son Shorts · adaptación: sin texto nuevo, solo escoger esas preguntas del
+   banco (lengua, ciencia básica) para una franja · esfuerzo bajo · estado: `por verificar`.
+11. **Una persona jugando a cámara** (vídeo «POV» o de reacción a una partida) · evidencia (indirecta, campañas con
+   creadores): Puzzlit (trivia, iOS) pasó de menos de 1.000 a casi 9.600 descargas mundiales la semana del 13-abr-2026
+   tras pedir a creadores y embajadores universitarios vídeos «POV» y de reacción en TikTok, a la vez que lanzaba un
+   modo en directo (https://mwm.ai/articles/puzzlit-puzzles-made-social-explodes-2026-04-13, leído el 29-dic-2026;
+   descargas estimadas; la causa es lectura del autor; sin dato de si se pagó); Trivia Royale, 2,5 M de descargas en 3
+   semanas con creadores de TikTok jugando sin guion (TechCrunch, 10-jul-2020; nota del 22-dic). En contra: nuestra
+   prueba de gameplay sin persona (idea 1) se cerró sin resultado · adaptación: solo con alguien que quiera salir como
+   la marca, nunca Cristian a título personal; hoy no hay nadie ni herramienta · esfuerzo alto · estado: `necesita herramienta`.
 
 ## Probadas o descartadas
 
