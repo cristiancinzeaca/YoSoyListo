@@ -753,3 +753,16 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (10) **Mañana, 30-dic:** leer los tres reels del 29-dic (tique de pesetas, versus a las 17:00 y examen de EGB),
   segundo día de las 17:00; YouTube, solo propuesta (pausar o bajar de 2 clips al día necesita el «sí» de
   Cristian); clips del 1-ene (Año Nuevo: versus y refrán; tique o examen según lo que digan sus primeras lecturas).
+- **2026-12-29, 19:05 (Claude). R1 EMPEZADA.** Cristian aprobó el 29-dic a las 14:11 («Da») que la página publique
+  esta tarde la invitación al Reto diario en los dos grupos. Publicada como Yo Soy Listo, solo texto con el enlace
+  (Facebook añade la tarjeta del sitio): «PREGUNTAS Y RESPUESTAS» a las 19:02 (`fb_reto_pyr`) y «Fanaticos del Saber
+  y Ganar» a las 19:03 (`fb_reto_syg`). Las dos salieron publicadas al momento, sin aprobación pendiente. Antes de
+  publicar: `/reto` cargaba (abierto sin etiqueta) y las notificaciones de la página no tenían ningún aviso.
+  **AVISO PARA «Grupos FB»:** hasta el 31-dic a las 19:05, ninguna publicación ni comentario nuestro en esos dos
+  grupos (índices 17 y 3 de `grupos.json`). La rotación no los toca ni el 30 ni el 31-dic (el 17 vuelve el 2-ene y
+  el 3 el 4-ene).
+  **Lectura:** por fuente, en `/api/admin/cohorts` y en `visit_sources` (nuevos, respondieron, terminaron); las
+  vueltas al día siguiente se leen desde el 31-dic. Umbral de trabajo: 20 jugadores nuevos de fuera del círculo,
+  5 de ellos con dos días de juego en la semana (hasta el 5-ene). La invitación de WhatsApp (`wa_reto`) es de
+  Cristian, si la envía. Para el Analista: `fb_reto_pyr` y `fb_reto_syg` son jugadores de fuera de verdad; van
+  aparte de los clips y de las pruebas.
