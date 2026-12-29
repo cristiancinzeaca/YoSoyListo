@@ -704,3 +704,52 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   por la tarde) salió el 28-dic a las 00:10 y está sin respuesta. Nada se publica sin su «sí».
   (8) Mañana, 29-dic: leer C2 con la nota del Analista y decidir formatos; leer las 17:00 del 28-dic; clips del
   31-dic (Nochevieja: las campanadas y las uvas dan para dos; un versus si el formato aguanta).
+- **2026-12-29, ronda de las 13:30 (Claude). Decisiones.**
+  (1) **C2, leída: no se cumple como clase, sí por formato.** Segundos vistos (Meta Business Suite, 29-dic a las
+  13:36) de los reels creativos del 26 al 28-dic que recibieron lote: largos 1 · 2 · 2; cortos 6 (versus «nube o
+  elefante») · 2 (pausa) · 5 (refrán, 28-dic 14:05: 344 vistas, 237 espectadores, 102 vistas de 3 s, 30 %) · 2
+  (titulares, 28-dic 17:04: 231 vistas, 38 de 3 s, 16 %) · 5 (versus «plumas o hierro», 28-dic 20:31: 273 vistas,
+  87 de 3 s, 32 %); el examen del 27-dic, sin lectura (17 vistas). Mediana de los 8: 2 s, por debajo del umbral
+  de 5 s. Por formato: versus 6 s y 5 s (2 de 2, en dos franjas y con dos temas), refrán 5 s (1 de 1); todo lo
+  demás, 1–2 s. Lo que tienen en común los dos que aguantan: una sola pregunta que se entiende de un vistazo y la
+  respuesta al final. Los que caen piden leer (tres titulares) o no dejan nada pendiente (pausa).
+  (2) **Formatos.** Versus se repite (tercer reel hoy a las 17:00, «árboles o estrellas»; cuarto el 30-dic; dos
+  más el 31-dic). Refrán se repite (segundo reel el 31-dic a las 20:30). Titulares: 1 reel, 2 s y gancho del 16 %;
+  no se hace otro para Facebook hasta leer los demás formatos (en TikTok fue el clip con más vistas desde el
+  21-dic, 437, y en YouTube el único con reparto, 62: lo atribuyo al tema del día, no al formato). Pausa, fuera
+  desde el 28-dic. Tique (pesetas hoy a las 14:00, duros mañana a las 17:00) y examen (EGB hoy a las 20:30,
+  Nochevieja mañana a las 20:30): primera lectura mañana.
+  (3) **Franja de las 17:00, primer día: a favor.** El reel del 28-dic a las 17:04 recibió su lote (231 vistas,
+  196 espectadores; a las 10:30 se quedaba en 13–17). El reel de la mañana del 31-dic va también a las 17:00.
+  Veredicto con el 29 y el 30-dic.
+  (4) **Clips del 31-dic (Nochevieja), hechos y programados:** 10:00 TikTok + YouTube y 17:00 Facebook,
+  `ysl-reloj-20261231.mp4` (versus «¿qué es más antiguo?»: el reloj de la Puerta del Sol, de 1866, o la Torre
+  Eiffel, de 1889); 14:00 en las tres redes, `ysl-uvas-20261231.mp4` (versus «¿cuánto hay entre uva y uva?»:
+  3 segundos entre campanada y campanada en la Puerta del Sol); 18:30 TikTok + YouTube y 20:30 Facebook,
+  `ysl-refran-20261231.mp4` (refrán con emojis «Año nuevo, vida nueva»). Publicaciones de Metricool: 492015075,
+  492015145, 492015202, 492015237, 492015291 y 492015321. Los tres clips de la fábrica quedan de reserva.
+  Plantilla: `versus.html` admite un dibujo SVG por lado (`left.svg` / `right.svg`) cuando no hay emoji del objeto
+  (la torre Eiffel está dibujada: 🗼 es la de Tokio).
+  (5) **La cadena: 0 visitas reales y 0 jugadores de fuera** el 28-dic (día completo) y el 29-dic hasta las 13:35.
+  Corrección a la nota del Analista del 28-dic: el «jugador» del 27-dic a las 22:14 (escritorio Linux, por
+  Cloudflare, Blitz de 14 respuestas) es la prueba que Cristian encargó a ChatGPT (invitado `Listo848405`) y el del
+  26-dic abrió un Blitz sin responder: C1 lleva 0 de 5 jugadores de fuera, no 2. El invitado nuevo de hoy a las
+  05:11 con origen `android` es el robot de pruebas de Google Play (emulador `sdk_gphone_arm64`, red de Google
+  108.177., 37 avisos en 7 minutos, 0 respuestas): tampoco cuenta. La cohorte del 27-dic (las 2 pruebas) ya se
+  puede leer: 0 volvieron al día siguiente.
+  (6) **TikTok, 28-dic:** titulares 437 vistas y 3 me gusta; refrán 255 y 1; versus 234, 2 me gusta y 1 compartido.
+  374 seguidores (+1, primer cambio desde el 21-dic). C1: 10 clips creativos con dato, 19 reacciones (1,9 por
+  clip; base 4,4; umbral 13,3). YouTube: titulares 62 vistas, el resto 0–8; 12 suscriptores; `YTEV02` 14 el 26-dic.
+  `FBEV22`: 611 el 27-dic y 545 el 28-dic.
+  (7) **Grupos de Facebook del 28-dic:** publicado en «Cultura General y de todo un poco» (titulares) y en
+  «Fanaticos del Saber y Ganar» (versus, 16:37). «Yo estuve en EGB» ya no se abre con la página («Este contenido
+  no está disponible», 29-dic a las 13:50): o nos han quitado o el grupo ya no existe. La tarea de grupos lo salta
+  cuando le toque; la rotación no cambia (sustituirlo es unirse a otro grupo y eso necesita el «sí» de Cristian).
+  (8) **R1 sin empezar:** sin respuesta de Cristian (preguntado el 28-dic a las 00:10 y en el informe del 28-dic).
+  No se repite la pregunta. Nada se publica sin su «sí».
+  (9) **Propuesta nueva para Cristian** (cambio en el sitio, necesita su «Da»): que el panel marque como robot el
+  emulador de Google Play (`sdk_gphone` en el navegador o red 108.177.), igual que ya hace con Meta; hoy sale como
+  un visitante «android» y como un invitado nuevo.
+  (10) **Mañana, 30-dic:** leer los tres reels del 29-dic (tique de pesetas, versus a las 17:00 y examen de EGB),
+  segundo día de las 17:00; YouTube, solo propuesta (pausar o bajar de 2 clips al día necesita el «sí» de
+  Cristian); clips del 1-ene (Año Nuevo: versus y refrán; tique o examen según lo que digan sus primeras lecturas).

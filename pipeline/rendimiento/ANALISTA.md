@@ -49,6 +49,13 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    perfil de invitado: Claude lee en su ronda `/api/admin/cohorts` (hace falta la clave del panel) y apunta en el
    BRIEF los jugadores nuevos por fuente (los que contestan, no los perfiles) y, cuando el día haya pasado entero,
    los que vuelven. Las fuentes `prueba_claude` y el invitado `Listo848405` del 27-dic son pruebas: fuera de la cuenta.
+   El visitante del 27-dic a las 22:14 (escritorio Linux, por Cloudflare, Blitz de 14 respuestas) ES ese invitado
+   de prueba (la prueba que Cristian encargó a ChatGPT): no es un jugador. Tampoco lo son los avisos de la app con
+   navegador `sdk_gphone…` desde redes de Google (108.177.): es el robot de pruebas de Google Play (29-dic, 05:11).
+   Un «jugador» es quien responde al menos una pregunta: abrir un Blitz sin responder no cuenta.
+   Estado de los formatos en Facebook (ronda de Claude del 29-dic, segundos de Meta Business Suite): versus 6 s y
+   5 s y refrán 5 s, se repiten; titulares 2 s, en pausa para Facebook; pausa, fuera; tique y examen, sin lectura
+   todavía. C2 quedó leída el 29-dic (mediana 2 s: no se cumple como clase): no hace falta seguirla.
 
 Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan reglas de ellas.
 
