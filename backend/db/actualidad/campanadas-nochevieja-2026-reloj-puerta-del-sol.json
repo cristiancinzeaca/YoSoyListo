@@ -1,0 +1,35 @@
+{
+  "slug": "campanadas-nochevieja-2026-reloj-puerta-del-sol",
+  "date": "2026-12-29",
+  "category": "general",
+  "title": "Campanadas de Nochevieja 2026: test del reloj de la Puerta del Sol",
+  "h1": "Campanadas 2026: de la Puerta del Sol al Obradoiro. ¿Cuánto sabes de las doce uvas?",
+  "description": "TVE da las Campanadas desde Sol y Mediaset desde Santiago. Pon a prueba lo que sabes del reloj de Sol, las uvas y la Nochevieja en el mundo en 15 preguntas.",
+  "news": "La noche del 31 de diciembre de 2026, Jesús Vázquez, Silvia Abril y Manuel Carrasco darán las Campanadas en La 1 desde la Puerta del Sol de Madrid. Telecinco y Cuatro se trasladan a la plaza del Obradoiro de Santiago de Compostela, con Ion Aramendi y María Lamela en el balcón del Pazo de Raxoi y una réplica del reloj de la torre de la Berenguela. En Antena 3 y laSexta repiten Cristina Pedroche y Alberto Chicote.",
+  "intro": [
+    "Cada 31 de diciembre millones de personas en España miran a la misma esfera con doce uvas en la mano. Este año la tradición llega con novedades: un trío nuevo en Televisión Española y una cadena privada que deja Madrid para despedir el año en Galicia, con un reloj gallego de un solo puntero como protagonista. La pregunta de siempre sigue en el aire: ¿quién se atraganta antes, tú o el que tienes al lado?",
+    "Detrás del ritual hay más historia de la que parece: un relojero leonés que triunfó en Londres, un edificio del siglo XVIII que hoy es la sede del Gobierno regional madrileño y costumbres de fin de año que cambian de un país a otro. Te proponemos 15 preguntas para calentar antes de las uvas. Responde y despliega cada solución para comprobar si aciertas."
+  ],
+  "sources": [
+    { "title": "Artículo 14: quién presenta las Campanadas 2026-2027 en cada cadena", "url": "https://www.articulo14.es/cultura/quien-presenta-las-campanadas-2026-2027-en-cada-cadena-de-cristina-pedroche-al-nuevo-trio-de-tve-20261211.html" },
+    { "title": "FormulaTV: Ion Aramendi y María Lamela darán las Campanadas desde Santiago", "url": "https://www.formulatv.com/noticias/ion-aramendi-maria-lamela-campanadas-2027-mediaset-138808/" },
+    { "title": "Comunidad de Madrid: historia del reloj de la Puerta del Sol", "url": "https://www.comunidad.madrid/archivos/images/ACTIVIDADES/DESCUBRE/RELOJ_PUERTASOL_BIS/EL_RELOJ.pdf" }
+  ],
+  "questions": [
+    ["¿Qué trío presenta las Campanadas de 2026 en La 1 desde la Puerta del Sol?", "Jesús Vázquez, Silvia Abril y Manuel Carrasco", ["Chenoa, David y José Muñoz", "Andreu Buenafuente, Silvia Abril y David Broncano", "Anne Igartiburu, Ana Obregón y Manuel Carrasco"], 1, "El año anterior las dieron Chenoa y Estopa."],
+    ["¿Desde qué ciudad dan Telecinco y Cuatro las Campanadas de 2026?", "Santiago de Compostela", ["Salamanca", "Toledo", "Oviedo"], 1, "Se emiten desde el balcón del Pazo de Raxoi, en la plaza del Obradoiro."],
+    ["¿Qué torre de Santiago tiene el reloj del que Mediaset ha hecho una réplica para sus Campanadas?", "La torre de la Berenguela", ["La Giralda", "La torre de Hércules", "La torre del Oro"], 3, "El reloj original, de 1831, tiene un único puntero y hay que darle cuerda a diario."],
+    ["¿Qué pareja da las Campanadas de Antena 3 por undécimo año consecutivo?", "Cristina Pedroche y Alberto Chicote", ["Paula Vázquez y Carlos Sobera", "Anne Igartiburu y Ramón García", "Lalachus y David Broncano"], 1, null],
+    ["¿En qué edificio de la Puerta del Sol está el reloj de las Campanadas?", "La Real Casa de Correos", ["El Palacio Real", "La Casa de la Panadería", "El Palacio de Cibeles"], 1, "Hoy es la sede de la Presidencia de la Comunidad de Madrid."],
+    ["¿Qué relojero regaló a Madrid el reloj de la Puerta del Sol?", "José Rodríguez de Losada", ["Abraham-Louis Breguet", "Juanelo Turriano", "Edward John Dent"], 2, "Nacido en la provincia de León, hizo carrera y fortuna como relojero en Londres."],
+    ["¿En qué año se inauguró el reloj de la Puerta del Sol?", "1866", ["1808", "1898", "1931"], 2, "Se puso en marcha el 19 de noviembre de 1866."],
+    ["¿Qué arquitecto francés dirigió la construcción de la Real Casa de Correos en el siglo XVIII?", "Jaime Marquet", ["Juan de Villanueva", "Francesco Sabatini", "Ventura Rodríguez"], 3, "Sustituyó a Ventura Rodríguez y terminó el edificio en 1768, en el reinado de Carlos III."],
+    ["¿Qué suena en el reloj de Sol justo antes de las doce campanadas?", "Los cuartos", ["Los carillones", "Los avisos", "Las vísperas"], 1, "Mucha gente se confunde y empieza a comer uvas con los cuartos."],
+    ["¿Qué placa del suelo de la Puerta del Sol marca el origen de las carreteras radiales de España?", "El Kilómetro Cero", ["La Rosa de los Vientos", "El Meridiano de Madrid", "La Milla de Oro"], 1, "Se colocó en 1950 frente a la Real Casa de Correos."],
+    ["¿Qué escultura, símbolo de Madrid, se encuentra en la Puerta del Sol?", "El Oso y el Madroño", ["La Mariblanca de Cibeles", "El Ángel Caído", "La fuente de Neptuno"], 1, null],
+    ["¿Qué carrera popular se corre en Madrid cada 31 de diciembre?", "La San Silvestre Vallecana", ["El Maratón de Madrid", "La Behobia", "La Carrera de la Mujer"], 1, "Termina en el estadio del Rayo Vallecano, en Vallecas."],
+    ["¿Qué país es el primero del mundo en recibir el Año Nuevo?", "Kiribati", ["Nueva Zelanda", "Japón", "Australia"], 3, "Sus islas de la Línea están en el huso UTC+14, el más adelantado del planeta."],
+    ["¿Qué es, en realidad, el Big Ben de Londres?", "La campana mayor de la torre del Palacio de Westminster", ["El reloj del Parlamento escocés", "La torre de la catedral de San Pablo", "Un cañón que se dispara en Nochevieja"], 2, "La torre se llama oficialmente Torre Isabel desde 2012."],
+    ["¿Cómo se llama la Nochevieja en Escocia?", "Hogmanay", ["Halloween", "Boxing Day", "Burns Night"], 3, "Burns Night, en cambio, se celebra el 25 de enero en honor al poeta Robert Burns."]
+  ]
+}
