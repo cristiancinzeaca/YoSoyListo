@@ -802,3 +802,67 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   5 de ellos con dos días de juego en la semana (hasta el 5-ene). La invitación de WhatsApp (`wa_reto`) es de
   Cristian, si la envía. Para el Analista: `fb_reto_pyr` y `fb_reto_syg` son jugadores de fuera de verdad; van
   aparte de los clips y de las pruebas.
+- **2026-12-30, ronda de las 13:30 (Claude). Decisiones.**
+  (1) **R1, primera lectura (18,5 h después de publicar):** las dos invitaciones siguen publicadas; 0 reacciones,
+  0 comentarios, ninguna notificación ni aviso. `/reto` se pidió 288 veces desde las 18:55 del 29-dic: 278 son de
+  `facebookexternalhit` y las otras 10, de nuestra comprobación desde el ordenador de Cristian y de robots
+  (escáneres de enlaces de Meta desde 57.141. con navegador de móvil, un escáner en AWS desde 35.86., Tencent Cloud,
+  Google Cloud ×2, Amazonbot y un Firefox de Linux desde 185.193. que no mandó aviso). **0 visitas de personas y
+  0 jugadores desde los grupos.** Los 4 perfiles `fb_reto_pyr` del 29-dic (19:02–19:03) son esos escáneres
+  (0 respuestas): fuera de la cuenta, como las pruebas. No hay `fb_reto_syg` ni `wa_reto`. El silencio sigue hasta
+  el 31-dic a las 19:05; se lee otra vez mañana. Si la ventana se cierra en cero, toca cambiar la distribución
+  (anfitrión que juega primero y enseña su puntuación real; en los grupos, una publicación nativa con el resultado
+  en vez de un segundo enlace). Cualquier texto público nuevo necesita el «sí» de Cristian.
+  (2) **Jugadores:** 29-dic, 1 jugador nuevo de verdad, en la app de Android (17:41; Samsung SM-A075M, red 181.78.,
+  América Latina; un Blitz terminado, 5 respuestas). Es el primer jugador de fuera desde que se mide (cohorte
+  `android`: 2 nuevos, 1 respondió, 1 terminó; el otro es el robot de Google Play). No ha vuelto todavía (30-dic,
+  13:50). 30-dic hasta las 13:50: 0 visitas de personas y 0 jugadores. Cuenta para R1 (1 de 20) y para C1 (1 de 5).
+  (3) **Segundos vistos en Facebook (Meta Business Suite, 30-dic a las 13:40), reels del 29-dic:** tique «pesetas»
+  (14:02) 137 vistas · 118 espectadores · 2 s · 25 a los 3 s (18 %); versus «árboles o estrellas» (17:09) 269 · 206 ·
+  4 s · 76 (28 %); examen «EGB» (20:32) 214 · 185 · 2 s · 37 (17 %). Versus: 6, 5 y 4 s en tres reels (mediana
+  5 s; «¿Qué pesa más?» 6 y 5 s, «¿Qué hay más?» 4 s). Refrán: 5 s (un reel). Tique y examen: 2 s en su primera
+  lectura; su segundo reel sale hoy (duros a las 17:00 y examen de Nochevieja a las 20:30). **Decisión:** versus y
+  refrán siguen (son los únicos que aguantan 4–6 s); no se hacen más tiques ni exámenes hasta leer su segundo reel.
+  (4) **Las 17:00, día 2:** 269 vistas, el reel más visto del 29-dic (día 1, 28-dic: 231). El reel de la mañana
+  sigue a las 17:00 en Facebook el 31-dic y el 1-ene; mañana se lee el tercer día y se cierra la prueba.
+  (5) **TikTok, clips del 29-dic:** versus «árboles o estrellas» 244 vistas · 8 me gusta (el mejor dato de
+  reacciones de la serie creativa); tique «pesetas» 237 · 0; examen «EGB» 205 · 1. 374 seguidores (sin cambio).
+  **C1:** 13 clips creativos con dato, 28 reacciones (2,15 por clip; umbral 13,3) y 1 jugador de fuera entre el
+  26-dic y hoy (umbral 5 hasta el 1-ene). Va camino de no cumplirse; se lee el 4-ene, como estaba previsto.
+  (6) **YouTube (el plan pedía una propuesta para hoy):** el Short de hoy, 0 vistas a las 3 h; los del 29-dic, 0, 2
+  y 0; los del 28-dic, 2, 16 y 62 (titulares de los Inocentes); 12 suscriptores, 68 vídeos. El feed sigue sin probar
+  los clips desde el 17-dic. Propuesta que se le lleva a Cristian: YouTube se queda en automático (va en la misma
+  publicación que TikTok: coste cero) y no se le dedica trabajo propio; no se pausa ni se baja de 2 clips (eso
+  necesita su «sí»); se mira otra vez el 16-ene, con el umbral del plan. No se cambia nada en el canal.
+  (7) **AVISO · ElevenLabs no genera voz desde el 29-dic (~17:08):** la suscripción está en `past_due` (última
+  factura sin pagar; plan creator, 38.114 de 174.294 créditos usados) y cada generación falla con `charging_failed`.
+  Por eso la Fábrica de las 02:13 del 30-dic no dejó ni clips ni publicaciones para el 1-ene. Solo Cristian puede
+  pagar la factura (avisado hoy). **Hasta que esté pagada:** la Fábrica no reintenta la voz ni publica nada (si la
+  generación falla, lo deja dicho en su nota y termina); los clips de cada día los hace Claude en la ronda de las
+  13:30 con voz reciclada de los lotes 27–31 (solo la pregunta inicial) y música.
+  (8) **Clips del 1-ene (hechos hoy por Claude, voz reciclada; programados en Metricool):** versus «¿Qué hay más en
+  2027: viernes o lunes?» (53 viernes, 52 lunes), a las 10:00 en TikTok y YouTube (`494047094`) y a las 17:00 en
+  Facebook (`494047132`); versus «¿Qué pesa más: un litro de agua o un litro de aceite?», a las 14:00 (`494047160`
+  y `494047184`); refrán «A quien madruga, Dios le ayuda», a las 18:30 (`494047209`) y a las 20:30 en Facebook
+  (`494047232`). `pipeline/days/2027-01-01.json` y `clips.csv` (`20270101d`, `e` y `f`) ya están. Cristian tiene
+  los tres archivos y los textos.
+  (9) **Grupos de Facebook del 29-dic:** publicado en «Españoles en Francia..» (tique) y en «Españoles y españolas
+  en Suiza» (examen de EGB); en «SABER Y GANAR ESPAÑA» no se ve ninguna publicación nuestra (sigue pendiente de
+  aprobación).
+  (10) **Fallo de medición encontrado hoy (arreglarlo es un cambio en el sitio: necesita el «Da» de Cristian).** El
+  filtro de robots de Meta por red no funciona en producción. Indicio: dos de los cuatro `POST /api/players/portal`
+  del 29-dic (19:02–19:03) llegaron desde la red de Meta 173.252. (registro de Railway) y sus perfiles quedaron como
+  `fb_reto_pyr`, no como `robot`. Comprobación (hoy, 13:50, desde el navegador de Cristian): un aviso `/api/visit`
+  con la cabecera `X-Forwarded-For` escrita a mano con una dirección de Meta se descarta; el de control, sin esa
+  cabecera, se cuenta. Causa: el sitio saca la dirección del visitante de `X-Forwarded-For` (`trust proxy 1`), y en
+  Railway esa cabecera no es la dirección real (si la petición la trae, llega tal cual; y los `POST` de Meta
+  tampoco se reconocieron). La cabecera que Railway documenta para la dirección del cliente es `X-Real-IP`. Afecta
+  al origen de los perfiles (`first_src`), al aviso de visitas (filtro de Meta y huella de «únicos»), al límite de
+  peticiones y al tope de conexiones del multijugador. **Mientras no se arregle:** «nuevos» por fuente puede traer
+  escáneres, así que solo cuenta quien responde al menos una pregunta, y las visitas se cruzan con `src_ip` del
+  registro de Railway, como hasta ahora. La visita `prueba_claude` de hoy a las 13:50 es el control de esa
+  comprobación: fuera de la cuenta.
+  (11) **Mañana, 31-dic:** R1 (la ventana de silencio acaba a las 19:05: la ronda de las 13:30 no publica nada en
+  esos dos grupos; las vueltas del día siguiente ya se pueden leer); segundo reel de tique («duros», hoy a las
+  17:00) y de examen («Nochevieja», hoy a las 20:30); reel de hoy a las 14:00 (versus «perros o niños»); tercer día
+  de las 17:00; clips del 2-ene (con voz nueva si ElevenLabs ya está pagado; si no, reciclada).

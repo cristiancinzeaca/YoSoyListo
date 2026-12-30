@@ -53,9 +53,19 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    de prueba (la prueba que Cristian encargó a ChatGPT): no es un jugador. Tampoco lo son los avisos de la app con
    navegador `sdk_gphone…` desde redes de Google (108.177.): es el robot de pruebas de Google Play (29-dic, 05:11).
    Un «jugador» es quien responde al menos una pregunta: abrir un Blitz sin responder no cuenta.
-   Estado de los formatos en Facebook (ronda de Claude del 29-dic, segundos de Meta Business Suite): versus 6 s y
-   5 s y refrán 5 s, se repiten; titulares 2 s, en pausa para Facebook; pausa, fuera; tique y examen, sin lectura
-   todavía. C2 quedó leída el 29-dic (mediana 2 s: no se cumple como clase): no hace falta seguirla.
+   Los 4 perfiles `fb_reto_pyr` del 29-dic a las 19:02–19:03 son escáneres de enlaces (Meta, desde 57.141. y
+   173.252., y un escáner en AWS, desde 35.86.): 0 respuestas, fuera de la cuenta. Ojo (30-dic): el filtro de Meta
+   por red no funciona todavía en producción (el sitio lee la dirección de `X-Forwarded-For`, que en Railway no es
+   la del visitante), así que «nuevos» por fuente puede traer escáneres: cuenta siempre los que respondieron
+   (`answered`) y saca las visitas de `src_ip` del registro de Railway. Toda fuente `prueba_…` es una prueba de
+   Claude (la visita `prueba_claude` del 30-dic a las 13:50 también).
+   Estado de los formatos en Facebook (ronda de Claude del 30-dic, segundos de Meta Business Suite): versus 6, 5 y
+   4 s y refrán 5 s, se repiten; titulares 2 s, en pausa para Facebook; pausa, fuera; tique 2 s y examen 2 s en su
+   primera lectura (el segundo reel de cada uno se lee el 31-dic; hasta entonces no se hacen más). C2 quedó leída el
+   29-dic (mediana 2 s: no se cumple como clase): no hace falta seguirla.
+   ElevenLabs no genera voz desde el 29-dic por la tarde (factura sin pagar): la Fábrica no dejó clips el 30-dic y
+   los de cada día los hace Claude en su ronda con voz reciclada. No es un fallo de publicación: no avises a
+   Cristian por eso (ya lo sabe por Claude).
 
 Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan reglas de ellas.
 
