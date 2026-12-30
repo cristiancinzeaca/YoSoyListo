@@ -26,6 +26,7 @@ const weekly = require('../modules/weekly/service');
 const chat = require('../modules/chat/service');
 const seoPages = require('../modules/seo/pages');
 const actualidad = require('../modules/seo/actualidad');
+const { parejaPage } = require('../modules/adult/page');
 const { attachMultiplayer } = require('../modules/multiplayer/hub');
 const { attachFiestaNeon } = require('../modules/fiesta-neon/hub');
 
@@ -200,8 +201,12 @@ function createApp() {
   });
 
   // Duelos y salas usan la misma página; el código de sala va en ?c=XXXXX.
-  app.get(['/conquista', '/pareja'], (req, res) => {
+  app.get('/conquista', (req, res) => {
     res.set('Cache-Control', 'no-cache').sendFile(path.join(PUBLIC_DIR, 'conquista.html'));
+  });
+  // La variante para dos con preguntas +18: la misma página con sus pantallas rellenas (modules/adult/page.js).
+  app.get('/pareja', (req, res) => {
+    res.set('Cache-Control', 'no-cache').type('html').send(parejaPage(PUBLIC_DIR));
   });
 
   app.get(['/duelo', '/sala'], (req, res) => {
