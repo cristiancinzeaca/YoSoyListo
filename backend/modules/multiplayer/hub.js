@@ -13,6 +13,7 @@ const cqPersist = require('../conquista/persist');
 const shop = require('../shop/service');
 const countries = require('../countries/service');
 const chat = require('../chat/service');
+const { clientIp } = require('../../core/clientIp');
 const adultQuestions = require('../adult/questions');
 const englishQuestions = require('../english/questions');
 
@@ -677,7 +678,7 @@ function attachMultiplayer(server, deps = {}) {
   }
 
   wss.on('connection', (ws, req) => {
-    const ip = (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress;
+    const ip = clientIp(req);
     if ((ipCounts.get(ip) || 0) >= MAX_CONNECTIONS_PER_IP) {
       ws.close(4029, 'too many connections');
       return;

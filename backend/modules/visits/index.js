@@ -5,6 +5,7 @@
 // solo en memoria y se tira a medianoche; a la base de datos llegan únicamente los totales.
 const crypto = require('crypto');
 const { getDb } = require('../../core/db');
+const { clientIp } = require('../../core/clientIp');
 
 const FLUSH_MS = 60_000;
 const BOTS = /bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp\/|telegrambot|discordbot|headless|lighthouse|pingdom|uptime|curl|wget|python|node-fetch|axios|go-http/i;
@@ -134,12 +135,13 @@ function createVisits({ flushMs = FLUSH_MS } = {}) {
   function beacon(req, res) {
     res.status(204).end();
     const ua = req.get('user-agent') || '';
-    if (BOTS.test(ua) || isMetaIp(req.ip)) return;
+    const ip = clientIp(req);
+    if (BOTS.test(ua) || isMetaIp(ip)) return;
     const b = req.body && typeof req.body === 'object' ? req.body : {};
     const page = String(b.page || '/').slice(0, 120);
     if (!page.startsWith('/') || SKIP.test(page)) return;
     const fake = {
-      ip: req.ip,
+      ip,
       path: page,
       hostname: req.hostname,
       query: { utm_source: typeof b.src === 'string' ? b.src : '' },

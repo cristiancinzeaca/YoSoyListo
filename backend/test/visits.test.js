@@ -4,10 +4,12 @@ const { createVisits, isMetaIp } = require('../modules/visits');
 
 const CHROME_MOVIL = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36';
 
-// Un aviso como el que manda la página (visit.js), con la IP y el navegador de quien lo manda.
+// Un aviso como el que manda la página (visit.js), tal como llega en producción: el proxy de Railway pone la
+// dirección de quien lo manda en X-Real-IP. req.ip no dice quién es (sale de X-Forwarded-For, que escribe
+// quien hace la petición).
 function aviso(visits, body, { ip = '83.46.10.20', ua = CHROME_MOVIL } = {}) {
-  const headers = { 'user-agent': ua };
-  const req = { ip, body, hostname: 'www.yosoylisto.es', get: (k) => headers[k.toLowerCase()] };
+  const headers = { 'user-agent': ua, 'x-real-ip': ip };
+  const req = { ip: '100.64.0.2', body, hostname: 'www.yosoylisto.es', get: (k) => headers[k.toLowerCase()] };
   const res = { status() { return this; }, end() {} };
   visits.beacon(req, res);
 }

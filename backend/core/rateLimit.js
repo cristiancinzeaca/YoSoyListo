@@ -1,4 +1,5 @@
 const { httpError } = require('./http');
+const { clientIp } = require('./clientIp');
 
 // Límite de peticiones en memoria por IP. Suficiente para una sola instancia;
 // si algún día hay varias, habrá que moverlo a Redis o a la base de datos.
@@ -14,7 +15,7 @@ function rateLimit({ windowMs, max }) {
 
   return (req, res, next) => {
     const now = Date.now();
-    const ip = req.ip || 'unknown';
+    const ip = clientIp(req) || 'unknown';
     let entry = hits.get(ip);
     if (!entry || entry.resetAt <= now) {
       entry = { count: 0, resetAt: now + windowMs };
