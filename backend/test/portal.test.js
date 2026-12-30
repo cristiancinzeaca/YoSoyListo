@@ -211,7 +211,7 @@ test('invitado de la web: se guarda la fuente de su primera entrada', async () =
   assert.equal(await fuente({ source: 'web' }, { 'User-Agent': `${movil} YoSoyListoApp/1` }), 'android');
   // Un robot que abre el enlace también crea un perfil: se apunta como robot, no como la fuente del enlace.
   assert.equal(await fuente({ source: 'web', src: 'fb_reto_pyr' }, { 'User-Agent': 'facebookexternalhit/1.1' }), 'robot');
-  assert.equal(await fuente({ source: 'web', src: 'fb_reto_pyr' }, { 'X-Forwarded-For': '173.252.83.4' }), 'robot', 'robot de Meta con navegador normal');
+  assert.equal(await fuente({ source: 'web', src: 'fb_reto_pyr' }, { 'X-Real-IP': '173.252.83.4' }), 'robot', 'robot de Meta con navegador normal');
   assert.equal(await fuente({ source: 'crazygames', src: 'fb_reto_pyr' }), null, 'las cuentas de portal no llevan fuente');
 });
 

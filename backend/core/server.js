@@ -55,7 +55,9 @@ const isPortalPath = (p) => p === '/portal' || p.startsWith('/portal/');
 function createApp() {
   const app = express();
   app.disable('x-powered-by');
-  // Railway pone un proxy delante: así req.ip es la IP real del jugador.
+  // Railway pone un proxy delante: con esto req.protocol y req.hostname son los de la petición original.
+  // Ojo: req.ip NO es la dirección del visitante (sale de X-Forwarded-For, que escribe quien hace la petición).
+  // Para eso está clientIp(req), en core/clientIp.js.
   app.set('trust proxy', 1);
 
   // Las páginas de /portal se pueden meter en un iframe (CrazyGames y otros portales de juegos);

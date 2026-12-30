@@ -1,5 +1,6 @@
 const express = require('express');
 const { rateLimit } = require('../../core/rateLimit');
+const { clientIp } = require('../../core/clientIp');
 const { requirePlayer } = require('./auth');
 const service = require('./service');
 const shop = require('../shop/service');
@@ -13,7 +14,7 @@ router.post('/', (req, res) => {
 
 // Portales de juegos: se juega al momento, sin registrarse (una cuenta anónima por navegador).
 router.post('/portal', rateLimit({ windowMs: 60 * 60_000, max: 120 }), async (req, res) => {
-  const origin = { src: req.body?.src, ref: req.body?.ref, ua: req.get('user-agent'), ip: req.ip, hostname: req.hostname };
+  const origin = { src: req.body?.src, ref: req.body?.ref, ua: req.get('user-agent'), ip: clientIp(req), hostname: req.hostname };
   res.status(201).json(await service.createPortal(String(req.body?.source || ''), { onCreated: shop.grantWelcome, origin }));
 });
 
