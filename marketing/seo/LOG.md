@@ -87,3 +87,12 @@
   seed.sql regenerado (1499 preguntas). «Trivial para adultos» (siguiente del plan) se deja para otra semana: el juego tiene un modo
   adulto con preguntas de sexo y conviene que Cristian decida antes si esa página debe enlazarlo o no.
   Posiciones: no consultadas en esta ejecución (sin acceso a Search Console).
+- 2026-12-30 (a raíz de una auditoría externa que mandó Cristian, con su «Ok»): (1) `/reto`, `/mundo` y `/campana` llevan ahora
+  dirección canónica y etiquetas para compartir (título y descripción de la propia página e imagen `og-image.jpg`); `/conquista`,
+  canónica, `og:url` e imagen con la dirección completa (antes era relativa). (2) El texto del modo +18 ya no va en la página
+  general de la Conquista: las cuatro pantallas de `/pareja` (aviso de edad, menú y espera) se sirven solo en `/pareja`
+  (`backend/modules/adult/`); en `conquista.html` van vacías. `/pareja` sigue bloqueada en robots.txt. Motivo: `/conquista` es la
+  página del botón principal y está en el sitemap; además, el 24-dic había salido en Search Console la consulta «escort» (2 impr.,
+  pos. 2), que no corresponde a ninguna pregunta del sitio. Pendiente de decidir con Cristian: la portada lleva oculto en el HTML
+  el aviso del modo +18 («preguntas picantes sobre sexo y cuerpo») con enlace a `/pareja`. Pruebas: `backend/test/share.test.js`
+  y el juego recorrido en un navegador (/conquista, /portal/conquista y /pareja, también como adulto). No hay páginas nuevas.

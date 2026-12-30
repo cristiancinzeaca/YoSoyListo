@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Conquista · Yo Soy Listo</title>
   <meta name="description" content="Conquista España pregunta a pregunta: tres jugadores, un mapa y un castillo para cada uno.">
+  <link rel="canonical" href="https://www.yosoylisto.es/conquista">
   <meta property="og:title" content="Conquista · Yo Soy Listo">
   <meta property="og:description" content="¿Quién conquistará España? Juego de preguntas online para 3 jugadores.">
-  <meta property="og:image" content="/img/og-image.jpg">
+  <meta property="og:url" content="https://www.yosoylisto.es/conquista">
+  <meta property="og:image" content="https://www.yosoylisto.es/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1b1035">
   <link rel="icon" href="/img/favicon-48.png" type="image/png" sizes="48x48">
@@ -28,44 +30,13 @@
       <h1>Conectando…</h1>
     </section>
 
-    <!-- Modo +18 -->
-    <section id="s-x18-gate" class="center-screen" hidden>
-      <div class="x18-badge">18+</div>
-      <h1>Solo para mayores de edad</h1>
-      <p>Este modo tiene preguntas de contenido sexual explícito y solo está disponible a partir de los 18 años.</p>
-      <a class="btn" href="/">Volver al inicio</a>
-    </section>
-
-    <section id="s-x18-warn" class="center-screen" hidden>
-      <div class="x18-badge">18+</div>
-      <h1>Conquista en pareja</h1>
-      <p>Un duelo por el mapa de España a dos jugadores con preguntas sobre sexo, cuerpo, reproducción y salud sexual. Contiene lenguaje y temas sexuales explícitos.</p>
-      <p class="x18-small">Respeta siempre a la otra persona. Si alguien te molesta, usa «Reportar» y «Bloquear» en el chat.</p>
-      <button class="btn" type="button" id="x18-accept">Tengo más de 18 años, entrar</button>
-      <a class="btn btn-secondary" href="/">Salir</a>
-    </section>
-
-    <section id="s-x18-menu" class="center-screen" hidden>
-      <div class="x18-badge">18+</div>
-      <h1>Conquista en pareja</h1>
-      <p>¿Con quién quieres jugar?</p>
-      <button class="btn" type="button" id="x18-private">💞 Con mi pareja (código privado)</button>
-      <button class="btn btn-secondary" type="button" id="x18-random">🎲 Con otra persona +18</button>
-      <form class="x18-join" id="x18-join">
-        <input type="text" id="x18-code" maxlength="8" placeholder="Código" autocomplete="off" autocapitalize="characters">
-        <button class="btn btn-secondary" type="submit">Unirme</button>
-      </form>
-    </section>
-
-    <section id="s-x18-wait" class="center-screen" hidden>
-      <div class="x18-badge">18+</div>
-      <h1>Esperando a tu pareja…</h1>
-      <p>Pásale este código o el enlace:</p>
-      <div class="x18-code" id="x18-mycode">-----</div>
-      <button class="btn" type="button" id="x18-share">📨 Enviar invitación</button>
-      <button class="btn btn-secondary" type="button" id="x18-bot">🤖 Jugar contra un bot</button>
-      <button class="btn btn-secondary" type="button" id="x18-cancel">Cancelar</button>
-    </section>
+    <!--variante:inicio-->
+    <!-- Estas cuatro pantallas van vacías aquí: el servidor las rellena en la variante que las usa (modules/adult/page.js). -->
+    <section id="s-x18-gate" class="center-screen" hidden></section>
+    <section id="s-x18-warn" class="center-screen" hidden></section>
+    <section id="s-x18-menu" class="center-screen" hidden></section>
+    <section id="s-x18-wait" class="center-screen" hidden></section>
+    <!--variante:fin-->
 
     <section id="s-cq-lobby" class="center-screen" hidden>
       <h1>🏰 Conquista con amigos</h1>
