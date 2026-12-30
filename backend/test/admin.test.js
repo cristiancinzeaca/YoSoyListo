@@ -67,32 +67,3 @@ test('cohortes de invitados: solo con la clave, por día y origen, sin nombres',
     server.close();
   }
 });
-
-// TEMPORAL (30-dic-2026): se quita junto con /api/admin/debug/ip.
-test('diagnóstico temporal de direcciones: solo con la clave y sin direcciones completas', async () => {
-  process.env.ADMIN_KEY = 'clave-de-prueba';
-  setDbForTests(createFakeDb());
-  const server = createApp().listen(0);
-  await new Promise((r) => server.once('listening', r));
-  const base = `http://127.0.0.1:${server.address().port}`;
-  try {
-    assert.equal((await fetch(`${base}/api/admin/debug/ip`)).status, 401);
-    const res = await fetch(`${base}/api/admin/debug/ip`, {
-      headers: { 'X-Admin-Key': 'clave-de-prueba', 'X-Real-IP': '83.46.10.20', 'X-Forwarded-For': '1.2.3.4, 83.46.10.20', Cookie: 'sesion=secreta' },
-    });
-    assert.equal(res.status, 200);
-    const text = await res.text();
-    for (const secreto of ['83.46.10.20', '1.2.3.4', 'clave-de-prueba', 'secreta']) assert.equal(text.includes(secreto), false, secreto);
-    const d = JSON.parse(text);
-    const real = d.lines.find((l) => l.name === 'x-real-ip');
-    const fwd = d.lines.find((l) => l.name === 'x-forwarded-for');
-    assert.deepEqual(real.entries.map((e) => e.show), ['83.46.x.x']);
-    assert.deepEqual(fwd.entries.map((e) => e.show), ['1.2.x.x', '83.46.x.x']);
-    assert.equal(fwd.entries[1].fp, real.entries[0].fp, 'la misma dirección da la misma huella');
-    assert.notEqual(fwd.entries[0].fp, real.entries[0].fp);
-    assert.equal(d.clientIp.fp, real.entries[0].fp);
-    assert.ok(d.headerNames.includes('x-admin-key') && d.headerNames.includes('cookie'), 'los nombres sí, los valores no');
-  } finally {
-    server.close();
-  }
-});
