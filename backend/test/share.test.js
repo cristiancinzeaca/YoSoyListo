@@ -72,3 +72,9 @@ test('/pareja: conserva sus pantallas +18 y no se presenta como /conquista', asy
   assert.equal(doc.includes('rel="canonical"'), false, 'sin dirección canónica, como hasta ahora');
   assert.equal(meta(doc, 'og:url'), undefined);
 });
+
+test('portada: el aviso del modo +18 no va en el HTML (el script lo crea solo para adultos)', async () => {
+  const doc = await html('/');
+  for (const re of [/sexo/i, /solo adultos/i, /en pareja/i, /18\+|\+18/, /href="\/pareja"/]) assert.equal(re.test(doc), false, String(re));
+  assert.ok(doc.includes('<div id="x18-slot" hidden></div>'), 'queda el hueco donde el script pone el aviso');
+});
