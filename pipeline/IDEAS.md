@@ -73,7 +73,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    suscriptores) tiene 3 de sus 5 vídeos más vistos con «elige un botón: sí, no, tal vez, nunca»: 2,77 M (6-jul-2026),
    2,4 M (9-abr) y 1,56 M (7-sep), frente a mediana de 70,2 K en sus 30 últimos
    (https://vidiq.com/youtube-stats/channel/@cabaquiztrivia/); sin dato de si son Shorts. PlayQuiz, 21–28 dic: su
-   «¡ELIGE UN BOTÓN!» lleva 22.497, justo su mediana · adaptación: un clip a la semana
+   «¡ELIGE UN BOTÓN!» lleva 22.497, justo su mediana. En portugués (vidIQ, datos del 1-dic-2026, leído el 30-dic-2026):
+   Guizito Quiz (Brasil, 987 K suscriptores, 82 vídeos), «Não Diga o Mesmo Que Eu» («no digas lo mismo que yo»,
+   25-feb-2026), 1,37 M, quinto de sus vídeos más vistos (https://vidiq.com/youtube-stats/channel/@guizitoquiz/; un
+   vídeo, canal sin publicar desde el 8-may-2026; sin dato de si es Short) · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
 6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia (vidIQ, leído el
@@ -82,7 +85,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    (https://vidiq.com/youtube-stats/channel/@chikoquiztrivia/); Quizora, Shorts de 10 futbolistas o banderas por la
    imagen, 255,75–462,94 K (ver idea 4); Quiz Kingdom (EE. UU., 858 K), «Guess and Learn ALL 49 FLAGS Of ASIA»
    (26-may-2023), 9,11 M (https://vidiq.com/youtube-stats/channel/@quizkingdomyt/, 2-dic-2026); FlashQuiz, en español
-   (ver idea 4, 28-dic-2026). Sin dato de si los de
+   (ver idea 4, 28-dic-2026); Guizito Quiz (Brasil, 987 K), 4 de sus 5 vídeos más vistos son «adivina la canción por
+   los emojis»: 1,64 M (7-ene-2026), 1,62 M (7-dic-2025), 1,5 M (8-feb-2026) y 1,41 M (26-oct-2025); el último, del
+   8-may-2026, 62,92 K (https://vidiq.com/youtube-stats/channel/@guizitoquiz/, datos del 1-dic-2026, leído el
+   30-dic-2026; canciones ajenas: nosotros, solo los emojis). Sin dato de si los de
    Chiko y Quiz Kingdom son Shorts · adaptación: con imágenes propias o libres (banderas, siluetas, emojis), nunca
    logos, caras ni personajes ajenos · esfuerzo alto · estado: `por verificar`.
 7. **Serie con nombre y número** (p. ej. «El fallo del día #12») para que el público reconozca el formato y siga la
@@ -113,7 +119,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    este tipo («¿QUÉ es LA DENSIDAD?», 24-dic, 31.525 vistas y 93 comentarios, https://www.youtube.com/watch?v=Q0AzNFf066Y;
    «¿QUÉ significa DIALOGAR?», 22-dic, 16.694; «¿QUÉ es UN DEPREDADOR?», 24-dic, 11.437; «¿CUÁL es EL GENTILICIO?»,
    24-dic, 9.115) tienen mediana de 14.066 vistas y 3,4 comentarios por 1.000 vistas, frente a 6.641 y 1,9 en sus 12
-   preguntas sueltas de dato (capitales, cuentas, fechas). Clasificación mía, vídeos de edades distintas, entrevista en la
+   preguntas sueltas de dato (capitales, cuentas, fechas). Metricool, 23–30 dic (leído el 30-dic-2026): ya no llega al
+   umbral; quedan 3 de este tipo (34.150, 12.548 y 9.617; mediana 12.548) frente a 12 de dato con mediana 7.621 (1,6
+   veces); las 5 sueltas nuevas son de dato. Clasificación mía, vídeos de edades distintas, entrevista en la
    calle y no clip de texto; sin dato de si son Shorts · adaptación: sin texto nuevo, solo escoger esas preguntas del
    banco (lengua, ciencia básica) para una franja · esfuerzo bajo · estado: `por verificar`.
 11. **Una persona jugando a cámara** (vídeo «POV» o de reacción a una partida) · evidencia (indirecta, campañas con
@@ -124,6 +132,16 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    semanas con creadores de TikTok jugando sin guion (TechCrunch, 10-jul-2020; nota del 22-dic). En contra: nuestra
    prueba de gameplay sin persona (idea 1) se cerró sin resultado · adaptación: solo con alguien que quiera salir como
    la marca, nunca Cristian a título personal; hoy no hay nadie ni herramienta · esfuerzo alto · estado: `necesita herramienta`.
+12. **«¿Acierta o falla?» con cuenta atrás** · un clip de partida real que se para justo antes de que el jugador
+   conteste: «¿acierta o falla? Tienes 3 segundos», y luego se ve lo que pasó · evidencia (una cuenta, otro nicho,
+   leído el 30-dic-2026): Guessify (Moldavia, en inglés, 23,3 K suscriptores, 107 vídeos, 69.679.819 vistas totales)
+   tiene sus 5 vídeos más vistos con ese formato sobre maniobras de coche: «3 Seconds to Guess… Save or Crash?»
+   (26-jul-2026), 17,99 M; «He Had ONE Chance to Save It…» (11-ago), 13,51 M; «Crash or Perfect Save?» (21-jul),
+   12,67 M; 6,75 M y 3,96 M (https://vidiq.com/youtube-stats/channel/@guessify123/, datos del 20-nov-2026). En contra:
+   su último vídeo (16-oct-2026) lleva 53,95 K y no publicó nada en los 28 días siguientes; son sus mejores vídeos, no
+   una mediana; sin dato de si son Shorts; no es trivia; y nuestra prueba de gameplay (idea 1) se cerró sin resultado ·
+   adaptación: con nuestras propias partidas grabadas, nunca con vídeos ajenos; el cartel «¿acierta o falla?» es texto
+   público nuevo y necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
 
 ## Probadas o descartadas
 
