@@ -93,6 +93,8 @@
   general de la Conquista: las cuatro pantallas de `/pareja` (aviso de edad, menú y espera) se sirven solo en `/pareja`
   (`backend/modules/adult/`); en `conquista.html` van vacías. `/pareja` sigue bloqueada en robots.txt. Motivo: `/conquista` es la
   página del botón principal y está en el sitemap; además, el 24-dic había salido en Search Console la consulta «escort» (2 impr.,
-  pos. 2), que no corresponde a ninguna pregunta del sitio. Pendiente de decidir con Cristian: la portada lleva oculto en el HTML
-  el aviso del modo +18 («preguntas picantes sobre sexo y cuerpo») con enlace a `/pareja`. Pruebas: `backend/test/share.test.js`
-  y el juego recorrido en un navegador (/conquista, /portal/conquista y /pareja, también como adulto). No hay páginas nuevas.
+  pos. 2), que no corresponde a ninguna pregunta del sitio. (3) Lo mismo en la portada (otro «Ok» de Cristian, a las 22:44): el
+  aviso del modo +18 («preguntas picantes sobre sexo y cuerpo») y su enlace a `/pareja` ya no van en el HTML; lo crea `home.js`
+  solo para jugadores adultos, en el mismo sitio (`#x18-slot`). Pruebas: `backend/test/share.test.js` y el sitio recorrido en un
+  navegador (/conquista, /portal/conquista y /pareja, también como adulto; la portada como adulto, no adulto y visitante nuevo).
+  No hay páginas nuevas.

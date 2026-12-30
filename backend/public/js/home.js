@@ -125,9 +125,24 @@
       box.append(Hero.portrait(me.hero, { level: me.level, size: 'sm' }), txt, mk('span', 'go', '→'));
     }
     box.hidden = false;
-    // El modo +18 solo se muestra a los mayores de edad.
-    const x18 = document.getElementById('x18-banner');
-    if (x18) x18.hidden = !me.adult;
+    // El modo +18 solo existe para los mayores de edad. Su aviso se crea aquí y no va en el HTML de la portada,
+    // que es lo que leen los buscadores: en su sitio solo queda un hueco vacío (#x18-slot).
+    const slot = document.getElementById('x18-slot');
+    if (me.adult && slot) {
+      const banner = mk('a', 'card shop-banner x18-banner fx-enter');
+      banner.id = 'x18-banner';
+      banner.href = '/pareja';
+      const badge = mk('span', 'x18-badge small', '18+');
+      const text = document.createElement('span');
+      const title = document.createElement('strong');
+      title.textContent = 'Conquista en pareja';
+      text.append(title, 'Duelo por España a dos, con preguntas picantes sobre sexo y cuerpo. Solo adultos.');
+      const go = mk('span', 'go', '→');
+      badge.setAttribute('aria-hidden', 'true');
+      go.setAttribute('aria-hidden', 'true');
+      banner.append(badge, text, go);
+      slot.replaceWith(banner);
+    }
   }
 
 
