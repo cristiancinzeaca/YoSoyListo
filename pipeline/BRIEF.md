@@ -852,17 +852,35 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (10) **Fallo de medición encontrado hoy (arreglarlo es un cambio en el sitio: necesita el «Da» de Cristian).** El
   filtro de robots de Meta por red no funciona en producción. Indicio: dos de los cuatro `POST /api/players/portal`
   del 29-dic (19:02–19:03) llegaron desde la red de Meta 173.252. (registro de Railway) y sus perfiles quedaron como
-  `fb_reto_pyr`, no como `robot`. Comprobación (hoy, 13:50, desde el navegador de Cristian): un aviso `/api/visit`
-  con la cabecera `X-Forwarded-For` escrita a mano con una dirección de Meta se descarta; el de control, sin esa
-  cabecera, se cuenta. Causa: el sitio saca la dirección del visitante de `X-Forwarded-For` (`trust proxy 1`), y en
-  Railway esa cabecera no es la dirección real (si la petición la trae, llega tal cual; y los `POST` de Meta
-  tampoco se reconocieron). La cabecera que Railway documenta para la dirección del cliente es `X-Real-IP`. Afecta
-  al origen de los perfiles (`first_src`), al aviso de visitas (filtro de Meta y huella de «únicos»), al límite de
-  peticiones y al tope de conexiones del multijugador. **Mientras no se arregle:** «nuevos» por fuente puede traer
-  escáneres, así que solo cuenta quien responde al menos una pregunta, y las visitas se cruzan con `src_ip` del
-  registro de Railway, como hasta ahora. La visita `prueba_claude` de hoy a las 13:50 es el control de esa
-  comprobación: fuera de la cuenta.
+  `fb_reto_pyr`, no como `robot`. **Arreglado el mismo día a las 14:49 (entrada de las 15:15, más abajo), que
+  además corrige la causa que se apuntó aquí al principio:** no es que `X-Forwarded-For` llegue tal como lo manda
+  el visitante (la comprobación de las 13:50 estaba mal leída), sino que `req.ip` era la dirección del borde de
+  Railway. Mientras tanto y después vale lo mismo: solo cuenta quien responde al menos una pregunta, y las visitas
+  se cruzan con `src_ip` del registro de Railway.
   (11) **Mañana, 31-dic:** R1 (la ventana de silencio acaba a las 19:05: la ronda de las 13:30 no publica nada en
   esos dos grupos; las vueltas del día siguiente ya se pueden leer); segundo reel de tique («duros», hoy a las
   17:00) y de examen («Nochevieja», hoy a las 20:30); reel de hoy a las 14:00 (versus «perros o niños»); tercer día
   de las 17:00; clips del 2-ene (con voz nueva si ElevenLabs ya está pagado; si no, reciclada).
+- **2026-12-30, 15:15 (Claude). Filtro de robots de Meta ARREGLADO** (Cristian dio el «Da» a las 14:38). En el
+  sitio: PR #104 (el arreglo, en producción desde las 14:49), #105 (diagnóstico temporal, solo con la clave del
+  panel) y #106 (se quita el diagnóstico; versión final desde las 15:12, commit `5cf478a`). `npm test`: 139
+  pruebas, 138 pasan, 0 fallan, 1 saltada (PostgreSQL, como siempre).
+  **Causa real:** Railway manda `X-Forwarded-For` con dos direcciones, «visitante, borde de Railway», y `req.ip`
+  (`trust proxy 1`) es la última: la del borde, la misma para todos los que entran por él y nunca la de Meta. Ahora
+  la dirección se lee de `X-Real-IP` (`backend/core/clientIp.js`), que es la del visitante. Visto en producción con
+  el diagnóstico: `X-Real-IP` coincide con la primera de `X-Forwarded-For` y con los dos primeros octetos de
+  `src_ip`, y lo que alguien escriba a mano en esas cabeceras no llega (Railway las sustituye).
+  **Corrección propia:** la comprobación de las 13:50 («el aviso con `X-Forwarded-For` forjado se descarta») estaba
+  mal leída. El segundo aviso no salía en el panel porque ese visitante ya estaba contado ese día (0 únicos) y
+  `visit_sources` solo enseña fuentes con algún único. Ojo con esto en adelante: un segundo aviso de prueba desde
+  el mismo navegador no aparece en `visit_sources` aunque se cuente.
+  **Qué cambia en los datos desde el 30-dic a las 14:49:** (a) el perfil que cree un robot de Meta queda como
+  `robot` en `/api/admin/cohorts` (fila aparte, fuera de la cuenta) y sus avisos no cuentan como visitas; (b) los
+  «únicos» van por visitante: antes, dos personas con el mismo navegador que entraban por el mismo borde contaban
+  como una, así que los únicos anteriores pueden estar algo por debajo (las visitas reales siempre se han sacado de
+  `src_ip` de Railway, que no cambia); (c) el límite de peticiones va por visitante y no por borde. Los escáneres
+  que no son de Meta (AWS 35.86. y otros centros de datos) siguen creando perfiles con la fuente del enlace: se
+  excluyen a mano (0 respuestas).
+  **Por comprobar con tráfico real (ronda del 31-dic):** después del comentario con enlace de las 21:13, los
+  robots de Meta que creen perfil deben salir como `robot` en las cohortes del 30-dic. Visitas de prueba de hoy:
+  `prueba_claude` (13:50, 14:51 y 15:13), `prueba_xff` (13:50 y 14:51) y `prueba_xri` (14:51): fuera de la cuenta.

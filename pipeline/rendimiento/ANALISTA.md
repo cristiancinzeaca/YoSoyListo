@@ -54,11 +54,13 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    navegador `sdk_gphone…` desde redes de Google (108.177.): es el robot de pruebas de Google Play (29-dic, 05:11).
    Un «jugador» es quien responde al menos una pregunta: abrir un Blitz sin responder no cuenta.
    Los 4 perfiles `fb_reto_pyr` del 29-dic a las 19:02–19:03 son escáneres de enlaces (Meta, desde 57.141. y
-   173.252., y un escáner en AWS, desde 35.86.): 0 respuestas, fuera de la cuenta. Ojo (30-dic): el filtro de Meta
-   por red no funciona todavía en producción (el sitio lee la dirección de `X-Forwarded-For`, que en Railway no es
-   la del visitante), así que «nuevos» por fuente puede traer escáneres: cuenta siempre los que respondieron
+   173.252., y un escáner en AWS, desde 35.86.): 0 respuestas, fuera de la cuenta. Hasta el 30-dic a las 14:49 el
+   filtro de Meta por red no funcionaba (el sitio miraba la dirección del borde de Railway, no la del visitante).
+   Desde entonces la dirección se lee de `X-Real-IP`: los perfiles que crean los robots de Meta salen en las
+   cohortes con la fuente `robot` (fuera de la cuenta) y sus avisos no cuentan como visitas. Los escáneres de otros
+   centros de datos siguen entrando con la fuente del enlace, así que cuenta siempre los que respondieron
    (`answered`) y saca las visitas de `src_ip` del registro de Railway. Toda fuente `prueba_…` es una prueba de
-   Claude (la visita `prueba_claude` del 30-dic a las 13:50 también).
+   Claude (el 30-dic hay `prueba_claude`, `prueba_xff` y `prueba_xri`).
    Estado de los formatos en Facebook (ronda de Claude del 30-dic, segundos de Meta Business Suite): versus 6, 5 y
    4 s y refrán 5 s, se repiten; titulares 2 s, en pausa para Facebook; pausa, fuera; tique 2 s y examen 2 s en su
    primera lectura (el segundo reel de cada uno se lee el 31-dic; hasta entonces no se hacen más). C2 quedó leída el
