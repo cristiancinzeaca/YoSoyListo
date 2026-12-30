@@ -908,9 +908,12 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (2) El texto del modo +18 ya no va en la página general de la Conquista: las cuatro pantallas de `/pareja` solo se
   sirven en `/pareja`. Comprobado en producción (HTML de `/conquista`, `/conquista.html`, `/portal/conquista` y
   `/pareja`) y, antes, en un navegador local: partida normal y modo de pareja completo como adulto, sin errores.
-  **Pendiente del «sí» de Cristian:** la portada lleva oculto en su HTML el aviso del modo +18 («preguntas picantes
-  sobre sexo y cuerpo. Solo adultos») con enlace a `/pareja`. Indicio de que Google lo lee: el 24-dic Search Console
-  dio 2 impresiones en posición 2 para «escort», palabra que no está en ninguna pregunta del sitio.
+  (3) Lo mismo en la portada (otro «Ok» de Cristian, 22:44; PR #108, en producción desde las 22:54, commit `413a71c`;
+  `npm test`: 144 pruebas, 143 pasan, 0 fallan, 1 saltada): el aviso del modo +18 («preguntas picantes sobre sexo y
+  cuerpo. Solo adultos») y su enlace a `/pareja` ya no van en el HTML; el script lo crea solo para jugadores
+  adultos, en el mismo sitio. Motivo añadido: el 24-dic Search Console dio 2 impresiones en posición 2 para
+  «escort», palabra que no está en ninguna pregunta del sitio. A partir de ahora, ninguna página general (portada,
+  `/conquista`, páginas de preguntas) lleva texto del modo +18: solo `/pareja`, bloqueada en robots.txt.
   **Documentos de Cristian (auditoría y agrupación de palabras clave «trivial online»):** Search Console (24-dic)
   da 112 impresiones y 2 clics en 28 días, 38 páginas indexadas y posición media 55,7, así que el SEO no trae
   jugadores este mes. Lo único con recorrido es una página `/trivial-online-con-amigos` (el juego tiene esos modos
