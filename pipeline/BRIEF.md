@@ -884,3 +884,23 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   **Por comprobar con tráfico real (ronda del 31-dic):** después del comentario con enlace de las 21:13, los
   robots de Meta que creen perfil deben salir como `robot` en las cohortes del 30-dic. Visitas de prueba de hoy:
   `prueba_claude` (13:50, 14:51 y 15:13), `prueba_xff` (13:50 y 14:51) y `prueba_xri` (14:51): fuera de la cuenta.
+- **2026-12-30, 22:30 (Claude). Sitio: enlaces compartidos y texto del modo +18** (auditoría SEO externa que mandó
+  Cristian; su «Ok» a las 22:05). PR #107, en producción desde las 22:22 (commit `795e9c5`). `npm test`: 143 pruebas,
+  142 pasan, 0 fallan, 1 saltada.
+  (1) `/reto`, `/mundo` y `/campana` llevan título, descripción e imagen para compartir y dirección canónica; en
+  `/conquista` la imagen ya tiene la dirección completa. **El enlace del Reto diario sale desde ahora con imagen en
+  Facebook y WhatsApp**: a tener en cuenta en la nueva distribución de R1 (las publicaciones del 29-dic conservan la
+  vista previa antigua, sin imagen).
+  (2) El texto del modo +18 ya no va en la página general de la Conquista: las cuatro pantallas de `/pareja` solo se
+  sirven en `/pareja`. Comprobado en producción (HTML de `/conquista`, `/conquista.html`, `/portal/conquista` y
+  `/pareja`) y, antes, en un navegador local: partida normal y modo de pareja completo como adulto, sin errores.
+  **Pendiente del «sí» de Cristian:** la portada lleva oculto en su HTML el aviso del modo +18 («preguntas picantes
+  sobre sexo y cuerpo. Solo adultos») con enlace a `/pareja`. Indicio de que Google lo lee: el 24-dic Search Console
+  dio 2 impresiones en posición 2 para «escort», palabra que no está en ninguna pregunta del sitio.
+  **Documentos de Cristian (auditoría y agrupación de palabras clave «trivial online»):** Search Console (24-dic)
+  da 112 impresiones y 2 clics en 28 días, 38 páginas indexadas y posición media 55,7, así que el SEO no trae
+  jugadores este mes. Lo único con recorrido es una página `/trivial-online-con-amigos` (el juego tiene esos modos
+  y ninguna página indexable los explica): Claude la prepara y le enseña el texto a Cristian antes del 2-ene; no se
+  publica sin su «sí».
+  Cohortes a las 22:25: ningún perfil nuevo hoy (tampoco `robot`); 5 visitantes, 0 jugadores web. Se mira otra vez
+  en la ronda del 31-dic.
