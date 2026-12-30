@@ -26,4 +26,37 @@ router.get('/cohorts', async (req, res) => {
   res.json({ days, cohorts: (data && data[0] && data[0].cohorts) || [] });
 });
 
+// TEMPORAL (30-dic-2026): qué cabeceras de dirección llegan de verdad del proxy de Railway, para arreglar
+// core/clientIp.js. Solo con la clave del panel y sin guardar nada. Las direcciones salen con dos octetos y
+// una huella corta (con una sal que no sale de aquí) para compararlas entre sí. Se quita con el arreglo.
+router.get('/debug/ip', (req, res) => {
+  const crypto = require('crypto');
+  const { clientIp } = require('../../core/clientIp');
+  const salt = crypto.randomBytes(8);
+  const mask = (t) =>
+    t
+      .replace(/\b(\d{1,3}\.\d{1,3})\.\d{1,3}\.\d{1,3}\b/g, '$1.x.x')
+      .replace(/\b([0-9a-f]{1,4}:[0-9a-f]{0,4}):[0-9a-f:]{2,}/gi, '$1:…');
+  const entry = (v) => {
+    const t = String(v == null ? '' : v).trim();
+    return { show: mask(t).slice(0, 60), fp: crypto.createHash('sha256').update(salt).update(t.toLowerCase()).digest('hex').slice(0, 8) };
+  };
+  const SHOW = /ip|forward|client|real|envoy|fastly|^cf-|^via$|railway|^host$/i;
+  const HIDE = /^(x-admin-key|cookie|authorization)$/i;
+  const names = [];
+  const lines = [];
+  for (let i = 0; i < req.rawHeaders.length; i += 2) {
+    const name = req.rawHeaders[i].toLowerCase();
+    names.push(name);
+    if (SHOW.test(name) && !HIDE.test(name)) lines.push({ name, entries: String(req.rawHeaders[i + 1]).split(',').map(entry) });
+  }
+  res.json({
+    headerNames: [...new Set(names)].sort(),
+    lines, // en el orden en que llegaron, con los repetidos
+    socket: entry(req.socket.remoteAddress),
+    reqIp: entry(req.ip),
+    clientIp: entry(clientIp(req)),
+  });
+});
+
 module.exports = router;
