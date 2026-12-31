@@ -36,9 +36,10 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    «pausa» se deja); el examen de las 10:30, 17 vistas (no se lee). El versus se repite el 28-dic (20:30), el 29-dic
    (17:00) y el 30-dic (14:00, misma franja que el del 27-dic, con tema de identidad: «¿Qué hay más en España?»):
    di si el formato sostiene los 5 s con sus 3 primeros reels y aparta el efecto de la franja.
-   Franja: el reel de las 10:30 se quedó sin reparto en 5 de los 6 últimos días (14–61 vistas frente a 216–551 a
-   las 14:00 y a las 20:30). El 28, el 29 y el 30-dic el reel de la mañana va a las 17:00 (prueba): di en la nota
-   cuántas vistas tuvo cada reel por franja y la suma del día (`FBEV22`). Un reel con menos de 40 vistas no se lee.
+   Franja: el reel de las 10:30 se quedaba sin reparto (14–61 vistas frente a 216–551 a las 14:00 y a las 20:30).
+   Prueba F1, cerrada por Claude el 31-dic: a las 17:00 hizo 231, 269 y 215 vistas (28, 29 y 30-dic). Desde entonces
+   los reels de la página van a las 14:00, 17:00 y 20:30 (RUNBOOK). Sigue diciendo en la nota cuántas vistas tuvo
+   cada reel por franja y la suma del día (`FBEV22`). Un reel con menos de 40 vistas no se lee.
 2. **Visitas reales a la web por día** (Railway, `http{service=YoSoyListo method=POST path=/api/visit} rollup count by
    src_ip, client_ua`, últimas 48 h): IP distintas, sin las de Cristian (79.112.–79.117.) y sin robots. Los de Meta
    salen de 31.13., 66.220., 69.63., 69.171., 129.134., 157.240. y 173.252., lleven el navegador que lleven. Di cuántas
@@ -61,9 +62,11 @@ Por eso la nota empieza por la cadena, eslabón a eslabón, cada uno con su base
    centros de datos siguen entrando con la fuente del enlace, así que cuenta siempre los que respondieron
    (`answered`) y saca las visitas de `src_ip` del registro de Railway. Toda fuente `prueba_…` es una prueba de
    Claude (el 30-dic hay `prueba_claude`, `prueba_xff` y `prueba_xri`).
-   Estado de los formatos en Facebook (ronda de Claude del 30-dic, segundos de Meta Business Suite): versus 6, 5 y
-   4 s y refrán 5 s, se repiten; titulares 2 s, en pausa para Facebook; pausa, fuera; tique 2 s y examen 2 s en su
-   primera lectura (el segundo reel de cada uno se lee el 31-dic; hasta entonces no se hacen más). C2 quedó leída el
+   Estado de los formatos en Facebook (ronda de Claude del 31-dic, segundos de Meta Business Suite): versus 6, 5, 4
+   y 4 s (cuatro reels), se queda, dos al día; refrán 5 s (un reel leído; el segundo es el del 31-dic a las 20:30 y
+   el tercero el del 1-ene), uno al día hasta su tercera lectura; tique 2 y 2 s, fuera; examen corto 2 y 3 s, fuera
+   para Facebook; titulares 2 s, en pausa; pausa, chat y resumen, fuera. Desde el 2-ene el día lleva dos versus y un
+   refrán: di los segundos de cada uno y avisa si el versus da 3 s o menos en dos reels seguidos. C2 quedó leída el
    29-dic (mediana 2 s: no se cumple como clase): no hace falta seguirla.
    ElevenLabs no genera voz desde el 29-dic por la tarde (factura sin pagar): la Fábrica no dejó clips el 30-dic y
    los de cada día los hace Claude en su ronda con voz reciclada. No es un fallo de publicación: no avises a
@@ -89,7 +92,8 @@ Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan regla
      yosoylisto.es») y el **clip de la fábrica** (uno al día a las 14:00 de Madrid desde el 21-dic-2026, más uno suelto
      el 20-dic a las 18:58; es uno de los clips de `clips.csv` de ese día: reconócelo por el texto). Base de la serie
      (6–20 dic, n=29): mediana 201 vistas por reel (48–274) y 2 s vistos de media. Desde el 26-dic-2026 ya no hay serie (se retiró el
-     25-dic): la página lleva tres reels al día (10:30, 14:00 y 20:30 de Madrid = 09:30, 13:00 y 19:30 UTC), que son los
+     25-dic): la página lleva tres reels al día (14:00, 17:00 y 20:30 de Madrid = 13:00, 16:00 y 19:30 UTC; hasta el 27-dic el
+     primero iba a las 10:30 = 09:30 UTC), que son los
      tres clips de `clips.csv` de ese día; léelos como clips y usa la serie solo como base de comparación. Si no
      devuelve filas, escribe «Facebook sin dato» y sigue.
    - `getScheduledPosts` de ayer y hoy: estado de cada publicación en cada red. Si algo falló o falta, va arriba del todo.

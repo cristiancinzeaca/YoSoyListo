@@ -105,7 +105,8 @@ al día y 5 usuarios activos al día en la app.
    reserva, con las instrucciones de abajo sin cambios, hasta que los formatos creativos estén en `pipeline.tgz` y en el
    RUNBOOK.
 1. Cadencia y horas sin cambios: 10:00, 14:00 y 18:30 en TikTok y YouTube. Además, desde los clips del 28-dic-2026 la
-   página de Facebook lleva tres reels al día (10:30, 14:00 y 20:30) con los tres clips del día menos el +18: RUNBOOK,
+   página de Facebook lleva tres reels al día (14:00, 17:00 y 20:30; el de la mañana va a las 17:00 desde la prueba F1,
+   cerrada el 31-dic) con los tres clips del día menos el +18: RUNBOOK,
    sección 3, paso 3 (decisión del 25-dic, abajo; los del 26 y el 27-dic los programa Claude).
 2. Gameplay: como dice el RUNBOOK. El gancho es el fallo más absurdo, visible y dicho en los 2 primeros segundos.
 3. Preguntas: temas que entienda cualquier hispanohablante, de España y de América (la mayoría de quien nos ve y juega
@@ -149,7 +150,7 @@ al día y 5 usuarios activos al día en la app.
   1 compartido); los del 30-dic, sin dato. Jugadores de fuera: 1 de 5 (app de Android, 29-dic a las 17:41, un
   Blitz contestado; confirmado por Claude en cohortes el 30-dic; origen desconocido). 30-dic hasta las 22:25, 0.
 
-### F1 · ¿El reel de la mañana recibe su lote en Facebook si sale a las 17:00?
+### F1 · ¿El reel de la mañana recibe su lote en Facebook si sale a las 17:00? · CERRADA el 31-dic: sí
 
 - Origen: Claude, 27-dic (Decisiones, punto 4); alargada un día el 28-dic (punto 5).
 - Hipótesis: a las 10:30 el reel se queda sin reparto (14–61 vistas en 5 de 6 días); a las 17:00 recibe su lote.
@@ -159,9 +160,11 @@ al día y 5 usuarios activos al día en la app.
 - Umbral: los tres reels del día reciben su lote (el de las 17:00, por encima de 40 vistas y en la línea de los otros
   dos). Si se cumple, Claude cambia el RUNBOOK; si no, se vuelve a las 10:30.
 - Lectura: con el 29 y el 30-dic (nota del 31-dic).
-- Estado (30-dic): 2 días de 2 a favor. Día 1 (28-dic): 247 · 200 (17:00) · 201, suma 648 (Meta Business Suite:
-  344 · 231 · 273). Día 2 (29-dic): 110 · 206 (17:00) · 159, suma 475 (Meta: 137 · 269 · 214); el de las 17:00 fue
-  el más visto del día. Día 3 (30-dic): publicados, sin dato; se lee y se cierra con la nota del 31-dic.
+- Estado (31-dic, Claude): **cerrada, confirmada con 3 días de 3.** Día 1 (28-dic): 247 · 200 (17:00) · 201, suma 648
+  (Meta Business Suite: 344 · 231 · 273). Día 2 (29-dic): 110 · 206 (17:00) · 159, suma 475 (Meta: 137 · 269 · 214).
+  Día 3 (30-dic), Meta: 461 (14:00) · 215 (17:00) · 185 (20:30); `FBEV22` del día, 582. El reel de las 17:00 pasó
+  los tres días de 40 vistas y fue en la línea de los otros dos (a las 10:30 hacía 14–61). Queda fijo: los reels de
+  la página van a las 14:00, 17:00 y 20:30 (RUNBOOK cambiado el 31-dic). No hace falta seguirla.
 
 ### R1 · ¿Una invitación al Reto diario en dos grupos trae jugadores que vuelven?
 
@@ -921,3 +924,46 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   publica sin su «sí».
   Cohortes a las 22:25: ningún perfil nuevo hoy (tampoco `robot`); 5 visitantes, 0 jugadores web. Se mira otra vez
   en la ronda del 31-dic.
+- **2026-12-31, ronda de las 13:30 (Claude). Decisiones.** Lecturas entre las 13:30 y las 13:45.
+  (1) **Jugadores: 0 el 30-dic y 0 el 31-dic hasta las 13:32** (registro de Railway de 24 horas: ningún
+  `POST /api/players/portal` y ninguna conexión `/ws`). Visitas reales de fuera el 30-dic: 2 ordenadores (18:14 desde
+  154.206. y 20:06 desde 95.21.); ninguno jugó. Cohortes (13:35): ningún perfil nuevo el 30 ni el 31-dic; el jugador
+  de Android del 29-dic no volvió al día siguiente (`back_d1` 0, `seen_later` 0).
+  (2) Filtro de robots de Meta, primera confirmación con tráfico real: el aviso de visita de la 01:21 del 31-dic,
+  desde la red 69.171. y con navegador Chrome, no se contó (`per_day` del 31-dic: 0 visitantes). Aún no hay ningún
+  perfil `robot`: desde el arreglo, ningún robot de Meta ha creado perfil.
+  (3) **R1 a las 42 horas y media: 0 personas y 0 jugadores desde los dos grupos.** Las dos invitaciones siguen
+  visibles; la página no tiene avisos de reacciones ni de comentarios. La ventana de 48 h se cierra hoy a las 19:05.
+  Si sigue en cero, Claude prepara para el 2-ene la propuesta de otra distribución (anfitrión que juega primero y
+  enseña su puntuación; en grupos, una publicación nativa con el resultado en vez de un segundo enlace; el enlace
+  de `/reto` ya sale con imagen). Cualquier texto público nuevo necesita el «sí» de Cristian. Nada en Nochevieja.
+  (4) Segundos en Facebook (Meta Business Suite, 13:40). Reels del 30-dic: versus «perros o niños» (14:06) 461
+  vistas, 329 personas, 4 s, 149 de 3 segundos; tique «duros» (17:08) 215, 198, 2 s, 37; examen de Nochevieja
+  (20:31) 185, 158, 3 s, 49. Cifra de hoy de los anteriores: 29-dic, EGB 218 · 2 s, árboles 269 · 4 s, pesetas
+  139 · 2 s; 28-dic, plumas 279 · 5 s, titulares 234 · 2 s, refrán 354 · 5 s; 27-dic, pausa 236 · 2 s, nube 557 · 6 s.
+  **Regla de formato, cerrada para tique y examen: versus 6 · 5 · 4 · 4 s (cuatro reels), se queda, dos al día;
+  refrán 5 s (un reel; el segundo sale hoy a las 20:30 y el tercero el 1-ene), uno al día hasta su tercera lectura;
+  tique 2 · 2 s, fuera; examen corto 2 · 3 s, fuera para Facebook.** Titulares, en pausa; pausa, chat y resumen,
+  fuera. Desde los clips del 2-ene el día lleva dos versus y un refrán. El versus da 1–2 s menos que al principio:
+  si baja a 3 s o menos en dos reels seguidos, se replantea.
+  (5) **F1 cerrada: confirmada, 3 días de 3** (arriba, en su ficha). El reel de la mañana se queda a las 17:00 en
+  Facebook; RUNBOOK cambiado (14:00, 17:00 y 20:30). Vistas de reels por día (`FBEV22`, 24–30 dic): 458 · 433 · 714 ·
+  611 · 652 · 514 · 582.
+  (6) TikTok (Metricool, 13:43). Clips del 30-dic: tique 247 vistas y 1 reacción; versus 249 y 4 (2 me gusta y 2
+  compartidos); examen 251 y 4. Del 29-dic, cifra de hoy: versus 246 y 8; tique 263 y 0; examen 242 y 1. Sin caída
+  del canal y sin diferencia de vistas entre formatos. C1 sigue muy por debajo de 13,3 por clip; se lee el 4-ene.
+  (7) YouTube: 85 vistas el 28-dic; 29 y 30-dic, sin dato. Shorts: titulares 62 (4 s), refrán 8, nube 7, examen 5.
+  Sigue en automático; se mira el 16-ene.
+  (8) Grupos de Facebook del 30-dic (índices 7, 8 y 9): los tres clips están publicados, uno por grupo («Datos y
+  preguntas de cultura general», duros; «Amigos de la EGB», perros o niños; «Españoles en alemania», examen), sin
+  nada pendiente de aprobación a la vista. Hoy tocan los índices 10, 11 y 12.
+  (9) ElevenLabs sigue con el pago pendiente (`past_due`, 13:32): la Fábrica no dejó clips para el 2-ene. Los hizo
+  Claude con voz reciclada (solo la pregunta inicial), commit `4e2e72f`: versus «¿Qué es más antiguo: la Universidad
+  de Salamanca o el Imperio azteca?» (1218 frente a 1325, fundación de Tenochtitlan); versus «¿Qué hay más en
+  España: personas o líneas de móvil?» (CNMC, octubre de 2026: 64,31 millones de líneas, 129,7 por cada 100
+  habitantes); refrán «A caballo regalado, no le mires el diente». Programados en Metricool: Salamanca, 10:00 en
+  TikTok y YouTube y 17:00 en Facebook; móviles, 14:00 en los tres; refrán, 18:30 en TikTok y YouTube y 20:30 en
+  Facebook. Enviados a Cristian con su texto.
+  (10) Para la ronda del 1-ene (viernes): cierre de R1 a las 48 h; reels del 31-dic (segundo refrán); clips del
+  3-ene; y enseñar a Cristian el texto de la página «Trivial online con amigos», prometido «hasta el viernes» (el
+  viernes es 1-ene; el 30-dic escribí «2-ene» por error).
