@@ -967,3 +967,6 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (10) Para la ronda del 1-ene (viernes): cierre de R1 a las 48 h; reels del 31-dic (segundo refrán); clips del
   3-ene; y enseñar a Cristian el texto de la página «Trivial online con amigos», prometido «hasta el viernes» (el
   viernes es 1-ene; el 30-dic escribí «2-ene» por error).
+  (11) 15:15, petición de Cristian (no es de clips): competencia directa en las búsquedas de Google. Nota con pruebas
+  en `pipeline/competencia/google-2026-12-31.md`: tres webs activas (trivialonline.es, triviando.com, trivinet.com),
+  las apps y las listas que las recomiendan. Sirve para el texto de `/trivial-online-con-amigos` (ronda del 1-ene).
