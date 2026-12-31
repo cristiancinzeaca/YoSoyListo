@@ -1011,3 +1011,16 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   de Meta a Live y probar un reel real con etiqueta de IA (necesita el «sí» de Cristian: en modo Development lo
   publicado solo lo ven quienes tienen rol en la app); token sin caducidad cuando Meta deje verificar con un
   teléfono que él tenga. Las pestañas de Meta con el token ya no están en el grupo de pestañas de Claude.
+  (15) 23:10, con el «sí» de Cristian (22:57). La app de Meta «Yo Soy Listo Publicador» está en modo Live desde
+  las 23:03 (política de privacidad, dirección de borrado de datos, categoría e icono puestos; sin App Review).
+  Prueba con un reel real: el reel de Facebook del 2-ene a las 20:30 (refrán con emojis,
+  `ysl-refran-20270102.mp4`) ya NO sale por Metricool. Está programado de forma nativa por el sistema nuevo
+  (`coada/2027-01-02-refran.json` en el repo `yosoylisto-facebook`, con etiqueta de IA; se ve en Meta Business
+  Suite → Programadas) y su publicación de Facebook en Metricool quedó en borrador (uuid -6401632324529598819)
+  como reserva. Nadie debe reactivar ese borrador ni volver a programar ese clip en Facebook: saldría dos veces.
+  Los reels de Facebook de las 14:00 y las 17:00 del 2-ene y todo TikTok y YouTube siguen por Metricool como
+  siempre. El comentario con enlace de las 21:13 se pone igual que cada día (el reel estará en la página). Para el
+  Analista: ese reel cuenta como reel de Facebook del día aunque Metricool no lo dé como publicado por él. Claude
+  comprueba el resultado el 2-ene a las 20:50 (aviso propio): si no salió, reactiva el borrador de Metricool; si
+  salió bien y se ve en público con la etiqueta, propondrá a Cristian pasar todos los reels de Facebook al sistema
+  nuevo. Sin probar todavía: el comentario propio puesto por el sistema después de publicar.
