@@ -98,3 +98,22 @@
   solo para jugadores adultos, en el mismo sitio (`#x18-slot`). Pruebas: `backend/test/share.test.js` y el sitio recorrido en un
   navegador (/conquista, /portal/conquista y /pareja, también como adulto; la portada como adulto, no adulto y visitante nuevo).
   No hay páginas nuevas.
+- 2026-12-31 (revisión semanal): Search Console 28 d (2-dic → 29-dic): **139 impresiones, 3 clics** (CTR 2,2 %, pos. media 52,9;
+  la semana pasada 112 / 2 / 55,7). Palabras objetivo: «trivial» sin datos · «trivial online» **5 impr. pos. 65,8** (antes 3 · 68,7) ·
+  «trivial online gratis» sin datos · «trivia» sin datos · «trivia online» **2 impr. pos. 80** (antes 1 · 85).
+  Cercanas: «jugar trivial online» 4 · 64,5 · «jugar al trivial pursuit online» 4 · 61,2 · «preguntas trivial» 3 · 42,7 ·
+  «preguntas de trivia» 1 · 35 · «preguntas de trivial» 1 · 38 · «trivial gratis online» 42 · «jugar gratis al trivial» 44 ·
+  «juego trivial online gratis» 45 · «trivial pursuit online gratis» 2 · 68 · «trivial español» 2 · 73 · «solo trivial» 3 · 76,7.
+  Otras: «yo soy listo» 1 clic pos. 5 · «preguntas y respuestas» **12 impr.** pos. 43 (antes 4 · 44,5) · «100 preguntas cultura
+  general» 7 · 36,4 · «100 preguntas de cultura general y sus respuestas» 4 · 46,8 · «100 preguntas cultura general españa» 1 · 29 ·
+  «10 preguntas con respuesta» 4 · 51,2 · «preguntas con respuestas para jugar» 2 · 50 · «preguntas fáciles» 3 · 70.
+  (Sigue «escort» 2 impr. pos. 2.)
+  Páginas: portada 57 impr. pos. 58,1 (3 clics) · /preguntas/general 40 · 49,8 (antes 25) · /preguntas/100-preguntas-de-cultura-general
+  23 · 43,7 · /preguntas 12 · 48,8 · /actualidad/bodegas-ysios-… 4 · 73,8 · /preguntas/navidad 1 · 4 · Michelin 1 · 79 · ATP Finals 1 · 91.
+  Ninguna página con media en pos. 5-30. /preguntas/general se cambió el 24-dic y ya sube en impresiones: se deja quieta.
+  Cambios: /preguntas (sus consultas: «preguntas trivial», «preguntas con respuestas para jugar», «preguntas de trivia»): título
+  «Preguntas de trivial con respuestas para jugar, por categorías», H1 «… para jugar», descripción con «(o trivia)» y «para jugar»,
+  intro con «cuatro opciones» y cómo jugar. /preguntas/100-preguntas-de-cultura-general: título «100 preguntas de cultura general y
+  sus respuestas» (la consulta exacta; descripción e intro ya se tocaron el 24-dic).
+  Inspección de URL (31-dic): portada indexada → indexación solicitada OK (cambió el 30-dic). /preguntas/trivial-de-villancicos y
+  /preguntas/trivial-de-navidad-para-ninos: «Google no conoce la URL» → indexación solicitada OK.

@@ -37,7 +37,7 @@ test('páginas de preguntas: 100 preguntas y Quiz + migas en JSON-LD', async () 
   const res = await fetch(`${base}/preguntas/100-preguntas-de-cultura-general`);
   assert.equal(res.status, 200);
   const html = await res.text();
-  assert.match(html, /<title>100 preguntas de cultura general con respuestas/);
+  assert.match(html, /<title>100 preguntas de cultura general y sus respuestas/);
   assert.equal((html.match(/class="qa-item"/g) || []).length, 100);
   const types = jsonld(html).map((x) => x['@type']);
   assert.deepEqual(types.sort(), ['BreadcrumbList', 'Quiz']);

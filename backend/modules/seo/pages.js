@@ -306,7 +306,7 @@ const THEMES = {
 const pick100 = new Set();
 THEMES['100-preguntas-de-cultura-general'] = {
   name: '100 preguntas',
-  title: '100 preguntas de cultura general con respuestas',
+  title: '100 preguntas de cultura general y sus respuestas',
   desc: '100 preguntas de cultura general y sus respuestas, con cuatro opciones y de fáciles a difíciles: historia de España y del mundo, geografía, ciencia, arte y deportes.',
   intro:
     'Aquí tienes 100 preguntas de cultura general con sus respuestas y cuatro opciones en cada una, mezclando todas las categorías: historia de España y del mundo, geografía, ciencia, arte y literatura, deportes y curiosidades. Van de más fáciles a más difíciles, así que sirven tanto para un trivial en familia como para medir tu nivel. Apunta cuántas aciertas y, al final, compara tu resultado con el de tus amigos.',
@@ -433,16 +433,16 @@ function indexPage(base) {
   }).join('\n      ');
   const body = `    <main>
       <section class="card prose qa-head">
-        <h1>Preguntas de trivial con respuestas</h1>
-        <p>Más de ${(Math.floor(total / 100) * 100).toLocaleString('es-ES')} preguntas de cultura general con sus respuestas, divididas por categorías y por dificultad. Úsalas para un trivial con amigos, para clase o para repasar… y cuando estés listo, demuestra lo que sabes jugando online.</p>
+        <h1>Preguntas de trivial con respuestas para jugar</h1>
+        <p>Más de ${(Math.floor(total / 100) * 100).toLocaleString('es-ES')} preguntas de trivial con sus respuestas y cuatro opciones, para jugar en casa, en clase o con amigos. Están divididas por categorías, por temas y por dificultad: elige una, lee las preguntas en voz alta y toca «Ver respuesta» para comprobar quién acierta. Cuando estés listo, demuestra lo que sabes jugando online.</p>
       </section>
       ${cards}
       <section class="card qa-head"><h2>Por temas</h2>${themeLinks(null)}</section>
       ${cta(null)}
     </main>`;
   return layout({
-    title: 'Preguntas de trivial con respuestas por categorías · Yo Soy Listo',
-    description: `Más de ${(Math.floor(total / 100) * 100).toLocaleString('es-ES')} preguntas de trivial con respuestas: cultura general, historia, geografía, ciencia, arte y deportes. Gratis.`,
+    title: 'Preguntas de trivial con respuestas para jugar, por categorías · Yo Soy Listo',
+    description: `Más de ${(Math.floor(total / 100) * 100).toLocaleString('es-ES')} preguntas de trivial (o trivia) con respuestas para jugar: cultura general, historia, geografía, ciencia, arte y deportes. Gratis.`,
     canonical: `${base}/preguntas`,
     body,
     jsonld: [
