@@ -970,3 +970,15 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (11) 15:15, petición de Cristian (no es de clips): competencia directa en las búsquedas de Google. Nota con pruebas
   en `pipeline/competencia/google-2026-12-31.md`: tres webs activas (trivialonline.es, triviando.com, trivinet.com),
   las apps y las listas que las recomiendan. Sirve para el texto de `/trivial-online-con-amigos` (ronda del 1-ene).
+  (12) 19:30, petición de Cristian (18:33): sistema autónomo para la página de Facebook por API oficial, sin
+  depender de su Chrome. Hecho: repo privado `cristiancinzeaca/yosoylisto-facebook` (creado en su GitHub), código
+  Python sin dependencias con 72 pruebas, tres flujos de GitHub Actions (publicación 08:12, 14:12, 17:12, 20:42 y
+  23:42 hora de Madrid y al subir un archivo a `coada/`; estadísticas 23:52; órdenes manuales) y documentación en
+  rumano (`README.md`, `docs/ACCES.md`, `docs/RUNBOOK.md`, `docs/DOCUMENTATIE-VERIFICATA.md`). Probado de verdad en
+  Actions: sin el secreto no hace nada y termina bien; el canal de alerta (Issue «Alertă pagina Facebook») abre,
+  comenta y cierra. Falta lo que solo puede hacer Cristian: crear la app de Meta «Yo Soy Listo Publicador» (el
+  formulario llegó hasta la contraseña; no contestó a la tarjeta), el usuario de sistema en el portafolio «Cristian
+  Cinzeacă» (id 1001307624926946, que solo tiene la página, id 308563842344100) y pegar el token en el secreto
+  `FB_TOKEN`. Hasta entonces los reels de Facebook siguen saliendo por Metricool; no cambiar nada de eso. Cuando
+  exista el token: orden `acces`, luego la programación de prueba aprobada por él, y mirar si la primera ejecución
+  programada salió a la hora de Madrid. Grupos: no hay API (retirada en 2024); siguen por su Chrome.
