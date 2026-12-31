@@ -110,7 +110,12 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    1-oct a 27-dic (leído el 27-dic-2026): en sus 7 publicaciones, mediana de 4 comentarios; las dos que se comentan
    son acertijos con un número que contestar («…hasta que leíste "no es el 6"», 17-nov, 76 comentarios; anagramas,
    15-dic, 66); sin dato de si son imagen o vídeo. En contra, en una página pequeña: PlayQuiz (4.668 seguidores), 31
-   publicaciones con mediana de 3 reacciones y 0 comentarios; las 11 que piden comentar o elegir, 0–1 comentarios. Sin cifras
+   publicaciones con mediana de 3 reacciones y 0 comentarios; las 11 que piden comentar o elegir, 0–1 comentarios. En
+   Instagram (leído el 31-dic-2026) no pasa lo mismo: en cuentas de menos de 10.000 seguidores el reel alcanza de
+   mediana al 4,9 % de los seguidores, la imagen al 3,5 % y el carrusel al 2,6 % (Fanpage Karma, más de 3 millones de
+   publicaciones, ene–abr 2026; https://www.fanpagekarma.com/insights/es/instagram-formato-alcance/); en cuentas de
+   1–5 K, visualizaciones medias de 993 con carrusel, 580 con reel y 417 con imagen (Socialinsider, 2025;
+   https://www.socialinsider.io/es/social-media-benchmarks/instagram); marcas, no trivia. Sin cifras
    propias: nuestra página solo publica reels · adaptación: imagen con el diseño del juego y una pregunta del banco;
    es texto público nuevo, así que necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
 10. **Preguntas de definición o de lengua** («¿qué es…?», «¿qué significa…?», «¿cuál es el gentilicio de…?») · elegir
@@ -121,7 +126,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    24-dic, 9.115) tienen mediana de 14.066 vistas y 3,4 comentarios por 1.000 vistas, frente a 6.641 y 1,9 en sus 12
    preguntas sueltas de dato (capitales, cuentas, fechas). Metricool, 23–30 dic (leído el 30-dic-2026): ya no llega al
    umbral; quedan 3 de este tipo (34.150, 12.548 y 9.617; mediana 12.548) frente a 12 de dato con mediana 7.621 (1,6
-   veces); las 5 sueltas nuevas son de dato. Clasificación mía, vídeos de edades distintas, entrevista en la
+   veces); las 5 sueltas nuevas son de dato. Metricool, 24–31 dic (leído el 31-dic-2026): 3 de este tipo (35.654,
+   14.333 y 9.820; mediana 14.333) frente a 11 de dato con mediana 6.169 (2,3 veces, pero solo 3 en el grupo y 4 de
+   las 11 con menos de dos días): sigue bajo el umbral. Clasificación mía, vídeos de edades distintas, entrevista en la
    calle y no clip de texto; sin dato de si son Shorts · adaptación: sin texto nuevo, solo escoger esas preguntas del
    banco (lengua, ciencia básica) para una franja · esfuerzo bajo · estado: `por verificar`.
 11. **Una persona jugando a cámara** (vídeo «POV» o de reacción a una partida) · evidencia (indirecta, campañas con
