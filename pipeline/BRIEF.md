@@ -982,3 +982,16 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   `FB_TOKEN`. Hasta entonces los reels de Facebook siguen saliendo por Metricool; no cambiar nada de eso. Cuando
   exista el token: orden `acces`, luego la programación de prueba aprobada por él, y mirar si la primera ejecución
   programada salió a la hora de Madrid. Grupos: no hay API (retirada en 2024); siguen por su Chrome.
+  (13) 21:55, sigue lo de (12). Cristian se autenticó (contraseña en la tarjeta) y aceptó la política de Meta para
+  usuarios de sistema. Hecho por Claude en su Chrome: app de Meta «Yo Soy Listo Publicador» (id 1706503211015350,
+  sin publicar) con siete permisos listos para pruebas; usuario de sistema `yosoylisto-publicare`
+  (id 61598402936370) con la página y la app. Bloqueo: al generar el token sin caducidad, Meta pide un SMS a un
+  número antiguo de Rumanía que Cristian ya no tiene. Se pasó a la otra vía oficial: token de usuario desde Graph
+  API Explorer (preparado por Claude; el token lo copia solo él). Primera prueba real (orden `acces`, 21:36):
+  Facebook reconoce la página y los permisos, pero el secreto tenía el token corto (caduca el 31-dic a las 23:00);
+  se le pidió pulsar «Extend Access Token» y actualizar `FB_TOKEN`. El sistema abrió solo el Issue de alerta (#3).
+  Pendiente: nueva orden `acces` cuando diga «gata»; lanzar `pagina.yml` a mano para cerrar la alerta; la
+  programación de prueba necesita su «sí» (texto enseñado, se borra antes de salir). Ojo: ninguna ejecución
+  programada de GitHub había salido a las 21:52 (la de las 20:42 no arrancó); comprobar las de 23:42, 23:52 y
+  08:12 antes de fiarse del horario. No usar las herramientas de Chrome mientras sigan abiertas las pestañas de
+  Meta con el token (la dirección de Access Token Tool lo contiene).
