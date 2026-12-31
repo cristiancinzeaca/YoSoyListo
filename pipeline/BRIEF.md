@@ -997,3 +997,17 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   programada de GitHub había salido a las 21:52 (la de las 20:42 no arrancó); comprobar las de 23:42, 23:52 y
   08:12 antes de fiarse del horario. No usar las herramientas de Chrome mientras sigan abiertas las pestañas de
   Meta con el token (la dirección de Access Token Tool lo contiene).
+  (14) 22:50, cierre de (12) y (13). El acceso funciona. Cristian pegó en `FB_TOKEN` el token de usuario de larga
+  duración (el que muestra Access Token Tool ya es largo: para él no existe el botón «Extend Access Token»; las
+  indicaciones anteriores estaban mal). Comprobado en Actions con la página real: orden `acces` (ok), ciclo
+  completo (cerró solo el Issue #3), simulación, estadísticas (40 publicaciones y 40 reels leídos; Facebook rechaza
+  `post_impressions_unique` en reels), comentarios (21) y la programación de prueba que él aprobó: apareció en Meta
+  Business Suite → Programadas (7-ene) y se borró después con la orden `anuleaza`. Duración del token: por API
+  figura sin caducidad, pero la página de Meta marcaba el 1-mar-2027; el sistema avisa desde el 15-feb (60 días
+  desde la emisión) y cambiarlo lleva un minuto (`docs/ACCES.md`, variante B). La autorización cubre todas las
+  páginas de Cristian; el sistema solo toca la de `config.json`. Nada cambia para las actividades diarias: los
+  reels de Facebook siguen saliendo por Metricool y nadie pone archivos en `coada/` sin decisión de Claude. Falta:
+  ver si las ejecuciones programadas de GitHub salen (aviso propio de Claude el 1-ene a las 10:30); pasar la app
+  de Meta a Live y probar un reel real con etiqueta de IA (necesita el «sí» de Cristian: en modo Development lo
+  publicado solo lo ven quienes tienen rol en la app); token sin caducidad cuando Meta deje verificar con un
+  teléfono que él tenga. Las pestañas de Meta con el token ya no están en el grupo de pestañas de Claude.
