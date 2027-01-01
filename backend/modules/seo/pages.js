@@ -314,6 +314,36 @@ THEMES['100-preguntas-de-cultura-general'] = {
 };
 const MIN_THEME = 20;
 
+// Principio del título («Trivial de historia: 230+ preguntas con respuestas») de las páginas por temas que el
+// 31-dic-2026 no tenían impresiones en Search Console. Las que ya las tienen (general, 100 preguntas, fáciles,
+// Navidad) conservan su título; «difíciles» y «preguntas trampa» también, porque nadie busca «trivial de…» para ellas.
+const TRIVIAL_LEAD = {
+  historia: 'Trivial de historia',
+  geografia: 'Trivial de geografía',
+  ciencia: 'Trivial de ciencia',
+  arte: 'Trivial de arte y literatura',
+  deportes: 'Trivial de deportes',
+  'para-ninos': 'Trivial para niños',
+  espana: 'Trivial de España',
+  'historia-de-espana': 'Trivial de historia de España',
+  capitales: 'Trivial de capitales del mundo',
+  futbol: 'Trivial de fútbol',
+  animales: 'Trivial de animales',
+  'cine-y-series': 'Trivial de cine y series',
+  musica: 'Trivial de música',
+  literatura: 'Trivial de literatura',
+  'cuerpo-humano': 'Trivial del cuerpo humano',
+  espacio: 'Trivial del espacio y los planetas',
+  halloween: 'Trivial de Halloween',
+  mitologia: 'Trivial de mitología',
+  inventos: 'Trivial de inventos e inventores',
+  'geografia-de-espana': 'Trivial de geografía de España',
+  'historia-antigua': 'Trivial de historia antigua',
+  pintura: 'Trivial de pintura y arte',
+  tecnologia: 'Trivial de tecnología e internet',
+  matematicas: 'Trivial de matemáticas y lógica',
+};
+
 const LEVELS = { 1: 'Preguntas fáciles', 2: 'Preguntas de dificultad media', 3: 'Preguntas difíciles' };
 
 const esc = (s) =>
@@ -392,7 +422,7 @@ function layout({ title, description, canonical, body, jsonld = [] }) {
       <a class="me-chip" href="/">🎮 Jugar</a>
     </header>
 ${body}
-    <footer class="site-footer">© Yo Soy Listo · <a href="/preguntas">Preguntas con respuestas</a> · <a href="/test-de-cultura-general">Test de cultura general</a> · <a href="/actualidad">Actualidad</a> · <a href="/privacidad">Privacidad</a></footer>
+    <footer class="site-footer">© Yo Soy Listo · <a href="/preguntas">Preguntas con respuestas</a> · <a href="/test-de-cultura-general">Test de cultura general</a> · <a href="/trivial-online-con-amigos">Trivial con amigos</a> · <a href="/actualidad">Actualidad</a> · <a href="/privacidad">Privacidad</a></footer>
   </div>
 <script src="/js/visit.js" defer></script>
 </body>
@@ -523,7 +553,10 @@ function categoryPage(base, cat) {
   const count = list.length >= 100 ? Math.floor(list.length / 10) * 10 : list.length;
   const levels = new Set(list.map((q) => q.difficulty));
   const tail = levels.has(1) && levels.has(3) ? ' (fáciles y difíciles)' : '';
-  const lead = /^\d/.test(info.title)
+  // Las páginas por temas que aún no tienen impresiones en Google llevan «Trivial de…» delante (TRIVIAL_LEAD).
+  const lead = TRIVIAL_LEAD[cat]
+    ? `${TRIVIAL_LEAD[cat]}: ${count}${list.length > count ? '+' : ''} preguntas con respuestas`
+    : /^\d/.test(info.title)
     ? info.title
     : /^Trivial /.test(info.title)
     ? `${info.title}: ${count}${list.length > count ? '+' : ''} preguntas`
@@ -544,7 +577,7 @@ function categoryPage(base, cat) {
     })),
   };
   return layout({
-    title: `${lead}${tail}`,
+    title: TRIVIAL_LEAD[cat] ? lead : `${lead}${tail}`,
     description: `${info.desc} ${count} preguntas con soluciones, gratis.`,
     canonical: `${base}/preguntas/${cat}`,
     body,
@@ -576,7 +609,7 @@ function testPage(base, cat = '', seedParam = '') {
       <section class="card prose qa-head">
         <p class="qa-crumbs"><a href="/preguntas">Preguntas con respuestas</a> › ${esc(name)}</p>
         <h1>${esc(name)}: 20 preguntas con respuestas</h1>
-        <p>¿Cuánto sabes de ${esc(topic)}? Responde estas 20 preguntas tipo test, de fáciles a difíciles, y al final verás tu nota sobre 20. Cada día hay una tanda nueva, y puedes pedir otra cuando quieras. Es gratis y no hace falta registrarse.</p>
+        <p>¿Cuánto sabes de ${esc(topic)}? Responde estas 20 preguntas tipo test, de fáciles a difíciles, solo y sin cronómetro, y al final verás tu nota sobre 20. Cada día hay una tanda nueva, y puedes pedir otra cuando quieras. Es gratis y no hace falta registrarse.</p>
       </section>
       <section class="card test-box" id="test" data-url="${esc(url)}">
         <noscript><p>Activa JavaScript para hacer el test, o mira las <a href="/preguntas${cat ? `/${cat}` : ''}">preguntas con respuestas</a>.</p></noscript>
@@ -595,7 +628,7 @@ function testPage(base, cat = '', seedParam = '') {
     <script src="/js/test.js"></script>`;
   return layout({
     title: `${name} online: 20 preguntas con nota final · Yo Soy Listo`,
-    description: `Haz gratis el ${name.toLowerCase()}: 20 preguntas tipo test con respuestas, de fáciles a difíciles, y tu nota al final. Una tanda nueva cada día.`,
+    description: `${name} gratis, solo y sin cronómetro: 20 preguntas con respuestas, de fáciles a difíciles, y tu nota al final. Tanda nueva cada día.`,
     canonical: `${base}${url}`,
     body,
     jsonld: [
@@ -613,7 +646,71 @@ function testPage(base, cat = '', seedParam = '') {
 }
 const TEST_PATHS = Object.keys(TEST_CATS).map((c) => `/test-de-cultura-general${c ? `/${c}` : ''}`);
 
-const exists = (slug) => !!CATS[slug] || activeThemes().includes(slug);
-const SEO_PATHS = ['/preguntas', ...TEST_PATHS, ...ORDER.map((c) => `/preguntas/${c}`), ...activeThemes().map((t) => `/preguntas/${t}`)];
+// «Trivial online con amigos»: las tres formas de jugar con amigos, cada una con su botón (texto aprobado el 1-ene-2027).
+const FRIENDS_PATH = '/trivial-online-con-amigos';
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=es.yosoylisto.app';
+const FRIENDS_FAQ = [
+  ['¿Hay que registrarse o instalar algo?', 'No. Se juega en el navegador del móvil o del ordenador. Si preferís app, está en Google Play para Android.'],
+  ['¿Cuántos podemos jugar?', 'Dos en el duelo, tres en la Conquista y hasta ocho en la sala privada.'],
+  ['¿Se puede jugar a distancia?', 'Sí. Cada uno juega desde su móvil, estéis en la misma mesa o en una videollamada.'],
+  ['¿Es gratis?', 'Sí.'],
+];
+function friendsPage(base) {
+  const faq = FRIENDS_FAQ.map(([q, a]) => `<h3>${esc(q)}</h3>\n        <p>${esc(a).replace('Google Play', `<a href="${PLAY_URL}">Google Play</a>`)}</p>`).join('\n        ');
+  const body = `    <main>
+      <section class="card prose qa-head">
+        <h1>Trivial online con amigos</h1>
+        <p>Tres formas de jugar al trivial con tus amigos, cada uno desde su móvil y sin instalar nada. Eliges una, mandas el enlace por WhatsApp y empezáis. Es gratis y no hace falta cuenta.</p>
+      </section>
+      <section class="card prose">
+        <h2>👥 Sala privada: hasta 8 jugadores</h2>
+        <p>Creas la sala y compartes el código o el enlace. Elegís la categoría y cuántas preguntas, y jugáis todos a la vez las mismas. Si falta gente, podéis añadir bots. Va bien para una cena, una clase o una videollamada.</p>
+        <a class="btn" href="/sala?crear=1">Crear sala</a>
+        <p class="or">¿Ya tienes un código?</p>
+        <form class="join-row" action="/sala" method="get">
+          <input type="text" name="c" maxlength="5" pattern="[A-Za-z0-9]{5}" title="El código tiene 5 letras o números" placeholder="CÓDIGO" autocomplete="off" autocapitalize="characters" aria-label="Código de la sala" required>
+          <button class="btn" type="submit">Entrar</button>
+        </form>
+      </section>
+      <section class="card prose">
+        <h2>⚔️ Duelo: tú contra un amigo</h2>
+        <p>Las mismas preguntas para los dos. Gana quien acierte más y más rápido. Le mandas el enlace y el duelo empieza en cuanto entra.</p>
+        <a class="btn" href="/duelo?amigo=1">⚔️ Retar a un amigo</a>
+      </section>
+      <section class="card prose">
+        <h2>🏰 Conquista de España: tú y dos amigos</h2>
+        <p>Os repartís el mapa y os quitáis territorios a golpe de pregunta. Pasas el enlace y la partida empieza sola cuando estáis los tres. Si sois dos, se puede completar con un bot.</p>
+        <a class="btn" href="/conquista?amigos=1">👥 Reta a 2 amigos</a>
+      </section>
+      <section class="card prose">
+        <h2>¿No coincidís a la misma hora?</h2>
+        <ul>
+          <li><a href="/reto">Reto diario</a>: las mismas 10 preguntas para todo el mundo cada día. Jugad cada uno cuando pueda y comparad la nota.</li>
+          <li><a href="/blitz">Blitz</a>: 60 segundos. Al terminar, «Retar a un amigo» le manda tu marca para que intente superarla.</li>
+        </ul>
+      </section>
+      <section class="card prose">
+        <h2>Preguntas frecuentes</h2>
+        ${faq}
+      </section>
+    </main>`;
+  return layout({
+    title: 'Trivial online con amigos, gratis y sin registro · Yo Soy Listo',
+    description: 'Juega al trivial online con amigos, cada uno desde su móvil: duelo 1 contra 1, Conquista de España para 3 o sala privada con código para hasta 8. Gratis.',
+    canonical: `${base}${FRIENDS_PATH}`,
+    body,
+    jsonld: [
+      crumbs(base, [['Inicio', '/'], ['Trivial online con amigos', FRIENDS_PATH]]),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: FRIENDS_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      },
+    ],
+  });
+}
 
-module.exports = { indexPage, categoryPage, testPage, TEST_CATS, exists, themeQuestions, CATS, THEMES, ORDER, SEO_PATHS, layout, esc, shuffledOptions, crumbs, cta, catLinks };
+const exists = (slug) => !!CATS[slug] || activeThemes().includes(slug);
+const SEO_PATHS = ['/preguntas', FRIENDS_PATH, ...TEST_PATHS, ...ORDER.map((c) => `/preguntas/${c}`), ...activeThemes().map((t) => `/preguntas/${t}`)];
+
+module.exports = { indexPage, categoryPage, testPage, friendsPage, FRIENDS_PATH, TEST_CATS, exists, themeQuestions, CATS, THEMES, ORDER, SEO_PATHS, layout, esc, shuffledOptions, crumbs, cta, catLinks };

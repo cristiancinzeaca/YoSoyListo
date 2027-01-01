@@ -117,3 +117,14 @@
   sus respuestas» (la consulta exacta; descripción e intro ya se tocaron el 24-dic).
   Inspección de URL (31-dic): portada indexada → indexación solicitada OK (cambió el 30-dic). /preguntas/trivial-de-villancicos y
   /preguntas/trivial-de-navidad-para-ninos: «Google no conoce la URL» → indexación solicitada OK.
+- 2027-01-01 (con el «Da» de Cristian, 22:43): (1) **Página nueva** https://www.yosoylisto.es/trivial-online-con-amigos para la
+  consulta «trivial online con amigos»: las tres formas de jugar con amigos, cada una con su botón (sala privada de hasta 8 con
+  código, duelo 1 contra 1 y Conquista entre 3), qué hacer si no se coincide a la misma hora (Reto diario y Blitz) y cuatro
+  preguntas frecuentes (con `FAQPage`). Está en el sitemap y se enlaza desde el pie de todas las páginas de preguntas, tests y
+  actualidad y desde la portada (respuesta «¿Puedo jugar al trivial con amigos?»). (2) **Título «Trivial de…»** en las 24 páginas
+  por temas que el 31-dic no tenían impresiones (lista en `TRIVIAL_LEAD`, `backend/modules/seo/pages.js`): de «230+ preguntas de
+  historia con respuestas (fáciles y difíciles)» a «Trivial de historia: 230+ preguntas con respuestas». No se tocan: general,
+  100 preguntas, fáciles, difíciles, preguntas trampa, Navidad ni los seis «Trivial de…» navideños. Solo cambia `<title>` (y
+  `og:title`); H1 y descripción siguen igual. (3) **Tests**: «solo y sin cronómetro» en la descripción y en el primer párrafo (no
+  llevan reloj). Medir en la revisión del 14-ene: impresiones de esas 24 páginas (partían de 0) y de la página nueva.
+  Pendiente: pedir la indexación de la página nueva en Search Console.

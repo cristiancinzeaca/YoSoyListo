@@ -40,7 +40,7 @@ test('páginas de preguntas con respuestas para Google', async () => {
     assert.match(await idx.text(), /Preguntas de trivial con respuestas/);
     const cat = await (await fetch(`${base}/preguntas/historia`)).text();
     assert.match(cat, /<h1>Preguntas de historia con respuestas \(\d+\)<\/h1>/);
-    assert.match(cat, /<title>\d+\+? preguntas de historia con respuestas/);
+    assert.match(cat, /<title>Trivial de historia: \d+\+? preguntas con respuestas<\/title>/);
     const trampa = await fetch(`${base}/preguntas/preguntas-trampa`);
     assert.equal(trampa.status, 200);
     assert.match(await trampa.text(), /Si adelantas al segundo/);

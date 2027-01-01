@@ -77,3 +77,63 @@ test('portada: descripción de 160 caracteres como mucho y datos de la organizac
   assert.ok(org.sameAs.length >= 4 && org.sameAs.every((u) => u.startsWith('https://')));
   for (const type of ['WebSite', 'VideoGame']) assert.equal(graph.find((x) => x['@type'] === type).publisher['@id'], org['@id']);
 });
+
+test('«Trivial online con amigos»: página, tres modos, código de sala, FAQ visible, sitemap y enlaces internos', async () => {
+  const res = await fetch(`${base}/trivial-online-con-amigos`);
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.match(html, /<title>Trivial online con amigos, gratis y sin registro · Yo Soy Listo<\/title>/);
+  assert.match(html, /<h1>Trivial online con amigos<\/h1>/);
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+  assert.ok(desc.length <= 160 && /amigos/.test(desc), `descripción de ${desc.length} caracteres`);
+  assert.match(html, /<link rel="canonical" href="[^"]+\/trivial-online-con-amigos">/);
+  for (const href of ['/sala?crear=1', '/duelo?amigo=1', '/conquista?amigos=1', '/reto', '/blitz', 'https://play.google.com/store/apps/details?id=es.yosoylisto.app']) {
+    assert.ok(html.includes(`href="${href}"`), `falta el enlace a ${href}`);
+  }
+  assert.match(html, /<form class="join-row" action="\/sala" method="get">\s*<input type="text" name="c" maxlength="5"/);
+  const ld = jsonld(html);
+  assert.deepEqual(ld.map((x) => x['@type']).sort(), ['BreadcrumbList', 'FAQPage']);
+  const faq = ld.find((x) => x['@type'] === 'FAQPage').mainEntity;
+  assert.equal(faq.length, 4);
+  const visible = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, '');
+  for (const q of faq) {
+    assert.ok(html.includes(`<h3>${q.name}</h3>`), `la pregunta «${q.name}» no está en un h3`);
+    assert.ok(visible.includes(q.acceptedAnswer.text), `la respuesta a «${q.name}» no está visible`);
+  }
+  const xml = await (await fetch(`${base}/sitemap.xml`)).text();
+  assert.ok(xml.includes('/trivial-online-con-amigos</loc>'), 'falta en el sitemap');
+  for (const from of ['/preguntas', '/']) {
+    assert.ok((await (await fetch(base + from)).text()).includes('href="/trivial-online-con-amigos"'), `${from} no la enlaza`);
+  }
+});
+
+test('títulos «Trivial de…» en las páginas por temas sin impresiones; las demás conservan el suyo', async () => {
+  const xml = await (await fetch(`${base}/sitemap.xml`)).text();
+  const slugs = [...xml.matchAll(/\/preguntas\/([a-z0-9-]+)<\/loc>/g)].map((m) => m[1]);
+  assert.ok(slugs.length >= 36, `solo ${slugs.length} páginas de preguntas en el sitemap`);
+  const titles = {};
+  for (const slug of slugs) titles[slug] = (await (await fetch(`${base}/preguntas/${slug}`)).text()).match(/<title>(.*?)<\/title>/)[1];
+  const nuevos = slugs.filter((s) => /^Trivial (de|del|para) .+: \d+\+? preguntas con respuestas$/.test(titles[s]));
+  assert.equal(nuevos.length, 24, `títulos nuevos: ${nuevos.join(', ')}`);
+  for (const s of nuevos) assert.ok(titles[s].length <= 65, `«${titles[s]}» tiene ${titles[s].length} caracteres`);
+  for (const [slug, lead] of [['historia', 'Trivial de historia'], ['arte', 'Trivial de arte y literatura'], ['para-ninos', 'Trivial para niños'], ['cuerpo-humano', 'Trivial del cuerpo humano'], ['mitologia', 'Trivial de mitología'], ['espacio', 'Trivial del espacio y los planetas']]) {
+    assert.ok(titles[slug].startsWith(`${lead}: `), `${slug}: «${titles[slug]}»`);
+  }
+  assert.match(titles.general, /^\d+\+? preguntas y respuestas de cultura general, con opciones/);
+  assert.match(titles.faciles, /^\d+\+? preguntas fáciles de cultura general con respuestas/);
+  assert.match(titles.dificiles, /^\d+\+? preguntas difíciles de cultura general con respuestas/);
+  assert.match(titles['preguntas-trampa'], /^\d+ preguntas trampa y capciosas con respuestas/);
+  assert.match(titles.navidad, /^\d+\+? preguntas de Navidad con respuestas/);
+  assert.match(titles['100-preguntas-de-cultura-general'], /^100 preguntas de cultura general y sus respuestas/);
+  assert.match(titles['trivial-de-reyes-magos'], /^Trivial de Reyes Magos con respuestas: \d+ preguntas/);
+});
+
+test('tests: la descripción y la entradilla dicen «solo y sin cronómetro»', async () => {
+  for (const path of ['/test-de-cultura-general', '/test-de-cultura-general/historia', '/test-de-cultura-general/arte']) {
+    const html = await (await fetch(base + path)).text();
+    const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.match(desc, /solo y sin cronómetro/, `${path}: «${desc}»`);
+    assert.ok(desc.length <= 160, `${path}: descripción de ${desc.length} caracteres`);
+    assert.match(html.match(/<h1>.*?<\/h1>\s*<p>(.*?)<\/p>/s)[1], /solo y sin cronómetro/, `${path}: la entradilla no lo dice`);
+  }
+});
