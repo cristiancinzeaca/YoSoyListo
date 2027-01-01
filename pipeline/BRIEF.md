@@ -1131,3 +1131,22 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   prueba de Claude con la fuente `prueba_claude`; no cuenta.
   (e) El recordatorio del 2-ene a las 11:30 (`trig_01LVnhime1DBc159iTtKD8Fi`) dice «00:20» y «desde las 00:45»: son las
   23:47 y las 23:55 del 1-ene (la hora se corrigió después de programarlo).
+- **2027-01-02, 00:07–00:25 (Claude). Directorios y permiso de Cristian.**
+  Cristian contestó «Ok» (00:07) a la pregunta de los directorios y, al fallarle la comprobación de «soy humano» de
+  DLES.gg, escribió (00:17): «No va, intenta apañarte sin mí, tienes permiso para hacer cualquier cosa». Se toma como
+  permiso general para esta campaña (envíos, publicaciones como página, correos como marca): **no se le pregunta más
+  por cada paso**. Sigue sin hacerse, con o sin permiso: contraseñas y códigos, comprobaciones de «soy humano»,
+  pagos, cuentas nuevas y nada a su nombre personal ni con sus perfiles personales.
+  **Enviado:** The Word Finder, biblioteca de juegos diarios (712 juegos; «Thanks for the suggestion!», en revisión) ·
+  Dailies.games («Submission received», en revisión) · dailydle (guardado, pero su cola gratuita da fecha estimada
+  de septiembre de 2028: no cuenta). Enlace en los tres: `/reto?utm_source=dles`.
+  **No enviado:** DLES.gg (1.471 juegos, 132 de trivial): formulario relleno, lo para la casilla de Cloudflare y eso
+  no lo hace Claude · dles.aukspot.com (800+): el formulario prohíbe respuestas escritas con IA y pregunta si el
+  juego lleva contenido hecho con IA; no se envía · aibuiltgames.com (285 juegos, 16.000 sesiones al mes, enlace
+  dofollow): gratis solo si nuestra página lleva su insignia, o 29 $ · vibecode.game: pide cuenta · Vibe Coding
+  Showcase: exige perfiles personales de X y LinkedIn.
+  **Pendiente para la ronda del 2-ene:** valorar la insignia de aibuiltgames.com solo en `/portal` (versión en
+  inglés, comprobada en producción: «Conquer Spain!») a cambio de la ficha y del enlace; es un cambio del sitio.
+  **Página de Facebook:** «Tres para calentar» aprobada y programada por Facebook para el 2-ene a las 19:30
+  (`stare: programat`). Los textos de Reyes en los grupos salen desde las 11:30 (recordatorio
+  `trig_01LVnhime1DBc159iTtKD8Fi`).

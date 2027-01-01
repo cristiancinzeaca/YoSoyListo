@@ -97,7 +97,12 @@ llega sola a 20 jugadores»: se hacen primero S1 y S2.
   Texto de la ficha (inglés): «Yo Soy Listo · Reto diario — Daily trivia in Spanish: the same 10 general-knowledge
   questions for everyone, 15 seconds each. Free, no login. Streaks, a daily ranking and a share button.»
   Enlace: `https://www.yosoylisto.es/reto?utm_source=dles`.
-- **S6** (correos a creadores): lista en la ronda del 2-ene; necesita otro «sí».
+- **S6** (correos a creadores): lista en la ronda del 2-ene. Desde el 2-ene a las 00:17 Cristian ha dado permiso
+  general («apáñate sin mí, tienes permiso para hacer cualquier cosa»): se envían y se le cuenta después.
+- **Resultado de S2 y S3 (2-ene, 00:25):** enviados The Word Finder y Dailies.games (en revisión) y dailydle (cola
+  hasta 2028). DLES.gg, parado por la casilla de «soy humano». dles.aukspot.com no admite respuestas escritas con IA.
+  Los directorios de juegos hechos con IA piden insignia en nuestra página, cuenta o perfiles personales. Dato para
+  el debate: S2 y S3 rinden menos de lo que se estimó.
 - **No esta semana:** S4, S5 y S7.
 
 ## Plan anterior, retirado por Cristian el 1-ene a las 23:41 (se conserva como registro)
