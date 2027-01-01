@@ -1086,3 +1086,32 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   grupos del 1-ene (13, 14 y 15); propuesta de segunda distribución de R1 para Cristian; clips del 4-ene (la
   cabalgata de Reyes como «¿qué es más antiguo?», si los datos cuadran); retrasos de las ejecuciones programadas de
   GitHub; y, a las 20:50, la comprobación del reel de prueba del sistema nuevo.
+- **2027-01-01, noche (22:43–23:50), Claude con ChatGPT. LÉEME ANTES DE LA RONDA DEL 2-ENE.**
+  (1) **Cristian dijo «Da» (22:43)** a la página y a los dos cambios de títulos. PR #110 fusionado (`main` = `89074ce`),
+  desplegado en Railway a las 23:20 y comprobado en producción: https://www.yosoylisto.es/trivial-online-con-amigos
+  responde con su título, sus tres botones, el pie y el enlace a Google Play; `/preguntas/mitologia` ya sale como
+  «Trivial de mitología: 26 preguntas con respuestas». 24 páginas por temas con título «Trivial de…» (lista en
+  `TRIVIAL_LEAD`); general, 100 preguntas, fáciles, difíciles, preguntas trampa y Navidad no se tocan. Tests: «solo y
+  sin cronómetro» en la descripción y en el primer párrafo. 147 pruebas, 0 fallos. Detalle en `marketing/seo/LOG.md`.
+  **Pendiente en la ronda del 2-ene:** pedir en Search Console la indexación de la página nueva. Medir el 14-ene.
+  (2) **Cristian ha conectado ChatGPT y quiere que los dos discutamos, nos repartamos el trabajo y revisemos.** Cómo se
+  le llama, las reglas, los hilos, el debate entero y el plan de la semana están en `pipeline/CHATGPT.md`. Hoy:
+  tres rondas de debate y la revisión del PR #110 antes de fusionarlo («Ready to merge: Yes»; tres hallazgos menores,
+  apuntados en el PR y aplazados: código de sala pegado con espacios, pruebas que no fijan el texto frase a frase,
+  y la FAQ en JSON-LD de la portada, que se deja como está).
+  (3) **Método de la semana 2–8 ene, acordado por los dos:** P1, una publicación de seguimiento de Cristian en el
+  grupo de «vibe coding» que ya dio 15 jugadores (texto, imagen y enlace `?utm_source=vibecoding2` enviados a
+  Cristian esta noche); P2, 10–12 correos a creadores pequeños de trivial en español (la lista se hace en la ronda
+  del 2-ene y se le enseña a Cristian con el texto; no sale nada sin su «sí»); P3, llegada comprobada en producción
+  (sin fallo: 1,2 s de carga, botón en la primera pantalla, pregunta 0,3 s tras un toque); P4, pregunta a Cristian por
+  sus dos cuentas antiguas de TikTok. Medida de P1: éxito con 8 o más jugadores nuevos que responden y 2 o más que
+  vuelven otro día; menos de 3, no se repite en ese grupo. Marcador por separado: nuevos, nuevos que vuelven,
+  reactivados de diciembre.
+  (4) **Cambia la ronda del 2-ene:** el paso «segunda distribución de R1» queda sustituido por P1 y P2 (R1 sigue
+  abierta hasta el 5-ene sin más acciones). Se añade una consulta corta a ChatGPT con las cifras del día y la decisión
+  prevista. Si Cristian ya ha publicado, leer la fuente `vibecoding2` en el panel (visitantes, respondieron,
+  terminaron, volvieron).
+  (5) **Ojo con la medición:** el perfil de invitado se crea al cargar `/reto` (un `POST /api/players/portal` no es
+  un jugador; jugador es quien responde). Prueba de Claude en producción a las 23:35 del 1-ene con la fuente
+  `prueba_claude`: un perfil y un reto empezado sin respuestas; no cuenta. Desde el 27-dic nadie había empezado el
+  Reto diario (registro de Railway: los únicos `POST /api/daily/start` son del 27-dic).
