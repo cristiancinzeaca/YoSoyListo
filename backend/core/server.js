@@ -175,6 +175,11 @@ function createApp() {
     res.set('Cache-Control', 'public, max-age=3600').type('html').send(seoPages.categoryPage(baseUrl(req), req.params.cat));
   });
 
+  // Trivial online con amigos: las tres formas de jugar con amigos.
+  app.get(seoPages.FRIENDS_PATH, (req, res) => {
+    res.set('Cache-Control', 'public, max-age=3600').type('html').send(seoPages.friendsPage(baseUrl(req)));
+  });
+
   // Actualidad: tests sobre temas que son noticia.
   app.get('/actualidad', (req, res) => {
     res.set('Cache-Control', 'public, max-age=1800').type('html').send(actualidad.indexPage(baseUrl(req)));

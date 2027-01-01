@@ -77,3 +77,32 @@ test('portada: descripción de 160 caracteres como mucho y datos de la organizac
   assert.ok(org.sameAs.length >= 4 && org.sameAs.every((u) => u.startsWith('https://')));
   for (const type of ['WebSite', 'VideoGame']) assert.equal(graph.find((x) => x['@type'] === type).publisher['@id'], org['@id']);
 });
+
+test('«Trivial online con amigos»: página, tres modos, código de sala, FAQ visible, sitemap y enlaces internos', async () => {
+  const res = await fetch(`${base}/trivial-online-con-amigos`);
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.match(html, /<title>Trivial online con amigos, gratis y sin registro · Yo Soy Listo<\/title>/);
+  assert.match(html, /<h1>Trivial online con amigos<\/h1>/);
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+  assert.ok(desc.length <= 160 && /amigos/.test(desc), `descripción de ${desc.length} caracteres`);
+  assert.match(html, /<link rel="canonical" href="[^"]+\/trivial-online-con-amigos">/);
+  for (const href of ['/sala?crear=1', '/duelo?amigo=1', '/conquista?amigos=1', '/reto', '/blitz', 'https://play.google.com/store/apps/details?id=es.yosoylisto.app']) {
+    assert.ok(html.includes(`href="${href}"`), `falta el enlace a ${href}`);
+  }
+  assert.match(html, /<form class="join-row" action="\/sala" method="get">\s*<input type="text" name="c" maxlength="5"/);
+  const ld = jsonld(html);
+  assert.deepEqual(ld.map((x) => x['@type']).sort(), ['BreadcrumbList', 'FAQPage']);
+  const faq = ld.find((x) => x['@type'] === 'FAQPage').mainEntity;
+  assert.equal(faq.length, 4);
+  const visible = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, '');
+  for (const q of faq) {
+    assert.ok(html.includes(`<h3>${q.name}</h3>`), `la pregunta «${q.name}» no está en un h3`);
+    assert.ok(visible.includes(q.acceptedAnswer.text), `la respuesta a «${q.name}» no está visible`);
+  }
+  const xml = await (await fetch(`${base}/sitemap.xml`)).text();
+  assert.ok(xml.includes('/trivial-online-con-amigos</loc>'), 'falta en el sitemap');
+  for (const from of ['/preguntas', '/']) {
+    assert.ok((await (await fetch(base + from)).text()).includes('href="/trivial-online-con-amigos"'), `${from} no la enlaza`);
+  }
+});
