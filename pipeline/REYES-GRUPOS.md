@@ -9,7 +9,8 @@ Reglas propias de esta tanda:
 - Es una publicación de texto con enlace (sin vídeo). Una por grupo y no se repite. No lleva comentario con enlace.
 - Solo grupos con `promo: true`. «Españoles en Londres» y «Españoles en Amsterdam» (`promo: false`) no entran.
 - Al menos 5 minutos entre una publicación y la siguiente; si Facebook avisa de algo, se para la tanda.
-- Los días en que un grupo recibe esta publicación no recibe además el clip de la rotación.
+- Cada grupo la recibe un día en que no le toca clip en la rotación (rotación: 2-ene = 16, 17, 18; 3-ene = 19, 0, 1;
+  4-ene = 2, 3, 4; 5-ene = 5, 6, 7; 6-ene = 8, 9, 10; 7-ene = 11, 12, 13), así no hay que tocar la tarea «Grupos FB».
 - No entran los dos grupos que ya recibieron la invitación al Reto diario (R1): índices 3 y 17.
 
 ## S1 · «Reyes lejos de casa» (grupos de españoles en el extranjero)
@@ -33,10 +34,10 @@ Texto (cambiar solo el país y la fuente):
 
 | Día | Índice | Grupo |
 |---|---|---|
-| 3-ene | 19 | España Responde |
-| 3-ene | 0 | Reto Mental: Trivia y Cultura General |
-| 4-ene | 4 | SABER Y GANAR ESPAÑA |
-| 5-ene | 7 | Datos y preguntas de cultura general |
+| 3-ene | 4 | SABER Y GANAR ESPAÑA |
+| 3-ene | 7 | Datos y preguntas de cultura general |
+| 4-ene | 19 | España Responde |
+| 4-ene | 0 | Reto Mental: Trivia y Cultura General |
 | 5-ene | 16 | PREGUNTAS Y RESPUESTAS Y UN POCO DE TODO |
 
 > Trivial de Reyes para la sobremesa 👑 28 preguntas con sus respuestas: ¿qué rey lleva el oro?, ¿qué le toca a quien encuentra el haba del roscón?… Una persona las lee en voz alta y los demás contestan. Gratis y sin registro:

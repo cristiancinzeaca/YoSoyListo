@@ -1122,7 +1122,7 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   (a) **Reyes en los grupos**, como página, una publicación con enlace por grupo y nunca repetida:
   `pipeline/REYES-GRUPOS.md` (5 grupos de españoles en el extranjero el 2 y el 3-ene, hacia la página nueva
   `/trivial-online-con-amigos`; 5 grupos de preguntas del 3 al 5-ene, hacia `/preguntas/trivial-de-reyes-magos`).
-  Lo publica Claude por el Chrome de Cristian; los días en que un grupo recibe esta publicación no recibe el clip.
+  Lo publica Claude por el Chrome de Cristian, cada grupo un día en que no le toca clip en la rotación.
   (b) **Prueba única en la página de Facebook**: tres preguntas y enlace directo al Reto, 2-ene a las 19:30; está en
   la cola como borrador y se aprueba en la ronda del 2-ene si Cristian no se opone.
   (c) **Directorios de juegos diarios y de juegos hechos con IA**: preguntado a Cristian esta noche; no se envía nada
