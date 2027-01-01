@@ -106,3 +106,24 @@ test('«Trivial online con amigos»: página, tres modos, código de sala, FAQ v
     assert.ok((await (await fetch(base + from)).text()).includes('href="/trivial-online-con-amigos"'), `${from} no la enlaza`);
   }
 });
+
+test('títulos «Trivial de…» en las páginas por temas sin impresiones; las demás conservan el suyo', async () => {
+  const xml = await (await fetch(`${base}/sitemap.xml`)).text();
+  const slugs = [...xml.matchAll(/\/preguntas\/([a-z0-9-]+)<\/loc>/g)].map((m) => m[1]);
+  assert.ok(slugs.length >= 36, `solo ${slugs.length} páginas de preguntas en el sitemap`);
+  const titles = {};
+  for (const slug of slugs) titles[slug] = (await (await fetch(`${base}/preguntas/${slug}`)).text()).match(/<title>(.*?)<\/title>/)[1];
+  const nuevos = slugs.filter((s) => /^Trivial (de|del|para) .+: \d+\+? preguntas con respuestas$/.test(titles[s]));
+  assert.equal(nuevos.length, 24, `títulos nuevos: ${nuevos.join(', ')}`);
+  for (const s of nuevos) assert.ok(titles[s].length <= 65, `«${titles[s]}» tiene ${titles[s].length} caracteres`);
+  for (const [slug, lead] of [['historia', 'Trivial de historia'], ['arte', 'Trivial de arte y literatura'], ['para-ninos', 'Trivial para niños'], ['cuerpo-humano', 'Trivial del cuerpo humano'], ['mitologia', 'Trivial de mitología'], ['espacio', 'Trivial del espacio y los planetas']]) {
+    assert.ok(titles[slug].startsWith(`${lead}: `), `${slug}: «${titles[slug]}»`);
+  }
+  assert.match(titles.general, /^\d+\+? preguntas y respuestas de cultura general, con opciones/);
+  assert.match(titles.faciles, /^\d+\+? preguntas fáciles de cultura general con respuestas/);
+  assert.match(titles.dificiles, /^\d+\+? preguntas difíciles de cultura general con respuestas/);
+  assert.match(titles['preguntas-trampa'], /^\d+ preguntas trampa y capciosas con respuestas/);
+  assert.match(titles.navidad, /^\d+\+? preguntas de Navidad con respuestas/);
+  assert.match(titles['100-preguntas-de-cultura-general'], /^100 preguntas de cultura general y sus respuestas/);
+  assert.match(titles['trivial-de-reyes-magos'], /^Trivial de Reyes Magos con respuestas: \d+ preguntas/);
+});

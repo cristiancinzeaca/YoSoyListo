@@ -314,6 +314,36 @@ THEMES['100-preguntas-de-cultura-general'] = {
 };
 const MIN_THEME = 20;
 
+// Principio del título («Trivial de historia: 230+ preguntas con respuestas») de las páginas por temas que el
+// 31-dic-2026 no tenían impresiones en Search Console. Las que ya las tienen (general, 100 preguntas, fáciles,
+// Navidad) conservan su título; «difíciles» y «preguntas trampa» también, porque nadie busca «trivial de…» para ellas.
+const TRIVIAL_LEAD = {
+  historia: 'Trivial de historia',
+  geografia: 'Trivial de geografía',
+  ciencia: 'Trivial de ciencia',
+  arte: 'Trivial de arte y literatura',
+  deportes: 'Trivial de deportes',
+  'para-ninos': 'Trivial para niños',
+  espana: 'Trivial de España',
+  'historia-de-espana': 'Trivial de historia de España',
+  capitales: 'Trivial de capitales del mundo',
+  futbol: 'Trivial de fútbol',
+  animales: 'Trivial de animales',
+  'cine-y-series': 'Trivial de cine y series',
+  musica: 'Trivial de música',
+  literatura: 'Trivial de literatura',
+  'cuerpo-humano': 'Trivial del cuerpo humano',
+  espacio: 'Trivial del espacio y los planetas',
+  halloween: 'Trivial de Halloween',
+  mitologia: 'Trivial de mitología',
+  inventos: 'Trivial de inventos e inventores',
+  'geografia-de-espana': 'Trivial de geografía de España',
+  'historia-antigua': 'Trivial de historia antigua',
+  pintura: 'Trivial de pintura y arte',
+  tecnologia: 'Trivial de tecnología e internet',
+  matematicas: 'Trivial de matemáticas y lógica',
+};
+
 const LEVELS = { 1: 'Preguntas fáciles', 2: 'Preguntas de dificultad media', 3: 'Preguntas difíciles' };
 
 const esc = (s) =>
@@ -523,7 +553,10 @@ function categoryPage(base, cat) {
   const count = list.length >= 100 ? Math.floor(list.length / 10) * 10 : list.length;
   const levels = new Set(list.map((q) => q.difficulty));
   const tail = levels.has(1) && levels.has(3) ? ' (fáciles y difíciles)' : '';
-  const lead = /^\d/.test(info.title)
+  // Las páginas por temas que aún no tienen impresiones en Google llevan «Trivial de…» delante (TRIVIAL_LEAD).
+  const lead = TRIVIAL_LEAD[cat]
+    ? `${TRIVIAL_LEAD[cat]}: ${count}${list.length > count ? '+' : ''} preguntas con respuestas`
+    : /^\d/.test(info.title)
     ? info.title
     : /^Trivial /.test(info.title)
     ? `${info.title}: ${count}${list.length > count ? '+' : ''} preguntas`
@@ -544,7 +577,7 @@ function categoryPage(base, cat) {
     })),
   };
   return layout({
-    title: `${lead}${tail}`,
+    title: TRIVIAL_LEAD[cat] ? lead : `${lead}${tail}`,
     description: `${info.desc} ${count} preguntas con soluciones, gratis.`,
     canonical: `${base}/preguntas/${cat}`,
     body,
