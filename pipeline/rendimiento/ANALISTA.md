@@ -87,6 +87,12 @@ Las tablas de vistas siguen en la nota, debajo, como registro. No se sacan regla
      desde el 20-dic-2026): página, últimos 7 días: `FBEV17` (seguidores), `FBEV21` (reels publicados), `FBEV22` (vistas
      de reels); por reel, últimos 10 días: `FBRE02` (fecha y hora, en UTC), `FBRE05` (texto), `FBRE06` (enlace), `FBRE08`
      (me gusta), `FBRE10` (vistas) y `FBRE13` (segundos vistos de media). `FBRE11` (alcance) llega siempre a 0: no lo uses.
+     Desde el 1-ene-2027 hay además `pipeline/fb-reels-api.csv`: copia de la lectura de la API de Meta que hace el
+     sistema `yosoylisto-facebook` (Claude la renueva en su ronda diaria; la hora de lectura está en `citit_la`). Por
+     reel trae `blue_reels_play_count` (reproducciones), `fb_reels_total_plays` (con repeticiones),
+     `fb_reels_replay_count` y `post_video_avg_time_watched` (milisegundos: divide entre 1.000). Si está al día, úsala
+     para los segundos (tiene decimales y llega el mismo día) y di de qué fuente sale cada cifra; `FBRE13` queda como
+     contraste. Las vistas de Meta Business Suite equivalen a `fb_reels_total_plays`.
      En la página hay dos clases de reel y se leen por separado: la **serie de 3 preguntas** (10:30 y 20:30 de Madrid =
      09:30 y 19:30 UTC; programada aparte en Meta Business Suite hasta el 5-ene-2027; su texto lleva «🎮 Juega gratis:
      yosoylisto.es») y el **clip de la fábrica** (uno al día a las 14:00 de Madrid desde el 21-dic-2026, más uno suelto

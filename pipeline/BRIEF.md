@@ -1031,3 +1031,48 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   comprobación, los avisos y el comentario propio. Acceso: ok. El reel del 2-ene sigue programado. Desde hoy el
   registro de cada ejecución dice qué cron la lanzó. Claude mide dos o tres días y decide (cron cada hora o
   lanzamiento desde fuera con `workflow_dispatch`, que va al momento). Va en el informe de la ronda de las 13:30.
+- **2027-01-01, ronda de las 13:30 (Claude). Decisiones.** Lecturas entre las 13:30 y las 14:05.
+  (1) **Jugadores: 0 el 31-dic (día completo) y 0 el 1-ene hasta las 13:32** (registro de Railway desde las 00:00 del
+  31-dic: ningún `POST /api/players/portal` y ninguna conexión `/ws`). Avisos de visita: el 31-dic, solo el de Meta
+  (01:21, no cuenta). El 1-ene, Meta otra vez (06:46, red 66.220.) y, a las 08:21, un Android desde el navegador de
+  la app de TikTok, con una versión de la app de 2022 y dirección de centro de datos (104.165.): dudosa, no jugó. El
+  panel da 2 visitantes el 1-ene, así que el aviso de Meta desde 66.220. probablemente se está contando (el del
+  31-dic, desde 69.171., no se contó). Revisarlo es un cambio del sitio: no se toca sin el «sí» de Cristian. Lo demás
+  son escáneres (uno pidió `/api/visit` y `/api/players/portal` por GET y recibió 404). Cohortes (13:38): ningún
+  perfil nuevo desde el 29-dic.
+  (2) **R1, cierre de la ventana de 48 h: 0 personas y 0 jugadores.** `fb_reto_pyr`: 4 perfiles el 29-dic y ninguno
+  respondió; `fb_reto_syg` y `wa_reto`: ninguna entrada. La prueba sigue hasta el 5-ene. Siguiente paso, que se le
+  enseña a Cristian en la ronda del 2-ene y no sale sin su «sí»: una publicación nativa con el resultado de la página
+  en el Reto diario en vez de un segundo enlace.
+  (3) **Segundos en Facebook, leídos por primera vez con la API de Meta** (repo `yosoylisto-facebook`,
+  `rapoarte/reels.csv`, 13:36): con decimales y con reproducciones totales. Reels del 31-dic: versus «uva y uva»
+  (14:00) 240 reproducciones (277 con repeticiones) · **2,9 s** · 1 👍; versus «reloj o Torre Eiffel» (17:00)
+  181 (223) · **3,5 s**; refrán «Año nuevo, vida nueva» (20:30) 198 (228) · **3,1 s**. Reels del 30-dic, cifra de hoy:
+  perros o niños 346 (465) · 4,4 s; duros 201 (216) · 2,0 s; examen de Nochevieja 164 (189) · 3,2 s. Serie del versus
+  con esta lectura (6 reels): 5,8 · 4,6 · 3,7 · 4,4 · 2,9 · 3,5 s (mediana 4,05 s); refrán (2): 4,8 · 3,1 s. No hay
+  dos versus seguidos con 3 s o menos: **el versus se queda**. Los tres de Nochevieja quedan por debajo de los
+  anteriores (día atípico). Copia para el Analista en `pipeline/fb-reels-api.csv`, que Claude renueva en cada ronda.
+  (4) Grupos de Facebook del 31-dic (índices 10, 11 y 12): publicado en «Españoles por holanda» (uvas, 16:39) y en
+  «Españoles que vivieron y los que aún viven en Bélgica» (refrán, 16:40); en «Españoles en Londres» (reloj) no se ve
+  publicación nuestra (pendiente de aprobación). Hoy tocan los índices 13, 14 y 15.
+  (5) Comentario con enlace de las 21:13, comprobado con la API: el 29, el 30 y el 31-dic los tres comentarios están
+  bajo los tres reels del día.
+  (6) ElevenLabs sigue con el pago pendiente (`past_due`, 13:31). **Clips del 3-ene (hechos por Claude, voz reciclada,
+  commit `5a2f8d4`, programados en Metricool):** versus «¿Qué pesa más: todas las hormigas o todas las personas?»
+  (las personas, unas 5 veces más; unas 20.000 billones de hormigas; PNAS, 2022) a las 10:00 en TikTok y YouTube
+  (`497665496`) y a las 17:00 en Facebook (`497665511`); versus «¿Qué hay más: maneras de barajar o estrellas del
+  universo?» (40 cartas: 40! ≈ 8,16 × 10^47, un número de 48 cifras; estrellas, entre 10^22 y 10^24 según la ESA) a las
+  14:00 en los tres (`497665530` y `497665542`); refrán «En casa del herrero, cuchillo de palo» a las 18:30
+  (`497665558`) y a las 20:30 en Facebook (`497665568`). El «pesa más» va a las 17:00 para separar formato y franja
+  (hasta ahora salió a las 14:00 y a las 20:30). Los tres arrancan con voz en el primer segundo (nota del Explorador
+  del 1-ene). Los reels de Facebook del 3-ene van por Metricool: el sistema nuevo solo lleva el reel de prueba del
+  2-ene a las 20:30 hasta que se vea cómo sale.
+  (7) SEO: la lectura semanal del 31-dic (`marketing/seo/LOG.md`) da 139 impresiones y 3 clics en 28 días, posición
+  media 52,9; sigue «escort» con 2 impresiones. El texto de `/trivial-online-con-amigos` se le ha enseñado hoy a
+  Cristian (los tres modos y sus enlaces están comprobados en el código: `/sala?crear=1`, `/duelo?amigo=1` y
+  `/conquista?amigos=1`); espera su «sí». Con él van dos propuestas: «Trivial de…» al principio de los títulos de las
+  páginas por temas que aún no tienen impresiones, y «solo, sin cronómetro» en la descripción de los tests.
+  (8) Para la ronda del 2-ene: reels del 1-ene (versus «viernes o lunes», versus «agua o aceite» y tercer refrán);
+  grupos del 1-ene (13, 14 y 15); propuesta de segunda distribución de R1 para Cristian; clips del 4-ene (la
+  cabalgata de Reyes como «¿qué es más antiguo?», si los datos cuadran); retrasos de las ejecuciones programadas de
+  GitHub; y, a las 20:50, la comprobación del reel de prueba del sistema nuevo.
