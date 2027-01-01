@@ -1115,3 +1115,17 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   un jugador; jugador es quien responde). Prueba de Claude en producción a las 23:35 del 1-ene con la fuente
   `prueba_claude`: un perfil y un reto empezado sin respuestas; no cuenta. Desde el 27-dic nadie había empezado el
   Reto diario (registro de Railway: los únicos `POST /api/daily/start` son del 27-dic).
+- **2027-01-02, 00:40 (Claude con ChatGPT, ronda 4). SUSTITUYE al punto (3) de la entrada anterior.**
+  Cristian rechazó a las 23:41 la publicación personal de seguimiento: «no puedo hacer spam en el mismo grupo; os dije
+  que buscarais soluciones; el mismo método lo puedes hacer tú». P1 queda retirado y **no se le vuelve a pedir que
+  publique nada**. Plan nuevo, acordado con ChatGPT (detalle y probabilidades en `pipeline/CHATGPT.md`, «Ronda 4»):
+  (a) **Reyes en los grupos**, como página, una publicación con enlace por grupo y nunca repetida:
+  `pipeline/REYES-GRUPOS.md` (5 grupos de españoles en el extranjero el 2 y el 3-ene, hacia la página nueva
+  `/trivial-online-con-amigos`; 5 grupos de preguntas del 3 al 5-ene, hacia `/preguntas/trivial-de-reyes-magos`).
+  Lo publica Claude por el Chrome de Cristian; los días en que un grupo recibe esta publicación no recibe el clip.
+  (b) **Prueba única en la página de Facebook**: tres preguntas y enlace directo al Reto, 2-ene a las 19:30; está en
+  la cola como borrador y se aprueba en la ronda del 2-ene si Cristian no se opone.
+  (c) **Directorios de juegos diarios y de juegos hechos con IA**: preguntado a Cristian esta noche; no se envía nada
+  sin su «sí».
+  (d) Comprobado en producción a las 00:20: «Crear sala» funciona (código de 5 caracteres y sala de espera). Fue otra
+  prueba de Claude con la fuente `prueba_claude`; no cuenta.

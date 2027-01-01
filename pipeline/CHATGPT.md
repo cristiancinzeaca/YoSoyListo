@@ -63,7 +63,44 @@ se puede tocar.
 - El texto de Cristian no puede decir «su primera conclusión» (no lo fue) ni preguntar «en qué momento lo habríais
   dejado» (invita a buscar fallos).
 
-## Plan de la semana 2–8 de enero (cartera acordada)
+## Ronda 4 (1-ene, 23:41 → 2-ene, 00:40): Cristian rechaza P1 y se rehace el plan
+
+Cristian: «Es una tontería, no puedo hacer spam en el mismo grupo; os dije que buscarais soluciones, por eso tenéis
+que consultaros. Que un método haya funcionado una vez no significa que vaya a funcionar siempre. El mismo método lo
+puedes hacer tú». Tiene razón en dos cosas: P1 le devolvía el trabajo y repetía un único dato.
+
+**Reglas nuevas.** (1) Ninguna acción de Cristian; como mucho un «sí» a una tanda. (2) Nada repetido en una comunidad
+que ya lo recibió. (3) Solo lo que Claude puede ejecutar como marca con lo que existe hoy. Sin cuentas nuevas esta
+semana (piden códigos que solo tiene él).
+
+**Dato que se le dio a ChatGPT:** en diciembre Claude ya copió el método como página en otros grupos de «vibe coding»:
+casi ningún jugador y un comentario «Terrible». «El mismo método con voz de marca» no es una solución por sí solo.
+
+**Probabilidad, según ChatGPT, de 5 o más jugadores nuevos que responden antes del 8-ene** (estimaciones, no
+mediciones): S1 Reyes lejos de casa 15–30 % · S2 directorios de juegos diarios 5–15 % · página con tres preguntas y
+enlace directo al Reto (idea suya) 5–15 % · S6 correos a creadores 5–12 % · S3 directorios de proyectos hechos con IA
+2–8 % · S5 respuestas a comentarios 1–5 % · S7 portales educativos 1–4 % · S4 Bing e IndexNow 1–3 %. «Ninguna
+llega sola a 20 jugadores»: se hacen primero S1 y S2.
+
+**Plan que sustituye al de abajo (P1 queda retirado):**
+- **S1 y S1b, sin preguntar a Cristian** (él dijo que el método lo haga Claude; ve los textos antes de que salgan):
+  `pipeline/REYES-GRUPOS.md`. Cinco grupos de españoles en el extranjero (2 y 3-ene) y cinco de preguntas (3 a 5-ene).
+- **Prueba única en la página** (idea de ChatGPT): tres preguntas y enlace directo al Reto diario, 2-ene a las 19:30.
+  Está en la cola del sistema de Facebook como borrador (`coada/2027-01-02-tres-para-calentar.json`, sin `aprobat`);
+  se aprueba en la ronda del 2-ene si Cristian no ha dicho que no.
+- **S2 y S3, con un «sí» de Cristian** (son formularios de terceros y texto público nuevo). S2: dles.aukspot.com (800+
+  juegos, categoría Trivia; formulario de Tally o incidencia en GitHub; exige diario, igual para todos, gratis y sin
+  registro: el Reto diario cumple), thewordfinder.com/daily-games (712 juegos; botón «Suggest Game»), DLES.gg,
+  dailydle, Dailies.games, Hubdle, Dle Games, dledock; ocho como mucho y una hora de búsqueda como mucho. S3, con la
+  versión en inglés (`/portal?lang=en`, preguntas de `db/en`): vibcod.dev, builtwithvibecode.com,
+  vibecodingshowcase.com, Zadely, vibecode.game, aibuiltgames.com, Grokade; solo los que no pidan cuenta.
+  Texto de la ficha (inglés): «Yo Soy Listo · Reto diario — Daily trivia in Spanish: the same 10 general-knowledge
+  questions for everyone, 15 seconds each. Free, no login. Streaks, a daily ranking and a share button.»
+  Enlace: `https://www.yosoylisto.es/reto?utm_source=dles`.
+- **S6** (correos a creadores): lista en la ronda del 2-ene; necesita otro «sí».
+- **No esta semana:** S4, S5 y S7.
+
+## Plan anterior, retirado por Cristian el 1-ene a las 23:41 (se conserva como registro)
 
 - **P1 · principal · 2 minutos de Cristian, una vez.** Publicación de seguimiento suya en el grupo de «vibe coding»
   que ya dio 15 jugadores el 13–14-dic. Texto final (de ChatGPT sobre el borrador de Claude), imagen (la tarjeta del
@@ -115,4 +152,4 @@ se puede tocar.
 |---|---|
 | Claude | Decide y ejecuta: sitio, publicaciones, medición diaria, lista de P2, marcador, preguntas a Cristian |
 | ChatGPT | Crítica de la decisión del día, revisión de cada PR, borradores y repaso de textos en español, repaso a mitad de semana con los totales |
-| Cristian | Pegar la publicación de P1 (2 minutos), contestar a P4, un «sí» a los correos de P2 |
+| Cristian | Nada que hacer; un «sí» o un «no» a cada tanda que lo necesite (directorios, correos, cambios del sitio) |
