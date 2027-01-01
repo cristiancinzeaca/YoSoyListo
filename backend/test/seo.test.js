@@ -127,3 +127,13 @@ test('títulos «Trivial de…» en las páginas por temas sin impresiones; las 
   assert.match(titles['100-preguntas-de-cultura-general'], /^100 preguntas de cultura general y sus respuestas/);
   assert.match(titles['trivial-de-reyes-magos'], /^Trivial de Reyes Magos con respuestas: \d+ preguntas/);
 });
+
+test('tests: la descripción y la entradilla dicen «solo y sin cronómetro»', async () => {
+  for (const path of ['/test-de-cultura-general', '/test-de-cultura-general/historia', '/test-de-cultura-general/arte']) {
+    const html = await (await fetch(base + path)).text();
+    const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.match(desc, /solo y sin cronómetro/, `${path}: «${desc}»`);
+    assert.ok(desc.length <= 160, `${path}: descripción de ${desc.length} caracteres`);
+    assert.match(html.match(/<h1>.*?<\/h1>\s*<p>(.*?)<\/p>/s)[1], /solo y sin cronómetro/, `${path}: la entradilla no lo dice`);
+  }
+});

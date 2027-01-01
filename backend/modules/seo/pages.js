@@ -609,7 +609,7 @@ function testPage(base, cat = '', seedParam = '') {
       <section class="card prose qa-head">
         <p class="qa-crumbs"><a href="/preguntas">Preguntas con respuestas</a> › ${esc(name)}</p>
         <h1>${esc(name)}: 20 preguntas con respuestas</h1>
-        <p>¿Cuánto sabes de ${esc(topic)}? Responde estas 20 preguntas tipo test, de fáciles a difíciles, y al final verás tu nota sobre 20. Cada día hay una tanda nueva, y puedes pedir otra cuando quieras. Es gratis y no hace falta registrarse.</p>
+        <p>¿Cuánto sabes de ${esc(topic)}? Responde estas 20 preguntas tipo test, de fáciles a difíciles, solo y sin cronómetro, y al final verás tu nota sobre 20. Cada día hay una tanda nueva, y puedes pedir otra cuando quieras. Es gratis y no hace falta registrarse.</p>
       </section>
       <section class="card test-box" id="test" data-url="${esc(url)}">
         <noscript><p>Activa JavaScript para hacer el test, o mira las <a href="/preguntas${cat ? `/${cat}` : ''}">preguntas con respuestas</a>.</p></noscript>
@@ -628,7 +628,7 @@ function testPage(base, cat = '', seedParam = '') {
     <script src="/js/test.js"></script>`;
   return layout({
     title: `${name} online: 20 preguntas con nota final · Yo Soy Listo`,
-    description: `Haz gratis el ${name.toLowerCase()}: 20 preguntas tipo test con respuestas, de fáciles a difíciles, y tu nota al final. Una tanda nueva cada día.`,
+    description: `${name} gratis, solo y sin cronómetro: 20 preguntas con respuestas, de fáciles a difíciles, y tu nota al final. Tanda nueva cada día.`,
     canonical: `${base}${url}`,
     body,
     jsonld: [
