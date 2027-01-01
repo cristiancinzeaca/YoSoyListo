@@ -1,6 +1,6 @@
 # BRIEF para la fábrica
 
-Vigente desde: 2027-01-01 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
+Vigente desde: 2027-01-02 · Lo reescribe el Analista cada noche (22:17). La fábrica lo lee antes de hacer los clips y este
 BRIEF manda sobre el RUNBOOK en formatos, ganchos, temas y pruebas. No cambia la cadencia ni las plantillas de texto
 público: eso solo lo decide Cristian.
 
@@ -10,16 +10,16 @@ Alcance → seguidores → jugadores, mejor en la app de Android. Umbrales del p
 mediana por clip y 400 seguidores; YouTube 500 de mediana por Short y 60 suscriptores. Para el 31-ene-2027: 10 jugadores
 al día y 5 usuarios activos al día en la app.
 
-## Lo que dicen los datos (25–31 dic, leído el 31-dic a las 22:25; pocos clips: son indicios salvo donde se dice)
+## Lo que dicen los datos (26-dic a 1-ene, leído el 1-ene a las 22:25; pocos clips: son indicios salvo donde se dice)
 
-- **AVISO · caída de YouTube, sigue abierta (Metricool, 31-dic por la noche):** las vistas diarias del canal pasaron de
+- **AVISO · caída de YouTube, sigue abierta (Metricool, 1-ene por la noche):** las vistas diarias del canal pasaron de
   1.199–2.204 (12–15 dic) a 389 el 16-dic, 3 el 17-dic, 16 el 18-dic, 23 el 19-dic, 15 el 20-dic, 39 el 21-dic, 25 el
-  22-dic, 17 el 23-dic, 33 el 24-dic, 27 el 25-dic, 14 el 26-dic, 12 el 27-dic y 85 el 28-dic (media de los 7 días
-  anteriores a la caída, 12–18 dic: 957; −91 % el último día con dato); 29, 30 y 31-dic siguen sin dato en
-  Metricool. De las 85 del 28-dic, 62 son del Short de titulares; los demás Shorts del 21 al 28-dic tienen 1–8
-  vistas y los del 28-dic a las 18:30 en adelante aún no aparecen. La última excepción, 361, es del 16-dic a las
-  18:30. El canal no recibe reparto con ningún formato. TikTok no ha caído (ver abajo). Detalle en
-  `rendimiento/2026-12-20-aviso-youtube.md`.
+  22-dic, 17 el 23-dic, 33 el 24-dic, 27 el 25-dic, 14 el 26-dic, 12 el 27-dic, 85 el 28-dic y 20 el 29-dic (media de
+  los 7 días anteriores a la caída, 12–18 dic: 957; −98 % el último día con dato); 30-dic, 31-dic y 1-ene siguen sin
+  dato en Metricool. Shorts nuevos en la analítica: 28-dic 18:30 (plumas o hierro) 2 vistas, 29-dic 14:00 (café) 5 y
+  29-dic 18:30 (EGB) 1; el de las 10:00 del 29-dic y los del 30-dic en adelante aún no aparecen. La última
+  excepción, 361, es del 16-dic a las 18:30. El canal no recibe reparto con ningún formato. TikTok no ha caído (ver
+  abajo). Detalle en `rendimiento/2026-12-20-aviso-youtube.md`.
   **Lectura de YouTube Studio (Claude, 20-dic a las 21:35, ya como gestor del canal):** no es una sanción. No hay avisos
   ni restricciones en el canal ni en ningún vídeo (tampoco en el +18) y las funciones estándar están activas. Lo que
   pasa es que el feed de Shorts dejó de probar nuestros clips: los publicados desde el 17-dic no tienen ninguna vista
@@ -29,74 +29,82 @@ al día y 5 usuarios activos al día en la app.
   14:00 → 1.171 · 1.199 · 1.169 (12–14 dic) · 245 (15-dic) · 0 (16 y 17-dic). Inferencia: YouTube dejó de repartirnos
   por la respuesta del público, no por el clip +18. Lo que hay que subir es cuánta gente se queda en los 2 primeros
   segundos. Decisión de Claude del 30-dic: YouTube se queda en automático y se mira otra vez el 16-ene.
+- **Versus al borde de su aviso (no salta):** los dos versus del 31-dic dieron 2,9 s (14:00) y 3,5 s (17:00) en la
+  API de Meta, y 2 y 3 s en Metricool, que redondea. Con la API, que es la fuente que manda para los segundos, no
+  hay dos seguidos con 3 s o menos (así lo leyó Claude el 1-ene); con los enteros de Metricool sí los habría. Son
+  los dos más bajos de la serie y salieron en Nochevieja. Deciden los dos versus del 1-ene (sin dato todavía).
 - **La cadena, eslabón a eslabón (las vistas no miden el clip: cada clip recibe un lote fijo):**
-  1. **Segundos vistos por clip · base 2 s · objetivo 5 s.** Los tres reels del 30-dic en Facebook (`FBRE13`, 7,8 s
-     cada uno): versus «perros o niños» (14:00) 287 vistas · 4 s · 1 me gusta; tique «duros» (17:00) 144 · 2 s;
-     examen de Nochevieja (20:30) 151 · 3 s. Meta Business Suite (ronda de Claude, 31-dic a las 13:40) da 461 · 4 s,
-     215 · 2 s y 185 · 3 s: los segundos coinciden en los tres; las vistas de Metricool van por detrás. Reels del
-     29-dic, cifra de hoy: tique 119 · 2 s; versus «árboles o estrellas» 207 · 3 s · 1 me gusta; examen de EGB 188 ·
-     2 s. Los tres del 31-dic (versus «uva y uva» a las 14:00, versus «reloj o Torre Eiffel» a las 17:00 y refrán
-     «Año nuevo, vida nueva» a las 20:30) están publicados y aún no tienen dato en Metricool (llega un día
-     después). TikTok: `TKPO13`, `TKPO15` y `TKPO16` siguen vacíos; único dato, la captura de Cristian (chat del
-     25-dic, 23,4 s: 6,4 s de media, 27 %; lo ve entero el 2,67 %).
-     Regla de formato (estado que fijó Claude el 31-dic; aquí, la cifra de Metricool al lado de la de Meta):
-     **versus, cuatro reels: 5 · 4 · 3 · 4 s en Metricool (mediana 4 s) y 6 · 5 · 4 · 4 s en Meta (mediana 4,5 s).**
-     Se queda, dos al día desde el 2-ene. Con cuatro reels y el doble de la base de la página (2 s) ya cuenta como
-     diferencia frente a esa base; no llega al objetivo de 5 s. No hay dos reels seguidos con 3 s o menos
-     (Metricool: 3 y luego 4; Meta: 4 y 4): el aviso del versus no salta. El versus de identidad («¿Qué hay más en
-     España?», 14:00) dio 4 s, uno menos que «nube o elefante» en la misma franja (5 s; 6 s en Meta): el tema de
-     España no sumó segundos (un solo reel). Refrán, 1 reel leído (4 s; 5 s en Meta); el segundo (31-dic a las
-     20:30) y el tercero (1-ene), sin dato. Tique, 2 · 2 s: fuera. Examen corto, 2 · 3 s: fuera para Facebook.
-     Titulares, 1 reel (2 s), en pausa para Facebook. Pausa, chat y resumen, fuera.
-     Clips para el público de Facebook (`publico-fb`, leídos aparte): refrán 4 s, tique 2 s, examen de EGB 2 s,
-     tique 2 s, versus 4 s y examen 3 s; mediana 2,5 s (n=6). Los cortos sin esa etiqueta, del 27 al 29-dic y con
-     lote: 5 · 2 · 2 · 4 · 3 s; mediana 3 s (n=5). No se separan: lo que retiene es el formato (versus y refrán), no
-     el público al que se dirige el clip.
-     Franja en Facebook: 30-dic, 287 (14:00) · 144 (17:00) · 151 (20:30), suma del día 582 (`FBEV22`); 29-dic,
-     cifra de hoy, 119 · 207 (17:00) · 188, suma 514. Los tres reels pasan de 40 vistas los dos días. Indicio (2
-     reels): el versus de las 14:00 es el único reel que se sale del lote (390 el 27-dic y 287 el 30-dic; 551 y 461
-     en Meta); los demás formatos hicieron 119–272 a esa hora. Desde el 31-dic hay versus a las 14:00 y a las 17:00
-     el mismo día: con esos reels se podrá apartar la franja del formato. 31-dic: publicados, sin dato.
-  2. **Visitas reales a la web · base 8 IP en 7 días (19–25 dic) · objetivo 5 al día.** 30-dic (día completo): 2, las
-     dos de escritorio y ninguna jugó (18:14, Windows con Chrome 131, IP 154.206., dudosa; 20:06, Windows con Chrome
-     159, IP 95.21., abrió `/portal` y nada más). 31-dic hasta las 22:22: 0. El único aviso de visita del día es de
-     Meta (69.171., 01:21) y no cuenta. De móvil: 0. Desde la app de TikTok o de Facebook: 0 y 0. La portada se
-     pidió 39 veces desde fuera, todas sin aviso de visita: lector de enlaces de Facebook (17), Meta (2), Google (4
-     y el robot de Play), escáneres con un mismo iPhone antiguo desde centros de datos (8) y otros robots (7).
-     R1: `/reto` no se pidió ni una vez entre el 30-dic a las 22:25 y el 31-dic a las 22:22 (ni personas ni
-     robots). La ventana de 48 h se cerró el 31-dic a las 19:05 con 0 visitas reales desde los dos grupos.
-  3. **Jugadores.** 30-dic (día completo): 0. 31-dic hasta las 22:22: 0 (ninguna respuesta ni conexión `/ws` en 48
-     horas). El jugador de la app del 29-dic no ha vuelto: ninguna petición de la app el 30 ni el 31-dic. No es
-     aviso (harían falta 10). App de Android: 0 el 30-dic y 0 el 31-dic (base 0,4 al día, 13–19 dic).
-- **Clips creativos (C1) en TikTok:** dieciséis con dato. 25-dic: chat 242 vistas y 3 reacciones; 26-dic: resumen
-  246 y 1, chat 243 y 0, pausa 250 y 4; 27-dic: examen 243 y 1, versus 251 y 2, pausa 243 y 1; 28-dic: titulares 466
-  y 3, refrán 258 y 1, versus 236 y 3 (2 me gusta y 1 compartido); 29-dic: versus «árboles o estrellas» 246 y 8,
-  tique 263 y 0, examen de EGB 242 y 1; 30-dic: tique 247 y 1, versus «perros o niños» 249 y 4 (2 me gusta y 2
-  compartidos), examen de Nochevieja 251 y 4 (una noche). En total 37 reacciones en 16 clips: 2,31 por clip, por
-  debajo de la base de 4,4 (12–23 dic) y lejos del umbral de 13,3. Ningún comentario. Los tres compartidos y el
-  clip con más me gusta (8) son de versus. Por formato: versus, 2 · 3 · 8 · 4 (mediana 3,5; n=4); los otros 12
-  clips creativos, de 0 a 4 (mediana 1). Con 4 clips y más del doble de mediana, la diferencia cuenta según la
-  regla, aunque sigue por debajo de la base antigua de 4,4: el versus es también el mejor formato creativo en
-  TikTok. Los tres clips del 31-dic aún no están en la analítica de TikTok.
-- **TikTok sigue en el lote bajo desde el 21-dic, undécimo día** (no es caída de canal: los 6 clips del 29 y el
-  30-dic, media 250, frente a 251 en los 21 clips del 22 al 28-dic: −0,5 %; el aviso salta con −90 %). 28-dic: 466 ·
-  258 · 236; 29-dic: 246 · 263 · 242; 30-dic: 247 · 249 · 251. Ningún atípico (5 veces la mediana serían unas
-  1.230). Seguidores: 375 el 30-dic (+1; +0 el 29-dic y +1 el 28-dic). El único clip que se sale del resto sigue
-  siendo el de las campanadas de Nochevieja (19-dic 18:30).
-- Comentarios: 3 en los 54 clips de TikTok del 13 al 30-dic (ninguno del 25 al 30-dic).
-- Suscriptores de YouTube: 12 (sin cambio desde el 15-dic). Shorts, sin dato nuevo: 27-dic, examen 5 vistas y versus
-  7; 28-dic, titulares 62 (4 s vistos de 7,8) y refrán 8.
-- Facebook: 1.997 seguidores el 30-dic (+0 desde el 27-dic). Serie de 3 preguntas, 25-dic (su último día): 15 · 4 s
-  y 201 · 3 s (n=2). Clips del día en la página, 25–30 dic: 217 · 3 s, 235 · 1 s, 272 · 2 s, 207 · 2 s, 14 · 4 s,
-  390 · 5 s, 207 · 2 s, 249 · 4 s, 200 · 2 s, 203 · 4 s, 119 · 2 s, 207 · 3 s, 188 · 2 s, 287 · 4 s, 144 · 2 s y
-  151 · 3 s: mediana 207 vistas y 2,5 s (n=16). Con 4 s o más y con lote, solo tres versus y el refrán. Vistas de
-  reels de la página (`FBEV22`): 514 el 29-dic y 582 el 30-dic. Público de la página (Meta Business Suite, 26-dic):
-  España 86,9 %, mujeres 73 %, el 80 % con 45 años o más.
-- Publicaciones del 30 y el 31-dic: las 12 salieron (6 en TikTok y YouTube y 6 reels en Facebook). Las 6 del 1-ene
-  están programadas.
-- Pruebas, estado el 31-dic: C1 con 16 clips con dato (2,31 reacciones por clip) y 1 jugador de fuera de 5, con un
-  día por delante; R1, ventana de 48 h cerrada con 0 visitas reales desde los grupos; F1, cerrada por Claude (sí);
-  C2, terminada. P1, P2 y P3, cerradas sin lectura. No entra prueba nueva: no hay ninguna en cola ni idea `lista`.
+  1. **Segundos vistos por clip · base 2 s · objetivo 5 s.** Reels del 31-dic en Facebook (7,8 s cada uno). API de
+     Meta (`fb-reels-api.csv`, leída el 1-ene a las 13:36): versus «uva y uva» (14:00) 240 reproducciones (277 con
+     repeticiones) · 2,9 s · 1 me gusta; versus «reloj o Torre Eiffel» (17:00) 181 (223) · 3,5 s; refrán «Año
+     nuevo, vida nueva» (20:30) 198 (228) · 3,1 s. Metricool (`FBRE13`, 1-ene a las 22:22): 239 · 2 s · 1 me gusta,
+     173 · 3 s y 194 · 3 s: coinciden salvo el redondeo. Reels del 30-dic, cifra de hoy en Metricool: perros o niños
+     344 · 4 s, duros 201 · 2 s y examen de Nochevieja 164 · 3 s (API: 4,4 · 2,0 · 3,2 s). Los tres del 1-ene
+     (versus «agua o aceite» a las 14:00, versus «viernes o lunes» a las 17:00 y el tercer refrán, «A quien
+     madruga, Dios le ayuda», a las 20:30) están publicados y aún no tienen dato en Metricool; la copia de la API
+     es anterior a ellos. TikTok: `TKPO13`, `TKPO15` y `TKPO16` siguen vacíos; único dato, la captura de Cristian
+     (chat del 25-dic, 23,4 s: 6,4 s de media, 27 %; lo ve entero el 2,67 %).
+     Regla de formato (estado que fijó Claude el 31-dic; cifra de la API y, al lado, la de Metricool):
+     **versus, seis reels: 5,8 · 4,6 · 3,7 · 4,4 · 2,9 · 3,5 s en la API (mediana 4,05 s) y 5 · 4 · 3 · 4 · 2 · 3 s
+     en Metricool (mediana 3,5 s).** Se queda, dos al día desde el 2-ene. Con seis reels y el doble de la base de
+     la página (2 s) cuenta como diferencia frente a esa base; no llega al objetivo de 5 s, y los dos últimos son
+     los más bajos (ver arriba). Refrán, 2 reels leídos: 4,8 · 3,1 s en la API (4 · 3 s en Metricool); el tercero
+     (1-ene a las 20:30), sin dato: con él se lee su regla (mediana de 5 s o más, se repite; 3 s o menos, se deja;
+     entre medias, 3 reels más). Tique, 2 · 2 s: fuera. Examen corto, 2 · 3 s: fuera para Facebook. Titulares, 1
+     reel (2 s), en pausa para Facebook. Pausa, chat y resumen, fuera. Ninguno de estos tuvo reel nuevo.
+     Clips para el público de Facebook (`publico-fb`): desde el 30-dic llevan la etiqueta todos los clips, así que
+     ya no separa dos grupos. Última lectura con los dos grupos (31-dic): 2,5 s de mediana con etiqueta (n=6) y 3 s
+     sin ella (n=5): no se separaban; lo que retiene es el formato (versus y refrán).
+     Franja en Facebook: 31-dic, 239 (14:00) · 173 (17:00) · 194 (20:30), suma del día 606 (`FBEV22`); 30-dic,
+     cifra de hoy, 344 · 201 · 164, suma 709. Los tres reels pasan de 40 vistas los dos días. Primer día con
+     versus a las 14:00 y a las 17:00: 239 frente a 173 (un par: indicio a favor de las 14:00). El versus de las
+     14:00 del 31-dic se quedó dentro del lote (los demás formatos hicieron 119–272 a esa hora), por debajo de los
+     versus de las 14:00 del 27 y el 30-dic (390 y 344). Versus por franja hasta hoy: 14:00, 390 · 344 · 239;
+     17:00, 207 · 173; 20:30, 203. 1-ene: publicados, sin dato.
+  2. **Visitas reales a la web · base 8 IP en 7 días (19–25 dic) · objetivo 5 al día.** 31-dic (día completo): 0 (el
+     único aviso de visita es de Meta). 1-ene hasta las 22:22: 0 seguras y 1 dudosa: a las 08:21, un Android desde
+     el navegador de la app de TikTok, con una versión de la app de 2022, región GB y dirección de centro de datos
+     (104.165.); no jugó. Los demás avisos del día: Meta (06:46 desde 66.220. y tres a las 20:31, al salir el reel,
+     desde 31.13. y 173.252.) y Cristian (13:33). De móvil: solo la dudosa. Desde la app de TikTok: la dudosa;
+     desde la de Facebook: 0. La portada se pidió 56 veces el 1-ene: lector de enlaces de Facebook (22), escáner
+     con un mismo iPhone antiguo (7) y robots y escáneres el resto.
+     R1: `/reto` se pidió 6 veces entre el 31-dic a las 22:20 y el 1-ene a las 22:22, todas de lectores de enlaces,
+     robots y escáneres y ninguna con aviso de visita: 0 visitas reales.
+  3. **Jugadores.** 31-dic (día completo): 0. 1-ene hasta las 22:22: 0 (ninguna respuesta ni conexión `/ws` en 48
+     horas). El jugador de la app del 29-dic no ha vuelto: ninguna petición de la app el 31-dic ni el 1-ene. No es
+     aviso (harían falta 10). App de Android: 0 el 31-dic y 0 el 1-ene (base 0,4 al día, 13–19 dic).
+- **Clips creativos (C1) en TikTok:** diecinueve con dato. 25-dic: chat 242 vistas y 3 reacciones; 26-dic: resumen
+  247 y 1, chat 244 y 0, pausa 251 y 4; 27-dic: examen 244 y 1, versus 254 y 2, pausa 246 y 1; 28-dic: titulares 467
+  y 3, refrán 259 y 1, versus 236 y 3 (2 me gusta y 1 compartido); 29-dic: versus «árboles o estrellas» 246 y 8,
+  tique 263 y 0, examen de EGB 243 y 1; 30-dic: tique 249 y 1, versus «perros o niños» 249 y 4 (2 me gusta y 2
+  compartidos), examen de Nochevieja 256 y 4; 31-dic: versus «reloj o Torre Eiffel» 258 y 3, versus «uva y uva» 253
+  y 0, refrán 234 y 3 (2 me gusta y 1 compartido; una noche). En total 43 reacciones en 19 clips: 2,26 por clip,
+  por debajo de la base de 4,4 (12–23 dic) y lejos del umbral de 13,3. Ningún comentario. Tres de los cuatro
+  compartidos y el clip con más me gusta (8) son de versus. Por formato: versus, 2 · 3 · 8 · 4 · 3 · 0 (mediana 3;
+  n=6); los otros 13 clips creativos, de 0 a 4 (mediana 1). Con más de 4 clips y más del doble de mediana, la
+  diferencia cuenta según la regla, aunque sigue por debajo de la base antigua de 4,4: el versus es también el
+  mejor formato creativo en TikTok. Los tres clips del 1-ene aún no están en la analítica de TikTok.
+- **TikTok sigue en el lote bajo desde el 21-dic** (no es caída de canal: los 6 clips del 30 y el 31-dic, media 250,
+  frente a 258 en los 21 clips del 23 al 29-dic: −3 %; el aviso salta con −90 %). 29-dic: 246 · 263 · 243; 30-dic:
+  249 · 249 · 256; 31-dic: 258 · 253 · 234. Ningún atípico (5 veces la mediana serían unas 1.240; el máximo es
+  467). Seguidores: 375 el 31-dic (+0; +1 el 30-dic). El único clip que se sale del resto sigue siendo el de las
+  campanadas de Nochevieja (19-dic 18:30).
+- Comentarios: 3 en los 57 clips de TikTok del 13 al 31-dic (ninguno del 25 al 31-dic).
+- Suscriptores de YouTube: 12 (sin cambio desde el 15-dic). Shorts con dato: 27-dic, examen 5 vistas y versus 7;
+  28-dic, titulares 62 (4 s vistos de 7,8), refrán 18 (3 s) y versus «plumas o hierro» 2 (1 s); 29-dic, tique 5
+  (4 s) y examen de EGB 1 (2 s).
+- Facebook: 1.997 seguidores el 31-dic (+0 desde el 27-dic). La serie de 3 preguntas acabó el 25-dic (base: mediana
+  201 vistas y 2 s, 6–20 dic, n=29). Clips del día en la página, 26–31 dic (vistas de Metricool · segundos de la
+  API): 235 · 1,5 s, 272 · 2,2 s, 207 · 2,4 s, 14 (no se lee), 390 · 5,8 s, 207 · 2,4 s, 250 · 4,8 s, 200 · 2,4 s,
+  203 · 4,6 s, 119 · 2,5 s, 207 · 3,7 s, 188 · 2,5 s, 344 · 4,4 s, 201 · 2,0 s, 164 · 3,2 s, 239 · 2,9 s, 173 ·
+  3,5 s y 194 · 3,1 s: mediana 205 vistas y 3,0 s en la API, 2,5 s en Metricool (n=18). Con 4 s o más y con lote,
+  solo cuatro versus y el primer refrán. Vistas de reels de la página (`FBEV22`): 709 el 30-dic y 606 el 31-dic.
+  Público de la página (Meta Business Suite, 26-dic): España 86,9 %, mujeres 73 %, el 80 % con 45 años o más.
+- Publicaciones del 31-dic y el 1-ene: las 12 salieron (6 en TikTok y YouTube y 6 reels en Facebook). Del 2-ene,
+  5 programadas y el reel de Facebook de las 20:30 en borrador, como reserva del sistema nuevo (Decisiones, 31-dic).
+- Pruebas, estado el 1-ene: C1 con 19 clips con dato (2,26 reacciones por clip) y 1 jugador de fuera de 5 a las
+  22:22 del último día de su semana; R1, 0 visitas reales desde los grupos; F1, cerrada por Claude (sí); C2,
+  terminada. P1, P2 y P3, cerradas sin lectura. No entra prueba nueva: no hay ninguna en cola ni idea `lista`.
 
 ## Instrucciones para los próximos clips
 
@@ -145,10 +153,11 @@ al día y 5 usuarios activos al día en la app.
   del mismo día (miden la tanda del día).
 - Umbral: 3 veces esa media (13,3 reacciones por clip) o 5 jugadores nuevos en la semana del 26-dic al 1-ene.
 - Lectura: 2027-01-04. Límite: comparación con el periodo anterior, sin grupo de control y en fiestas: da un indicio.
-- Estado (31-dic): 19 clips creativos publicados (25-dic 10:00 y los tres del 26 al 31-dic); con dato en TikTok,
-  16: 3 · 1 · 0 · 4 · 1 · 2 · 1 · 3 · 1 · 3 · 8 · 0 · 1 · 1 · 4 · 4 reacciones (37 en total, 2,31 por clip; ningún
-  comentario, 3 compartidos); los del 31-dic, sin dato. Jugadores de fuera: 1 de 5 (app de Android, 29-dic a las
-  17:41, un Blitz contestado; origen desconocido). 30-dic, 0; 31-dic hasta las 22:22, 0. Queda el 1-ene.
+- Estado (1-ene, 22:25): 22 clips creativos publicados (25-dic 10:00 y los tres del 26-dic al 1-ene); con dato en
+  TikTok, 19: 3 · 1 · 0 · 4 · 1 · 2 · 1 · 3 · 1 · 3 · 8 · 0 · 1 · 1 · 4 · 4 · 3 · 0 · 3 reacciones (43 en total,
+  2,26 por clip; ningún comentario, 4 compartidos); los del 1-ene, sin dato. Jugadores de fuera: 1 de 5 (app de
+  Android, 29-dic a las 17:41, un Blitz contestado; origen desconocido). 31-dic, 0; 1-ene hasta las 22:22, 0: la
+  semana acaba a medianoche y la vía de los jugadores no se cumple salvo que entren 4 antes. Se lee el 4-ene.
 
 ### F1 · ¿El reel de la mañana recibe su lote en Facebook si sale a las 17:00? · CERRADA el 31-dic: sí
 
@@ -177,12 +186,13 @@ al día y 5 usuarios activos al día en la app.
   a `/reto` que se ven en Railway.
 - Umbral de trabajo: 20 jugadores nuevos de fuera del círculo, 5 de ellos con dos días de juego en la semana.
 - Lectura: hasta el 5-ene-2027; las vueltas al día siguiente, desde el 31-dic.
-- Estado (31-dic, 22:25): la ventana de silencio de 48 h se cerró a las 19:05 con 0 visitas de personas y 0
-  jugadores desde los grupos. `/reto` no se pidió ni una vez entre el 30-dic a las 22:25 y el 31-dic a las 22:22
-  (antes, 12 veces en 27 horas, todas de lectores de enlaces, robots y nosotros). Los 4 perfiles `fb_reto_pyr` del
-  29-dic son escáneres (lectura de Claude, 30-dic). Jugadores de fuera en la semana, por cualquier vía: 1 de 20
-  (el de la app, que no ha vuelto). Claude prepara para el 2-ene la propuesta de otra distribución (Decisiones,
-  31-dic, punto 3).
+- Estado (1-ene, 22:25): la ventana de silencio de 48 h se cerró el 31-dic a las 19:05 con 0 visitas de personas y
+  0 jugadores desde los grupos (cierre de Claude, Decisiones del 1-ene, punto 2: `fb_reto_pyr`, 4 perfiles de
+  escáneres y ninguna respuesta; `fb_reto_syg` y `wa_reto`, ninguna entrada). `/reto` se pidió 6 veces entre el
+  31-dic a las 22:20 y el 1-ene a las 22:22, todas de lectores de enlaces, robots y escáneres, sin aviso de visita.
+  Jugadores de fuera en la semana, por cualquier vía: 1 de 20 (el de la app, que no ha vuelto). Siguiente paso, de
+  Claude, para enseñárselo a Cristian el 2-ene: una publicación nativa con el resultado de la página en el Reto
+  diario en vez de un segundo enlace.
 
 ## Pruebas terminadas
 
