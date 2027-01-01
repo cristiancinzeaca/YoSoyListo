@@ -1024,3 +1024,10 @@ un clásico con una noche (24-dic, 153) y ningún directo con dato; P3, 0 usuari
   comprueba el resultado el 2-ene a las 20:50 (aviso propio): si no salió, reactiva el borrador de Metricool; si
   salió bien y se ve en público con la etiqueta, propondrá a Cristian pasar todos los reels de Facebook al sistema
   nuevo. Sin probar todavía: el comentario propio puesto por el sistema después de publicar.
+  (16) 1-ene, 10:35 (comprobación propia de Claude). Ejecuciones programadas de GitHub del sistema de Facebook:
+  salen, pero con mucho retraso. La noche de Año Nuevo arrancaron a la 01:57 y a las 04:12 (ciclo) y a las 04:21
+  (estadísticas), entre 3,5 y 5 horas después de sus horas (20:42, 23:42 y 23:52); la de las 08:12 no había salido
+  a las 10:30. Publicar a su hora no depende de ellas (la programación es nativa en Facebook); sí dependen la
+  comprobación, los avisos y el comentario propio. Acceso: ok. El reel del 2-ene sigue programado. Desde hoy el
+  registro de cada ejecución dice qué cron la lanzó. Claude mide dos o tres días y decide (cron cada hora o
+  lanzamiento desde fuera con `workflow_dispatch`, que va al momento). Va en el informe de la ronda de las 13:30.
