@@ -76,7 +76,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    «¡ELIGE UN BOTÓN!» lleva 22.497, justo su mediana. En portugués (vidIQ, datos del 1-dic-2026, leído el 30-dic-2026):
    Guizito Quiz (Brasil, 987 K suscriptores, 82 vídeos), «Não Diga o Mesmo Que Eu» («no digas lo mismo que yo»,
    25-feb-2026), 1,37 M, quinto de sus vídeos más vistos (https://vidiq.com/youtube-stats/channel/@guizitoquiz/; un
-   vídeo, canal sin publicar desde el 8-may-2026; sin dato de si es Short) · adaptación: un clip a la semana
+   vídeo, canal sin publicar desde el 8-may-2026; sin dato de si es Short). Metricool, 25-dic a 1-ene (leído el
+   1-ene-2027): en PlayQuiz, «DI UNA CANCIÓN con la PALABRA BABY…» (28-dic) lleva 31.274 vistas, atípico ×3 sobre el
+   papel (mediana 9.243 en solo 3 vídeos, uno con menos de un día; https://www.youtube.com/watch?v=jFA7ZciE4OM)
+   · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
 6. **Preguntas visuales** (banderas, logos, siluetas, emojis) en vez de solo texto · evidencia (vidIQ, leído el
@@ -128,7 +131,9 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    umbral; quedan 3 de este tipo (34.150, 12.548 y 9.617; mediana 12.548) frente a 12 de dato con mediana 7.621 (1,6
    veces); las 5 sueltas nuevas son de dato. Metricool, 24–31 dic (leído el 31-dic-2026): 3 de este tipo (35.654,
    14.333 y 9.820; mediana 14.333) frente a 11 de dato con mediana 6.169 (2,3 veces, pero solo 3 en el grupo y 4 de
-   las 11 con menos de dos días): sigue bajo el umbral. Clasificación mía, vídeos de edades distintas, entrevista en la
+   las 11 con menos de dos días): sigue bajo el umbral. Metricool, 25-dic a 1-ene (leído el 1-ene-2027): los 3 de este tipo
+   salen de la ventana y no hay ninguno nuevo claro («¿CÓMO se MIDEN los TERREMOTOS?», 31-dic, 1.646 en menos de un
+   día): sin lectura. Clasificación mía, vídeos de edades distintas, entrevista en la
    calle y no clip de texto; sin dato de si son Shorts · adaptación: sin texto nuevo, solo escoger esas preguntas del
    banco (lengua, ciencia básica) para una franja · esfuerzo bajo · estado: `por verificar`.
 11. **Una persona jugando a cámara** (vídeo «POV» o de reacción a una partida) · evidencia (indirecta, campañas con
@@ -149,6 +154,15 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    una mediana; sin dato de si son Shorts; no es trivia; y nuestra prueba de gameplay (idea 1) se cerró sin resultado ·
    adaptación: con nuestras propias partidas grabadas, nunca con vídeos ajenos; el cartel «¿acierta o falla?» es texto
    público nuevo y necesita el visto bueno de Cristian · esfuerzo medio · estado: `por verificar`.
+13. **Clip en bucle de 7 s o menos** (sobre todo para los reels de Facebook) · una pregunta relámpago cuyo final
+   enlaza con el principio, para que se repita sola · evidencia (una fuente, leída el 1-ene-2027): en reels de marcas
+   de Facebook, los bucles de hasta 7 s tienen +23,6 % de alcance, +18,7 % de repeticiones y +16,1 % de interacción;
+   la voz en los 3 primeros segundos, +24,7 % de retención a 10 s (Emplifi, 19-mar-2026:
+   https://emplifi.io/resources/facebook-reels-data/; sin tamaño de muestra ni periodo; marcas, no trivia;
+   correlación). En contra: en TikTok los vídeos de 0–15 s tienen menos vistas que los largos (idea 4, Socialinsider)
+   y nuestra prueba de clip corto (idea 2) se cerró sin lectura. Sin cifras propias · adaptación: pregunta y respuesta
+   en 7 s con voz desde el primer segundo, sin tarjeta final; hace falta un estilo nuevo en la herramienta ·
+   esfuerzo medio · estado: `por verificar`.
 
 ## Probadas o descartadas
 
