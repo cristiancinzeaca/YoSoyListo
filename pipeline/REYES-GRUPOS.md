@@ -48,5 +48,5 @@ Texto (cambiar solo el país y la fuente):
 Fuentes `fb_reyes_*` en el panel: visitantes, respondieron, terminaron, volvieron. Además, perfiles nuevos «directo»
 del 5 y el 6-ene (los familiares entran por el enlace de la sala, sin fuente) y salas creadas esos días.
 Éxito de la tanda: 5 o más jugadores nuevos que responden antes del 8-ene. ChatGPT le da entre un 15 y un 30 %.
-Comprobado en producción el 2-ene a las 00:20: «Crear sala» da un código de 5 caracteres y la sala de espera
+Comprobado en producción el 1-ene a las 23:47: «Crear sala» da un código de 5 caracteres y la sala de espera
 (invitar, categoría, 5/10/15 preguntas, añadir bot).

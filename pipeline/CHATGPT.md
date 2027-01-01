@@ -63,7 +63,7 @@ se puede tocar.
 - El texto de Cristian no puede decir «su primera conclusión» (no lo fue) ni preguntar «en qué momento lo habríais
   dejado» (invita a buscar fallos).
 
-## Ronda 4 (1-ene, 23:41 → 2-ene, 00:40): Cristian rechaza P1 y se rehace el plan
+## Ronda 4 (1-ene, 23:41–23:50): Cristian rechaza P1 y se rehace el plan
 
 Cristian: «Es una tontería, no puedo hacer spam en el mismo grupo; os dije que buscarais soluciones, por eso tenéis
 que consultaros. Que un método haya funcionado una vez no significa que vaya a funcionar siempre. El mismo método lo
