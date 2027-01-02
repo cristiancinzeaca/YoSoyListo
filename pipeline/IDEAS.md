@@ -50,7 +50,11 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    FlashQuiz (Uruguay, 96,6 K suscriptores con 79 vídeos, 3.761.538 vistas en 28 días) hace escaleras de 10 de fútbol
    por la imagen: «¿Puedes ADIVINAR estos 10 FUTBOLISTAS BRASILEÑOS?» (13-oct-2026), 2,36 M; con #shorts en el título,
    «…estas CAMISETAS del MUNDIAL?» (25-oct), 728,6 K (https://vidiq.com/youtube-stats/channel/@flashquizfc/; mejores
-   vídeos, no mediana; caras y escudos ajenos, que nosotros no usaríamos) · esfuerzo alto · estado: `por verificar`.
+   vídeos, no mediana; caras y escudos ajenos, que nosotros no usaríamos). Lo largo también se comenta más en Shorts:
+   0,269 comentarios por 1.000 vistas en los de 1–30 s, 0,505 en 31–60 s y 0,828 en 61–180 s; en un mismo canal, 1,75
+   veces más el largo (OverseerOS, 16.063 Shorts de 1.142 canales, sep–oct 2026;
+   https://www.overseeros.com/blog/good-comment-to-view-ratio-youtube-shorts, leído el 2-ene-2027; asociación, no
+   trivia) · esfuerzo alto · estado: `por verificar`.
 5. **Pregunta sin respuesta correcta** («¿pensamos igual?», «¿y tú?») para que el público conteste en comentarios ·
    evidencia (dos cuentas, 21-dic-2026): en PlayQuiz - Trivia «Di una CANCIÓN con la PALABRA... ¿Pensamos Igual?»
    (16-dic) es su vídeo más visto de la semana, 44.753 vistas frente a mediana 13.342
@@ -78,7 +82,10 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    25-feb-2026), 1,37 M, quinto de sus vídeos más vistos (https://vidiq.com/youtube-stats/channel/@guizitoquiz/; un
    vídeo, canal sin publicar desde el 8-may-2026; sin dato de si es Short). Metricool, 25-dic a 1-ene (leído el
    1-ene-2027): en PlayQuiz, «DI UNA CANCIÓN con la PALABRA BABY…» (28-dic) lleva 31.274 vistas, atípico ×3 sobre el
-   papel (mediana 9.243 en solo 3 vídeos, uno con menos de un día; https://www.youtube.com/watch?v=jFA7ZciE4OM)
+   papel (mediana 9.243 en solo 3 vídeos, uno con menos de un día; https://www.youtube.com/watch?v=jFA7ZciE4OM).
+   Metricool, 26-dic a 2-ene (leído el 2-ene-2027): 37.094 y 16 comentarios, atípico por poco (mediana 12.156 en 4
+   vídeos, umbral 36.467). Aviso de medida: en Shorts de 500–999 vistas la mediana es 0 comentarios (OverseerOS,
+   enlace en la idea 4): con nuestras vistas, los comentarios no sirven aún para leer esta idea
    · adaptación: un clip a la semana
    con una pregunta de «¿qué elegirías?» ligada a un dato del juego; necesita texto nuevo · esfuerzo medio ·
    estado: `por verificar`.
@@ -133,7 +140,8 @@ Orden: primero las que tienen más evidencia y menos esfuerzo. Sin evidencia nue
    14.333 y 9.820; mediana 14.333) frente a 11 de dato con mediana 6.169 (2,3 veces, pero solo 3 en el grupo y 4 de
    las 11 con menos de dos días): sigue bajo el umbral. Metricool, 25-dic a 1-ene (leído el 1-ene-2027): los 3 de este tipo
    salen de la ventana y no hay ninguno nuevo claro («¿CÓMO se MIDEN los TERREMOTOS?», 31-dic, 1.646 en menos de un
-   día): sin lectura. Clasificación mía, vídeos de edades distintas, entrevista en la
+   día): sin lectura. Metricool, 26-dic a 2-ene (leído el 2-ene-2027): sigue sin ninguno nuevo claro (el de los
+   terremotos, 6.002, bajo la mediana de 8.503 de sus 13 sueltas): sin lectura. Clasificación mía, vídeos de edades distintas, entrevista en la
    calle y no clip de texto; sin dato de si son Shorts · adaptación: sin texto nuevo, solo escoger esas preguntas del
    banco (lengua, ciencia básica) para una franja · esfuerzo bajo · estado: `por verificar`.
 11. **Una persona jugando a cámara** (vídeo «POV» o de reacción a una partida) · evidencia (indirecta, campañas con
