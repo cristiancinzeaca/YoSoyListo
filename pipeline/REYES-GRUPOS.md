@@ -50,3 +50,18 @@ del 5 y el 6-ene (los familiares entran por el enlace de la sala, sin fuente) y 
 Éxito de la tanda: 5 o más jugadores nuevos que responden antes del 8-ene. ChatGPT le da entre un 15 y un 30 %.
 Comprobado en producción el 1-ene a las 23:47: «Crear sala» da un código de 5 caracteres y la sala de espera
 (invitar, categoría, 5/10/15 preguntas, añadir bot).
+
+## Registro
+
+| Día y hora (Madrid) | Índice | Grupo | Resultado |
+|---|---|---|---|
+| 2-ene, 11:33 | 5 | Españoles en Francia.. | **En espera de aprobación** del administrador (Facebook lo avisó al publicar). En ese grupo hay además un vídeo nuestro del 13-dic que sigue en espera; 4 publicaciones anteriores sí salieron. |
+| 2-ene, 11:40 | 9 | Españoles en alemania | **Publicada** al momento (sin cola). |
+| 2-ene, 11:45 | 6 | Españoles y españolas en Suiza | **Publicada** al momento (sin cola). |
+
+En las tres, el autor es la página Yo Soy Listo y Facebook muestra la tarjeta del enlace con la imagen y el título
+«Trivial online con amigos, gratis y sin registro». Avisos de Facebook a la página después de publicar: ninguno
+(solo notificaciones de reels). Página de destino comprobada viva a las 11:31.
+
+Quedan: 3-ene → 11 (Holanda) y 12 (Bélgica) con S1; 4 y 7 con S1b. 4-ene → 19 y 0 con S1b. 5-ene → 16 con S1b.
+En la ronda de cada día: mirar si «Francia» ha salido de la cola y leer las fuentes `fb_reyes_*` en el panel.
