@@ -128,3 +128,8 @@
   `og:title`); H1 y descripción siguen igual. (3) **Tests**: «solo y sin cronómetro» en la descripción y en el primer párrafo (no
   llevan reloj). Medir en la revisión del 14-ene: impresiones de esas 24 páginas (partían de 0) y de la página nueva.
   Pendiente: pedir la indexación de la página nueva en Search Console.
+- 2027-01-02 (tarea mensual de enlaces): 10 sitios nuevos con su texto listo para enviar, en `marketing/seo/enlaces-2027-01.md`:
+  Internet Paso a Paso (lista de webs de trivial), Xataka Basics (juegos web multijugador), Androidguías (alternativas a
+  Kahoot), Consumer (juegos de cultura online), UNIR Revista (juegos educativos), Indie DB, Playgama, GameFlare, Didactalia
+  y Psicología y Mente. No se ha enviado nada ni se han creado cuentas: esperan el «sí» de Cristian. Descartados: Poki
+  (no deja enlaces salientes) y Minijuegos (sin vía pública de envío). Posiciones: no consultadas en esta ejecución.
